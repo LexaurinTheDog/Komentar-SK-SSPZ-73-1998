@@ -206,6 +206,11 @@ Odsek 2 priznáva svedkovi náhradu hotových výdavkov a ušlého zárobku, kto
 >
 > (7) Rozhodnutie je vykonateľné, ak nadobudlo právoplatnosť alebo ak odvolanie nemá odkladný účinok.
 
+**Judikatúra (z miestnych zdrojov) — § 241**
+
+- <a name="jud-sk-166734"></a>*NS SR* [8Sžo/35/2013](https://www.nsud.sk/data/att/6de/695327.0fde61.pdf#page=6) — 2014-08-20, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-8Sžo-35-2013.md)
+  > „Nemožno za súladné s § 241 ods. 3 zákona č. 73/1998 Z. z. považovať odôvodnenie obsahujúce len všeobecnú konštatáciu, že z porovnania popisu služobnej činnosti a pracovnej náplne je zrejmé, že sa v žiadnom prípade nemôže jednať o rovnaké, ani obdobné pracovné činnosti bez podrobnejšieho vymedzenia dôvodov.“
+
 **Výklad:**
 
 Ustanovenie upravuje **náležitosti a účinky rozhodnutia**. Podľa odseku 1 musí byť rozhodnutie v súlade s právnymi predpismi, vychádzať zo skutočného stavu a obsahovať výrok, odôvodnenie a poučenie o odvolaní; ďalej údaje o vydávajúcom orgáne, dátum, označenie policajta, podpis s hodnosťou, menom a funkciou a odtlačok pečiatky so štátnym znakom. Pri príslušníkoch SIS možno meno nahradiť iným vhodným označením, ak má totožnosť zostať utajená.
