@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 - [01-sluzobny-pomer-druhy-sluzby-prijatie.md](01-sluzobny-pomer-druhy-sluzby-prijatie.md) — Kapitola komentára 01: Prvá a druhá časť — Služobný pomer, druhy štátnej služby, prijatie, prísaha a hodnosti (§ 1 – § 22)
 - [02-povysenie-hodnotenie-funkcie-zalohy.md](02-povysenie-hodnotenie-funkcie-zalohy.md) — Kapitola komentára 02: Druhá časť — Povýšenie, služobné hodnotenie, ustanovenie do funkcie, prevedenie, preloženie, zálohy a pozbavenie výkonu služby (§ 23 – § 46)

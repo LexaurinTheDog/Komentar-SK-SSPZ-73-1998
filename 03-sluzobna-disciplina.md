@@ -348,6 +348,11 @@ Príklad: Policajt mimo služby spácha dopravný priestupok. V disciplinárnom 
 >
 > (4) Uložením disciplinárneho opatrenia policajt nie je zbavený povinnosti nahradiť škodu, ktorú spôsobil disciplinárnym previnením alebo priestupkom.
 
+**Judikatúra (z miestnych zdrojov) — § 56**
+
+- <a name="jud-sk-131338"></a>*NS SR* [5Sžk/32/2017](https://www.nsud.sk/data/att/88a/525167.a4fa03.pdf#page=6) — 2019-04-30, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-5Sžk-32-2017.md)
+  > „Každé protiprávne konanie, ktoré napĺňa znaky disciplinárneho previnenia, je potrebné skúmať aj z materiálneho hľadiska, pričom v tejto súvislosti kasačný súd poukazuje na ustanovenie § 56 ods. 2 zákona č.73/1998 Z.z. (materiálny korektív).“
+
 **Výklad:**
 
 Ustanovenie zakotvuje základné **procesné záruky** disciplinárneho konania. Podľa odseku 1 musí byť pred uložením opatrenia vždy objektívne zistený skutočný stav a policajt musí mať možnosť vyjadriť sa, navrhovať dôkazy a obhajovať sa. Ide o konkretizáciu práva na obhajobu; jeho porušenie je dôvodom na zrušenie rozhodnutia v odvolacom konaní (pozri aj všeobecné pravidlá dokazovania v § 233 a § 238).

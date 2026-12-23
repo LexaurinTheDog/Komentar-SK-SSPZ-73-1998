@@ -42,6 +42,11 @@ Odsek 2 obmedzuje spôsoby skončenia pri **prezidentovi Policajného zboru** a 
 
 > V skúšobnej dobe môže nadriadený alebo policajt zrušiť služobný pomer písomne aj bez uvedenia dôvodov. S tehotnou policajtkou, policajtkou do konca deviateho mesiaca po pôrode a dojčiacou policajtkou môže nadriadený skončiť služobný pomer v skúšobnej dobe len vo výnimočných prípadoch, ktoré nesúvisia s jej tehotenstvom alebo materstvom, a musí ho náležite odôvodniť, inak je neplatné. Služobný pomer sa končí uplynutím troch kalendárnych dní nasledujúcich po dni doručenia písomného oznámenia nadriadeného alebo policajta, vždy však najneskôr uplynutím skúšobnej doby; ustanovenia § 266 ods. 3 a 4 sa použijú primerane.
 
+**Judikatúra (z miestnych zdrojov) — § 190**
+
+- <a name="jud-sk-126832"></a>*NS SR* [7Sžk/1/2019](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf#page=8) — 2020-04-21, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžk-1-2019.md)
+  > „Základným predpokladom pre neskoršie platné skončenie služobného pomeru v skúšobnej dobe v zmysle § 190 zákona č. 73/1998 Z. z. je preto určenie skúšobnej doby v súlade s príslušnými ustanoveniami tohto zákona.“
+
 **Výklad:**
 
 Ustanovenie upravuje **zrušenie služobného pomeru v skúšobnej dobe** (§ 8). Nadriadený aj policajt môžu služobný pomer zrušiť písomne a aj bez uvedenia dôvodov. Ide o najjednoduchší spôsob skončenia, ktorý zodpovedá účelu skúšobnej doby.

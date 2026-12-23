@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma komentára:** Zákon č. 73/1998 Z. z. je základným služobnoprávnym predpisom pre príslušníkov Policajného zboru, Slovenskej informačnej služby, Národného bezpečnostného úradu a Zboru väzenskej a justičnej stráže Slovenskej republiky. Na rozdiel od zamestnancov v pracovnom pomere vykonávajú policajti štátnu službu v **služobnom pomere**, ktorý sa zakladá k štátu (§ 2 ods. 4), vzniká a mení sa rozhodnutiami nadriadených a je spojený s osobitnými povinnosťami (služobná prísaha, disciplína, obmedzenie politických a zárobkových aktivít, disponibilita) aj s osobitnými nárokmi (hodnosti, služobný príjem, zvýšená ochrana pri služobných úrazoch).
 
 ## O tomto komentári
@@ -60,7 +62,7 @@ Zákon je členený do štrnástich častí a príloh:
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 7. 2026), bez skracovania a elíps, a overené kontrolným súčtom SHA-256; odkazy v hranatých zátvorkách sú poznámky pod čiarou zo zdroja. Zrušené ustanovenia sa neuvádzajú. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou; iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady uvádzané vo výklade sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 7. 2026), bez skracovania a elíps, a overené kontrolným súčtom SHA-256; odkazy v hranatých zátvorkách sú poznámky pod čiarou zo zdroja. Zrušené ustanovenia sa neuvádzajú. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou; iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon. Príklady uvádzané vo výklade sú fiktívne a slúžia len na ilustráciu.
 
 ## Licencia
 

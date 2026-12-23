@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému zákonu o štátnej službe príslušníkov ozbrojených zborov — **314 jednotiek** (§ 1 – § 289 vrátane písmenných vsuviek a prílohy č. 1 až 4) v **13 kapitolách**, s doslovným znením a vecným výkladom každého ustanovenia.
 
 Zákon je spoločným služobným predpisom pre príslušníkov Policajného zboru, Slovenskej informačnej služby, Národného bezpečnostného úradu a Zboru väzenskej a justičnej stráže Slovenskej republiky (Železničná polícia, uvedená v názve zákona, bola k 1. januáru 2011 začlenená do Policajného zboru – § 287g). Upravuje vznik, zmeny a skončenie služobného pomeru, druhy štátnej služby (prípravná, stála, dočasná), podmienky prijatia, služobnú prísahu, hodnosti a povyšovanie, služobné hodnotenie, ustanovovanie do funkcií, prevedenie, preloženie, prevelenie a zálohy, služobnú disciplínu a disciplinárne konanie, majetkové priznania, čas služby, dovolenku a služobné voľno, služobný príjem a náhrady výdavkov, bezpečnosť a ochranu zdravia, starostlivosť o policajtov vrátane ochrany materstva a rodičovstva, náhradu škody, prieskumné konanie, postavenie odborových orgánov a osobitné konanie vo veciach služobného pomeru.
@@ -26,7 +28,7 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Podr
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 7. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Zrušené ustanovenia (napr. § 29, § 63, § 178 – § 184, § 200 – § 221, § 224, § 248, § 269, § 282) sa v komentári neuvádzajú.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 7. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Zrušené ustanovenia (napr. § 29, § 63, § 178 – § 184, § 200 – § 221, § 224, § 248, § 269, § 282) sa v komentári neuvádzajú.
 
 ## Licencia
 
