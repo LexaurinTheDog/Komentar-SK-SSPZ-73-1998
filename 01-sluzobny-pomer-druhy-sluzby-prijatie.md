@@ -444,6 +444,17 @@ Odsek 4 umožňuje preukázať nečlenstvo v strane, spôsobilosť na právne ú
 
 Odsek 8 umožňuje ministrovi výnimočne prijať občana na plnenie úloh kriminálneho spravodajstva aj bez splnenia podmienok podľa odseku 1 písm. a) až d) a f) – ide o osobitné prípady utajenej činnosti, pri ktorých štandardné požiadavky nemusia byť splniteľné.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/81/2025](https://obcan.justice.sk/content/public/item/f74294b2-75cd-48c8-97ea-d1bfcb99ad28) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-81-2025.md)
+  > „Pojem „spoľahlivý“ používa zákonodarca v zákone 73/1998 Z. z. separátne od ustanovení zákona č. 215/2002 Z. z., pričom tento pojem obsahovo vymedzuje v § 14 ods. 3 zákona č. 73/ 1998 Z. z.“
+  >
+  > „Ustanovenie § 14 ods. 1 písm. b) zákona č. 73/1998 Z. z. zaraďuje „spoľahlivosť“ štátneho občana ako jedno z kritérií, resp. jeho kvalít nevyhnutných na pôsobenie v Policajnom zbore.“
+  >
+  > „Zákonodarca teda zveril osobe (bezprostredne nadriadenému) vykonávajúcej služobné hodnotenie kompetenciu posudzovať spoľahlivosť policajta. Nie je … preto pravdou, že by bol NBÚ jediným orgánom kompetentným určovať spoľahlivosť osoby pre potreby zákona č. 73/1998 Z. z., a to preto, že nejde o identickú kategóriu ako v prípade zákona č. 215/2002 Z. z.“
+- *NSS SR* [7Ssk/98/2024](https://obcan.justice.sk/content/public/item/cfa16e82-8f5c-4f5c-9bfa-e29dc8ec7955) — 26. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-98-2024.md)
+  > „v zmysle § 14 ods. 1 zákona č. 73/1998 Z. z. je prijatie štátneho občana Slovenskej republiky do štátnej služby príslušníka PZ fakultatívne i v prípade splnenia všetkých zákonných podmienok prijatia, pričom prijímacie konanie sa v zmysle § 15 ods. 6 cit. zákona môže skončiť aj vydaním opatrenia - zamietnutím žiadosti o prijatie bez odôvodnenia.“
+
 ### § 14a
 
 **Znenie predpisu:**
@@ -571,6 +582,13 @@ Ustanovenie obsahuje **znenie služobnej prísahy**, ktorej zloženie je podmien
 Všetky znenia obsahujú sľub vernosti Slovenskej republike, záväzok čestnosti, statočnosti a disciplinovanosti, riadenia sa ústavou a zákonmi a pripravenosť nasadiť aj vlastný život. Odlišujú sa v ťažisku chránených hodnôt: policajná prísaha zdôrazňuje ochranu práv občanov, ich bezpečnosti a verejného poriadku, prísaha SIS ochranu ústavného zriadenia a prísaha NBÚ ochranu záujmov Slovenskej republiky.
 
 Prísaha nie je len slávnostným aktom; má priame právne účinky. Jej porušenie je hodnotené ako porušenie služobnej povinnosti a pri zvlášť hrubom spôsobe môže byť dôvodom na prepustenie (§ 192) a na neskoršie posúdenie spoľahlivosti pri opätovnom prijatí (§ 14 ods. 3 písm. d) bod 2).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Stk/5/2021](https://obcan.justice.sk/content/public/item/9b1f8774-01a0-4426-aa80-993b1cee7e09) — 28. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-5-2021.md)
+  > „Zákon č. 73/1998 Z.z. explicitne vyjadruje špecifické požiadavky pri výkone služby v Policajnom zbore pri ochrane práv občanov, a to až po nasadenie vlastného života. Služobná prísaha policajta je nielen jednou z podmienok vzniku služobného pomeru policajta, ale aj skutočným záväzkom, ktorým sa policajt zaviazal pri výkone služby riadiť. 37. Od služobnej prísahy policajta sa následne odvíjajú aj jeho služobné povinnosti uvedené v ustanoveniach § 47 a 48 ods. 3 zákona č. 73/1998 Z.z.“
+- *NSS SR* [4Stk/4/2024](https://obcan.justice.sk/content/public/item/e723f22b-7167-4e20-8618-41f66933ae64) — 20. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-4-2024.md)
+  > „Pre naplnenie predmetnej podmienky prepustenia je pritom irelevantné, že sa daného konania sťažovateľ dopustil mimo výkonu pracovnej činnosti, pretože kvalifikácia porušenia služobnej prísahy a služobnej povinnosti nie je viazaná len na výkon služobnej činnosti policajta. Súčasťou služobnej prísahy policajta v zmysle § 17 ods. 1 zákona č. 73/1998 Z. z. je aj sľub byť čestný, statočný a disciplinovaný a riadiť sa právnymi predpismi“
 
 ### § 18 — Príbuzenské a iné obdobné vzťahy policajtov v štátnej službe
 

@@ -162,6 +162,15 @@ Odsek 4 obsahuje uzavretý výpočet piatich možných záverov: spôsobilý/nes
 
 Odseky 5 a 6 určujú, kedy sa hodnotenie vykonáva: povinne pred skončením prípravnej služby a pri žiadosti o zaradenie z dočasnej do stálej služby (§ 10 ods. 2), ďalej najmenej raz za päť rokov a vždy pri závažných zmenách v spôsobilosti policajta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/135/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-135-2025.md)
+  > „Hodnotenie je zhrnutím sledovaných efektov, ktoré pri výkone služby v konkrétnom zaradení vykazoval, avšak jeho záver nie je výsledkom mechanického sčítania „plusov a mínusov“. Určujúcim môže a musí byť hoci len jeden nedostatok, ak v ňom ide o ukazovateľ, bez ktorého nemožno predpokladať, že príslušník na žiadúcej úrovni môže vykonávať doterajšiu funkciu alebo funkciu nižšiu, či vyššiu“
+- *NSS SR* [6Ssk/81/2025](https://obcan.justice.sk/content/public/item/f74294b2-75cd-48c8-97ea-d1bfcb99ad28) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-81-2025.md)
+  > „Následne ustanovenie § 27 ods. 2 písm. f) zákona č. 73/1998 Z. z. zaraďuje medzi posudzované skutočnosti, ktoré sú súčasťou služobného hodnotenia, práve spoľahlivosť policajta podľa § 14 ods. 2 a 3 zákona č. 73/1998 Z. z. Zákonodarca teda zveril osobe (bezprostredne nadriadenému) vykonávajúcej služobné hodnotenie kompetenciu posudzovať spoľahlivosť policajta.“
+- *NSS SR* [6Ssk/23/2025](https://obcan.justice.sk/content/public/item/982e03f3-c6f9-40bb-8dae-b66fde087079) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-23-2025.md)
+  > „vyplýva, že zákonodarca zveril autorovi služobného hodnotenia kompetenciu posudzovať/hodnotiť policajta komplexne, teda nielen s dopadom na výkon zastávanej funkcie, ale aj s kapacitou posudzovať potenciálny výkon akejkoľvek funkcie v štátnej službe.“
+
 ### § 28
 
 **Znenie predpisu:**
@@ -243,6 +252,15 @@ Ustanovenie upravuje **ustanovenie do funkcie** a odvolanie z nej. Podľa odseku
 Odsek 2 zveruje ustanovenie a odvolanie príslušnému nadriadenému podľa § 3. Odsek 3 ukladá ministrovi vydať zásady kariérneho postupu pre ustanovovanie do **riadiacich** funkcií; odsek 4 ich vylučuje pre SIS a NBÚ.
 
 Ustanovenie do funkcie má priamy vplyv na plat (funkčný plat podľa platovej triedy, § 85), na nárok na povýšenie (§ 23) a na príplatok za riadenie (§ 89). Zmena funkcie počas pomeru sa realizuje prevedením alebo preložením podľa § 35.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/170/2015](https://obcan.justice.sk/content/public/item/d51a19c6-b168-4095-8984-b6fb8c7ef889) — 22. 2. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-170-2015.md)
+  > „Zákonná úprava služobného pomeru príslušníkov ozbrojených zborov poskytuje príslušníkom v služobnom pomere nižšiu mieru ochrany, než je tomu u zamestnancov v pracovnom pomere“
+  >
+  > „dikcia zákona hovorí o ustanovení do „voľnej funkcie“ a nie do „primeranej“, resp. „adekvátnej funkcie“. Logickým výkladom citovaného ustanovenia preto dôvodne možno dospieť k záveru, že citované predpoklady sa posudzujú z hľadiska potrieb a požiadaviek pre danú voľnú funkciu, čo nemožno vykladať tak, že v prípade splnenia požadovaných kritérií je automaticky nárokovateľná adekvátna voľná funkcia.“
+  >
+  > „Ustanovenie do adekvátnej funkcie nie je nárokovateľné, avšak takéto ustanovenie nemá mať charakter kvázi disciplinárneho postihu.“
 
 ### § 33a — Vymenovanie do funkcie a zánik výkonu funkcie prezidenta Policajného zboru
 
@@ -477,6 +495,11 @@ Odsek 2 dáva ministrovi osobitnú právomoc previesť alebo preložiť **nadria
 Odseky 4 až 6 diferencujú dôvody podľa druhu štátnej služby: pri prípravnej službe sa uplatnia len dôvody podľa písm. a), f) a g), pri stálej všetky, pri dočasnej len písm. a), e) a f). Odseky 7 a 8 umožňujú prevedenie alebo preloženie na vlastnú žiadosť alebo so súhlasom policajta; späťvzatie je možné len pred rozhodnutím a so súhlasom nadriadeného. Odsek 9 určuje technické vykonanie – odvolaním z doterajšej funkcie a ustanovením do novej podľa § 33.
 
 Odsek 10 chráni príjem: pri zmene funkcie pre organizačnú zmenu alebo stratu zdravotnej spôsobilosti patrí policajtovi ešte šesť mesiacov doterajší služobný plat, ak je výhodnejší, okrem prípadu, keď mu patrí náhrada za stratu na služobnom plate podľa § 20 zákona č. 328/2002 Z. z. Ak nemožno policajta previesť ani preložiť, nasleduje zaradenie do zálohy (§ 43) a v krajnom prípade prepustenie (§ 192).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/72/2025](https://obcan.justice.sk/content/public/item/7c1ab6e5-b710-4ba0-9dc8-901d38bffd1d) — 17. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-72-2025.md)
+  > „Dôvod uvedený v § 35 ods. 2 zák. č 73/1998 Z. z. nie je totožný s dôvodmi uvedenými v odseku 1 tohto ustanovenia, prípadne v § 52 alebo § 192 cit. zákona. V prípade naplnenia niektorého z dôvodov taxatívne vymenovaných v ustanovení § 35 ods. 1 zákona č. 73/1998 Z. z. treba postupovať práve podľa § 35 ods. 1 aj vtedy, ak ide o nadriadeného. Ak totiž nastane niektorý z dôvodov ustanovených v § 35 ods. 1 cit. zákona, zákon použitými slovesnými tvarmi „prevedie“ a „preloží“ ustanovuje obligatórnosť postupu podľa tohto ustanovenia, kým zo znenia § 35 ods. 2 cit. zákona vyplýva len fakultatívna možnosť ministra previesť alebo preložiť nadriadeného na inú funkciu, ak to vyžaduje dôležitý záujem služby.“
 
 ### § 36 — Prevelenie
 

@@ -1,4 +1,43 @@
-# Judikatúra NS SR
+# Judikatúra citovaná v komentári (SSPZ-73-1998)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 30 rozhodnutí, 38 citácií pri 20 z 309 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [3Sžk/4/2017](NS-SR-3Sžk-4-2017.md) | 21. 2. 2018 | rozsudok | § 225 | [NS-SR-3Sžk-4-2017.md](NS-SR-3Sžk-4-2017.md) |
+| NS SR | [3Sžo/170/2015](NS-SR-3Sžo-170-2015.md) | 22. 2. 2017 | rozsudok | § 33 | [NS-SR-3Sžo-170-2015.md](NS-SR-3Sžo-170-2015.md) |
+| NS SR | [4Asan/22/2019](NS-SR-4Asan-22-2019.md) | 2. 6. 2020 | rozsudok | § 52 | [NS-SR-4Asan-22-2019.md](NS-SR-4Asan-22-2019.md) |
+| NS SR | [4Sžk/2/2019](NS-SR-4Sžk-2-2019.md) | 5. 11. 2019 | rozsudok | § 56 | [NS-SR-4Sžk-2-2019.md](NS-SR-4Sžk-2-2019.md) |
+| NS SR | [5Sžk/20/2019](NS-SR-5Sžk-20-2019.md) | 25. 3. 2021 | rozsudok | § 238; § 233 | [NS-SR-5Sžk-20-2019.md](NS-SR-5Sžk-20-2019.md) |
+| NS SR | [5Sžk/27/2018](NS-SR-5Sžk-27-2018.md) | 29. 10. 2019 | rozsudok | § 266 | [NS-SR-5Sžk-27-2018.md](NS-SR-5Sžk-27-2018.md) |
+| NS SR | [6Sžo/193/2015](NS-SR-6Sžo-193-2015.md) | 27. 9. 2017 | rozsudok | § 266 | [NS-SR-6Sžo-193-2015.md](NS-SR-6Sžo-193-2015.md) |
+| NS SR | [8Sžik/1/2016](NS-SR-8Sžik-1-2016.md) | 31. 5. 2018 | rozsudok | § 237 | [NS-SR-8Sžik-1-2016.md](NS-SR-8Sžik-1-2016.md) |
+| NSS SR | [10Asan/20/2020](NSS-SR-10Asan-20-2020.md) | 30. 3. 2022 | rozsudok | § 243 | [NSS-SR-10Asan-20-2020.md](NSS-SR-10Asan-20-2020.md) |
+| NSS SR | [10Asan/9/2020](NSS-SR-10Asan-9-2020.md) | 14. 12. 2021 | rozsudok | § 242 | [NSS-SR-10Asan-9-2020.md](NSS-SR-10Asan-9-2020.md) |
+| NSS SR | [1Asan/20/2021](NSS-SR-1Asan-20-2021.md) | 2. 2. 2022 | rozsudok | § 56 | [NSS-SR-1Asan-20-2021.md](NSS-SR-1Asan-20-2021.md) |
+| NSS SR | [1Sžk/16/2020](NSS-SR-1Sžk-16-2020.md) | 9. 2. 2022 | rozsudok | § 243 | [NSS-SR-1Sžk-16-2020.md](NSS-SR-1Sžk-16-2020.md) |
+| NSS SR | [2Asan/14/2020](NSS-SR-2Asan-14-2020.md) | 2. 2. 2022 | rozsudok | § 247a; § 191 | [NSS-SR-2Asan-14-2020.md](NSS-SR-2Asan-14-2020.md) |
+| NSS SR | [4Stk/4/2024](NSS-SR-4Stk-4-2024.md) | 20. 3. 2025 | rozsudok | § 17 | [NSS-SR-4Stk-4-2024.md](NSS-SR-4Stk-4-2024.md) |
+| NSS SR | [4Stk/5/2021](NSS-SR-4Stk-5-2021.md) | 28. 6. 2022 | rozsudok | § 17 | [NSS-SR-4Stk-5-2021.md](NSS-SR-4Stk-5-2021.md) |
+| NSS SR | [6Ssk/102/2022](NSS-SR-6Ssk-102-2022.md) | 27. 7. 2023 | rozsudok | § 189 | [NSS-SR-6Ssk-102-2022.md](NSS-SR-6Ssk-102-2022.md) |
+| NSS SR | [6Ssk/111/2025](NSS-SR-6Ssk-111-2025.md) | 25. 9. 2025 | rozsudok | § 233; § 247a | [NSS-SR-6Ssk-111-2025.md](NSS-SR-6Ssk-111-2025.md) |
+| NSS SR | [6Ssk/117/2025](NSS-SR-6Ssk-117-2025.md) | 18. 12. 2025 | rozsudok | § 192; § 238; § 193 | [NSS-SR-6Ssk-117-2025.md](NSS-SR-6Ssk-117-2025.md) |
+| NSS SR | [6Ssk/135/2025](NSS-SR-6Ssk-135-2025.md) | 29. 1. 2026 | uznesenie | § 27 | [NSS-SR-6Ssk-135-2025.md](NSS-SR-6Ssk-135-2025.md) |
+| NSS SR | [6Ssk/23/2025](NSS-SR-6Ssk-23-2025.md) | 27. 8. 2025 | rozsudok | § 27 | [NSS-SR-6Ssk-23-2025.md](NSS-SR-6Ssk-23-2025.md) |
+| NSS SR | [6Ssk/39/2025](NSS-SR-6Ssk-39-2025.md) | 30. 7. 2025 | rozsudok | § 47 | [NSS-SR-6Ssk-39-2025.md](NSS-SR-6Ssk-39-2025.md) |
+| NSS SR | [6Ssk/81/2025](NSS-SR-6Ssk-81-2025.md) | 27. 8. 2025 | rozsudok | § 27; § 14 | [NSS-SR-6Ssk-81-2025.md](NSS-SR-6Ssk-81-2025.md) |
+| NSS SR | [6Ssk/9/2022](NSS-SR-6Ssk-9-2022.md) | 27. 7. 2023 | rozsudok | § 238; § 243 | [NSS-SR-6Ssk-9-2022.md](NSS-SR-6Ssk-9-2022.md) |
+| NSS SR | [6Ssk/90/2025](NSS-SR-6Ssk-90-2025.md) | 20. 11. 2025 | rozsudok | § 192 | [NSS-SR-6Ssk-90-2025.md](NSS-SR-6Ssk-90-2025.md) |
+| NSS SR | [7Ssk/175/2022](NSS-SR-7Ssk-175-2022.md) | 20. 12. 2023 | rozsudok | § 47 | [NSS-SR-7Ssk-175-2022.md](NSS-SR-7Ssk-175-2022.md) |
+| NSS SR | [7Ssk/38/2024](NSS-SR-7Ssk-38-2024.md) | 26. 3. 2025 | rozsudok | § 225 | [NSS-SR-7Ssk-38-2024.md](NSS-SR-7Ssk-38-2024.md) |
+| NSS SR | [7Ssk/72/2025](NSS-SR-7Ssk-72-2025.md) | 17. 12. 2025 | rozsudok | § 35 | [NSS-SR-7Ssk-72-2025.md](NSS-SR-7Ssk-72-2025.md) |
+| NSS SR | [7Ssk/89/2022](NSS-SR-7Ssk-89-2022.md) | 27. 6. 2023 | rozsudok | § 266 | [NSS-SR-7Ssk-89-2022.md](NSS-SR-7Ssk-89-2022.md) |
+| NSS SR | [7Ssk/98/2024](NSS-SR-7Ssk-98-2024.md) | 26. 3. 2025 | rozsudok | § 14 | [NSS-SR-7Ssk-98-2024.md](NSS-SR-7Ssk-98-2024.md) |
+| NSS SR | [8Asan/10/2021](NSS-SR-8Asan-10-2021.md) | 26. 5. 2026 | rozsudok | § 192; § 193 | [NSS-SR-8Asan-10-2021.md](NSS-SR-8Asan-10-2021.md) |
+
+## Starší výber judikatúry
 
 Výber z odôvodnení rozhodnutí. Použiteľnosť na konkrétny prípad a časové znenie predpisu treba overiť osobitne.
 
@@ -7,3 +46,7 @@ Výber z odôvodnení rozhodnutí. Použiteľnosť na konkrétny prípad a časo
 | [§ 56](../03-sluzobna-disciplina.md#jud-sk-131338) | [5Sžk/32/2017](NS-SR-5Sžk-32-2017.md) | 2019-04-30 | [PDF, s. 6](https://www.nsud.sk/data/att/88a/525167.a4fa03.pdf#page=6) |
 | [§ 190](../09-skoncenie-pomeru-prieskum-odbory.md#jud-sk-126832) | [7Sžk/1/2019](NS-SR-7Sžk-1-2019.md) | 2020-04-21 | [PDF, s. 8](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf#page=8) |
 | [§ 241](../10-konanie-vo-veciach-sluzobneho-pomeru.md#jud-sk-166734) | [8Sžo/35/2013](NS-SR-8Sžo-35-2013.md) | 2014-08-20 | [PDF, s. 6](https://www.nsud.sk/data/att/6de/695327.0fde61.pdf#page=6) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (150):** § 1, § 6, § 9, § 11, § 12, § 13, § 19, § 24, § 25, § 26, § 33b, § 33k, § 36, § 36a, § 38, § 41, § 42, § 45, § 48, § 48a, § 51, § 53, § 66, § 67, § 70, § 76, § 77, § 78, § 80, § 83, § 88a, § 89, § 90, § 93, § 93a, § 94, § 96, § 99, § 99a, § 100, § 101, § 102b, § 102c, § 103, § 104, § 105, § 107, § 108, § 109, § 110, § 111, § 114, § 116, § 117, § 118, § 119, § 120, § 120a, § 121, § 122, § 123, § 124, § 125, § 126, § 127, § 128, § 129, § 131, § 132, § 133, § 134, § 138, § 139, § 140, § 141c, § 141d, § 142c, § 144, § 145, § 145a, § 145b, § 147, § 148, § 149, § 153, § 154, § 155, § 156, § 161, § 168, § 171, § 172, § 177, § 185, § 186, § 187, § 194, § 197, § 198, § 198a, § 198b, § 230, § 241, § 253, § 257, § 258, § 259, § 260, § 261, § 265, § 267, § 267a, § 268, § 271, § 274, § 275, § 276, § 276a, § 276b, § 276c, § 276d, § 277, § 278, § 279, § 279a, § 280, § 281, § 283, § 285, § 286, § 287, § 287a, § 287b, § 287c, § 287e, § 287f, § 287g, § 287h, § 287i, § 287j, § 287k, § 287l, § 287m, § 287n, § 287o, § 287p, § 287r, § 287s, § 288, § 289
+
+Ďalších 139 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.

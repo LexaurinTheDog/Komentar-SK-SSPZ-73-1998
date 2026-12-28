@@ -388,6 +388,15 @@ Odsek 4 určuje okamih doručenia – prevzatie alebo odmietnutie prijatia; pri 
 
 Príklad: Rozhodnutie o prepustení je uložené na pošte v pondelok. Ak si ho policajt nevyzdvihne, považuje sa za doručené v stredu, čo je rozhodujúce pre lehotu podľa § 192 ods. 5 a začiatok lehoty na skončenie pomeru podľa § 194 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/89/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-89-2022.md)
+  > „Podľa kasačného súdu tak z citovanej judikatúry vyplýva, že za tretí deň od uloženia v zmysle § 266 ods. 4 zákona č. 73/1998 Z. z. treba - v súlade so všeobecným jazykovým významom radovej číslovky - rozumieť v poradí tretí deň nasledujúci po dni uloženia písomnosti na pošte.“
+- *NS SR* [5Sžk/27/2018](https://www.nsud.sk/data/att/532/519024.24c4a8.pdf) — 29. 10. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-27-2018.md)
+  > „Kasačný súd v súvislosti s inštitútom náhradného doručenia poukazuje na svoju ustálenú judikatúru, v zmysle ktorej trojdňová úložná lehota začína plynúť dňom, ktorý nasleduje po upovedomení adresáta o uložení písomnosti. Ide o zákonnú lehotu, ktorú správny orgán nemôže predĺžiť. Táto procesná lehota končí uplynutím posledného dňa lehoty. Účinky fikcie doručenia nastanú len za predpokladu, že adresát mal reálnu možnosť si písomnosť v tejto lehote vyzdvihnúť, ale tak neurobil.“
+- *NS SR* [6Sžo/193/2015](https://obcan.justice.sk/content/public/item/fb4c5d13-db6a-4982-aa8a-08c77f96985a) — 27. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-193-2015.md)
+  > „Najvyšší súd konštatuje, že pre účinné oznámenie rozhodnutia vyhlásením (podľa § 266 ods. 2 zákona č. 73/1998 Z. z.) nie je rozhodujúce, či text rozhodnutia prečíta policajtovi jeho nadriadený alebo si ho policajt prečíta sám v prítomnosti nadriadeného, ktorý mu toto rozhodnutie vyhlasuje. Podstatné je, aby bol policajt oboznámený s jeho obsahom, nakoľko toto je účelom vyhlásenia rozhodnutia. Nedodržanie formy oznámenia rozhodnutia by malo závažný následok v prípade, ak by rozhodnutie, pre ktoré zákon ustanovuje formu jeho oznámenia doručením, správny orgán oznámil len vyhlásením.“
+
 ### § 267 — Osobitné spôsoby vykazovania údajov
 
 **Znenie predpisu:**

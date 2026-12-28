@@ -44,6 +44,15 @@ Odsek 2 vyjadruje **zásadu nestrannosti**: oprávnený orgán posudzuje rovnako
 
 Porušenie týchto zásad (napr. nevykonanie navrhnutých dôkazov, opomenutie okolností v prospech policajta) je dôvodom na zrušenie rozhodnutia v odvolacom konaní (§ 243 ods. 3 a 4). Na zásadu nadväzujú osobitné ustanovenia o objektívnom zistení stavu pred uložením disciplinárneho opatrenia (§ 56 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/111/2025](https://obcan.justice.sk/content/public/item/5fa86c73-0883-4188-9814-84ff75442b63) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-111-2025.md)
+  > „Zo znenia citovaného ustanovenia nemožno automaticky vyvodiť právo žalobcu na to, aby bol prítomným pri vypočutí svedkov, resp. aby oprávnený orgán vyhodnotil ním predložené čestné vyhlásenia kolegov spôsobom, ktorý očakával žalobca.“
+  >
+  > „Zákon pre toto konanie neustanovuje (obligatórne) uskutočnenie ústneho pojednávania.“
+- *NS SR* [5Sžk/20/2019](https://www.nsud.sk/data/att/368/504219.6d1237.pdf) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-20-2019.md)
+  > „Vo vzťahu k odborným nálezom, správam a vyjadreniam kasačný súd uvádza, že nemožno všeobecne konštatovať, že tieto sú za každých okolností správne a objektívne, najmä s prihliadnutím na situáciu, keď sú v rozpore s inými odbornými nálezmi, správami alebo vyjadreniami alebo je ich správnosť namietaná účastníkom konania.“
+
 ### § 234 — Podanie
 
 **Znenie predpisu:**
@@ -110,6 +119,11 @@ Odsek 3 umožňuje sprístupniť spis aj iným osobám, ak preukážu právne d�
 
 Právo nahliadať do spisu je predpokladom účinnej obrany, napr. pri vyjadrení k návrhu na prepustenie (§ 193 ods. 2) alebo pri disciplinárnom konaní (§ 56 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžik/1/2016](https://obcan.justice.sk/content/public/item/0bd88c69-33f0-44cc-b430-217c2f04885a) — 31. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžik-1-2016.md)
+  > „Aj podľa názoru odvolacieho súdu prvostupňový súd dospel k správnemu právnemu záveru, že predmetnú žiadosť žalobcu bolo potrebné vyhodnotiť postupom cez predmetné ustanovenie § 237 ods. 2 zákona č. 73/1998 Z.z., nakoľko správne podľa obsahu žiadosti išlo o nahliadnutie žalobcu ako účastníka konania do svojej spisovej dokumentácie so žiadosťou o vyhotovenie fotokópie spisu, bez ohľadu na to, že žalobca chcel tento spis sprístupniť, resp. vyhotoviť fotokópie tohto spisu podľa zákona č. 211/2000 Z.z.. Aj podľa názoru súdu ide v predmetnom zákone o zákon špeciálny - lex specialis k zákonu č. 211/2000 Z.z..“
+
 ### § 238 — Dôkazy
 
 **Znenie predpisu:**
@@ -129,6 +143,15 @@ Ustanovenie upravuje **dokazovanie**. Podľa odseku 1 môžu ako dôkaz slúži�
 Odsek 2 demonštratívne vymenúva dôkazné prostriedky: výpovede a vyjadrenia osôb vrátane účastníkov, odborné a znalecké posudky, správy, vyjadrenia a potvrdenia orgánov, listiny, veci a obhliadku. Odsek 3 priznáva účastníkovi právo navrhovať dôkazy.
 
 Odsek 4 zakotvuje zásadu **voľného hodnotenia dôkazov** – každý dôkaz jednotlivo a všetky vo vzájomnej súvislosti. Oprávnený orgán musí v odôvodnení uviesť, akými úvahami sa pri hodnotení dôkazov riadil (§ 241 ods. 3). Ak nevykoná dôkaz navrhnutý účastníkom, mal by to odôvodniť, inak môže ísť o porušenie zásady úplného zistenia stavu (§ 233).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/117/2025](https://obcan.justice.sk/content/public/item/2a8558b7-97bf-48a2-b567-7013c2e5cc0b) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-117-2025.md)
+  > „V zmysle § 238 ods. 1 zákona č. 73/ 1998 Z.z. za dôkaz môžu slúžiť všetky prostriedky, ktorými možno zistiť a objasniť skutočný stav veci a ktoré sú v súlade s právnymi predpismi. Toto ustanovenie pripúšťa použitie aj dôkazného materiálu zadováženého z prebiehajúceho trestného konania, a to aj s poukazom na rozsudok Najvyššieho súdu Slovenskej republiky z 27. augusta 2015, sp. zn. 7Sžo/23/2014, podľa ktorého, ak sú pre účely takéhoto konania využité dôkazy z trestného konania, tieto podliehajú hodnoteniu v zmysle § 238 ods. 4 menovaného zákona“
+- *NSS SR* [6Ssk/9/2022](https://obcan.justice.sk/content/public/item/3ac8a000-0ae8-442f-97f6-b49b92a3ae86) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-9-2022.md)
+  > „Krajský súd uzavrel, že zákon č. 73/1998 Z. z. nezveruje disciplinárnemu orgánu právomoc predvolať alebo zabezpečiť fyzickú osobu na účel podania výpovede, ani povinnosť fyzickej osoby vypovedať ako svedok, ani oprávnenie účastníkovi konania klásť svedkom na ústnom pojednávaní otázky. Tento záver krajského súdu je s poukazom na absentujúcu zákonnú úpravu správny a nie je mu možné nič vytknúť. V konaniach vo veciach služobného pomeru môžu ako dôkaz slúžiť výpovede, vyjadrenia osôb vrátane účastníkov konania, tak ako demonštratívne ustanovuje § 238 ods. 2 zákona č. 73/1998 Z. z V ustanoveniach zákona však absentuje oprávnenie, ako získať predmetné výpovede.“
+- *NS SR* [5Sžk/20/2019](https://www.nsud.sk/data/att/368/504219.6d1237.pdf) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-20-2019.md)
+  > „Hodnotenie dôkazov v zmysle zásady voľného hodnotenia dôkazov nemôže byť však svojvoľné. Orgán verejnej správy môže pristúpiť k hodnoteniu dôkazov v zmysle zásady voľného hodnotenia dôkazov až potom, ako vykonal všetky úkony s cieľom odstrániť existujúce rozpory v skutkových zisteniach. Hodnotenie dôkazov predstavuje zložitý myšlienkový postup, v rámci ktorého orgán verejnej správy na základe svojich logických, systematických a historických úsudkov v zmysle zákonnej úpravy vychádzajúc z účelu zákona, určité tvrdenia prijíma a iné odmieta, pričom zistenia a závery musia byť uvedené a zdôvodnené v odôvodnení rozhodnutia.“
 
 ### § 238a
 
@@ -206,11 +229,6 @@ Odsek 2 priznáva svedkovi náhradu hotových výdavkov a ušlého zárobku, kto
 >
 > (7) Rozhodnutie je vykonateľné, ak nadobudlo právoplatnosť alebo ak odvolanie nemá odkladný účinok.
 
-**Judikatúra (z miestnych zdrojov) — § 241**
-
-- <a name="jud-sk-166734"></a>*NS SR* [8Sžo/35/2013](https://www.nsud.sk/data/att/6de/695327.0fde61.pdf#page=6) — 2014-08-20, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-8Sžo-35-2013.md)
-  > „Nemožno za súladné s § 241 ods. 3 zákona č. 73/1998 Z. z. považovať odôvodnenie obsahujúce len všeobecnú konštatáciu, že z porovnania popisu služobnej činnosti a pracovnej náplne je zrejmé, že sa v žiadnom prípade nemôže jednať o rovnaké, ani obdobné pracovné činnosti bez podrobnejšieho vymedzenia dôvodov.“
-
 **Výklad:**
 
 Ustanovenie upravuje **náležitosti a účinky rozhodnutia**. Podľa odseku 1 musí byť rozhodnutie v súlade s právnymi predpismi, vychádzať zo skutočného stavu a obsahovať výrok, odôvodnenie a poučenie o odvolaní; ďalej údaje o vydávajúcom orgáne, dátum, označenie policajta, podpis s hodnosťou, menom a funkciou a odtlačok pečiatky so štátnym znakom. Pri príslušníkoch SIS možno meno nahradiť iným vhodným označením, ak má totožnosť zostať utajená.
@@ -259,6 +277,13 @@ Odsek 6 určuje, že odvolanie spravidla **nemá odkladný účinok**, s výnimk
 
 Odsek 7 umožňuje autoremedúru, ak prvostupňový orgán odvolaniu v plnom rozsahu vyhovie; inak ho do 30 dní predloží odvolaciemu orgánu. Proti rozhodnutiu o odvolaní sa nemožno ďalej odvolať (odsek 8). Odvolanie možno vziať späť, potom ho však nemožno podať znova (odsek 9).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Asan/9/2020](https://obcan.justice.sk/content/public/item/5dc91623-154d-404a-abcf-8ddb855da662) — 14. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Asan-9-2020.md)
+  > „Kasačný súd vo všeobecnosti konštatuje, že určitá skutková okolnosť, vrátane práceneschopnosti, môže byť závažným dôvodom, pre ktorý možno odpustiť zmeškanie lehoty v zmysle § 242 ods. 5 zákona č. 73/1998 Z.z.“
+  >
+  > „Ospravedlniteľnosť dôvodu zmeškania lehoty je potrebné posúdiť podľa okolností konkrétneho prípadu s poukazom na preukázané skutkové okolnosti, pričom dôkazné bremeno na preukázanie závažnosti dôvodu, pre ktorý bola zmeškaná lehota zaťažuje sťažovateľa.“
+
 ### § 243 — Orgány, ktoré uskutočňujú konanie v odvolacom konaní a rozhodujú v ňom
 
 **Znenie predpisu:**
@@ -280,6 +305,17 @@ Ustanovenie upravuje **odvolací orgán a odvolacie konanie**. Podľa odseku 1 j
 Podľa odseku 3 preskúma odvolací orgán napadnuté rozhodnutie **v celom rozsahu**, nie len v rozsahu odvolacích námietok, a podľa potreby doplní konanie. Odsek 4 mu umožňuje rozhodnutie zmeniť, zrušiť alebo odvolanie zamietnuť a rozhodnutie potvrdiť. Zákon nezakazuje zmenu v neprospech odvolateľa (reformatio in peius), čo treba vziať do úvahy pri rozhodovaní o podaní odvolania.
 
 Odsek 5 umožňuje zrušiť rozhodnutie a vrátiť vec prvostupňovému orgánu, ak je to vhodnejšie z dôvodu rýchlosti alebo hospodárnosti; prvostupňový orgán je viazaný právnym názorom odvolacieho orgánu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/9/2022](https://obcan.justice.sk/content/public/item/3ac8a000-0ae8-442f-97f6-b49b92a3ae86) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-9-2022.md)
+  > „Dôvody, na základe ktorých poradná komisia po prerokovaní zaujme svoje stanovisko k odvolaniu sa nemusia zhodovať s dôvodmi, z ktorých odvolací orgán o odvolaní rozhodne. Stanovisko poradnej komisie má len odporúčací charakter, pričom odvolací orgán nie je viazaný názorom senátu poradnej komisie.“
+- *NSS SR* [10Asan/20/2020](https://obcan.justice.sk/content/public/item/6f585af6-e09c-41c1-ad28-b77dde1b1ea3) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Asan-20-2020.md)
+  > „Ak bol žalobca presvedčený o prieťahoch v konaní, ktoré napádanému rozhodnutiu predchádzalo, mohol sa obrátiť na správny súd so žalobou proti nečinnosti orgánu verejnej správy (§ 242 a nasl. SSP) a domáhať sa jej odstránenia, čo však neurobil. Navyše lehota 60 dní uvedená v § 243 ods. 2 zákona č. 73/1998 Z. z. je uvedená ako lehota, v ktorej má odvolací orgán rozhodnúť „spravidla“
+- *NSS SR* [1Sžk/16/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 9. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžk-16-2020.md)
+  > „prvostupňové personálne konanie spolu s druhostupňovým správnym konaním tvorí jeden celok, čo napokon vyplýva z § 243 ods. 3 zákona č. 73/1998 Z.z.“
+  >
+  > „Ak sa odvolací orgán v rámci odvolacieho konania zaoberal iba skutočnosťami, ktoré existovali v čase prvostupňového konania, ale nie i tými, ktoré vyšli najavo v odvolacom konaní, je potom jeho postup porušením procesných pravidiel správneho konania.“
 
 ### § 244 — Rozklad
 
@@ -362,3 +398,12 @@ Splnomocnenie je obmedzené na podrobnosti; základné procesné inštitúty (ú
 Ustanovenie vylučuje použitie **všeobecného predpisu o správnom konaní** – zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) – na konanie podľa tohto zákona, s výnimkou výkonu rozhodnutia. Konanie vo veciach služobného pomeru je teda samostatným procesným režimom upraveným v § 231 až § 247 a správny poriadok ho nedopĺňa ani subsidiárne.
 
 Dôsledkom je, že pri medzerách v úprave (napr. ohľadne prerušenia konania alebo predbežných opatrení) nemožno automaticky siahnuť po správnom poriadku; treba vychádzať z textu tohto zákona, jeho vykonávacieho predpisu (§ 247) a všeobecných zásad. Výkon rozhodnutí vydaných v služobnom konaní (napr. vymáhanie náhrady škody alebo nákladov na vzdelávanie) sa však riadi správnym poriadkom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Asan/14/2020](https://obcan.justice.sk/content/public/item/a40df178-ec5c-411a-bce9-b28c64b3b183) — 2. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Asan-14-2020.md)
+  > „Z uvedeného je možné aj metódou logického výkladu dovodiť, že prípadný extenzívny výklad nemôže byť ani podporne koncipovaný na subsidiárnom použití Správneho poriadku na správne konanie v predmetnej veci, keďže je zrejmé, že zákonodarca volil mimoriadne exaktný jazyk, kedy aplikáciu Správneho poriadku na konania podľa zákona č. 73/1998 Z.z. v plnom rozsahu vylúčil (s výnimkou núteného výkonu). 27. Práve špecifickosť rozhodovacích procesov vo veciach ozbrojených zborov a ich príslušníkov je z pohľadu kasačného súdu už dlhodobo tak významnou okolnosťou, ktorá vytvára legitímne určovacie kritérium aj v rámci výkladu procesno-právnych ustanovení.“
+- *NSS SR* [6Ssk/111/2025](https://obcan.justice.sk/content/public/item/5fa86c73-0883-4188-9814-84ff75442b63) — 25. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-111-2025.md)
+  > „Jedná sa o osobitný druh administratívneho konania v zmysle § 3 ods. 1 písm. a) SSP, na ktorý sa subsidiárne nevzťahuje (okrem výkonu rozhodnutia) všeobecný predpis o správnom konaní“
+  >
+  > „Zákon explicitne neustanovuje za dôkaz výsluch svedka, ako je tomu v § 34 ods. 2 a § 35 správneho poriadku, ale hovorí o výpovedi a vyjadrení. Pod takýmito pojmami možno preto akceptovať aj zaznamenanie výpovede svedkov vo formálnej podobe úradných záznamov.“

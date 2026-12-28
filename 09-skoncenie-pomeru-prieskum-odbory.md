@@ -36,16 +36,20 @@ Služobný pomer teda nemožno skončiť dohodou ani výpoveďou v zmysle pracov
 
 Odsek 2 obmedzuje spôsoby skončenia pri **prezidentovi Policajného zboru** a **riaditeľovi Úradu inšpekčnej služby** len na uvoľnenie, stratu hodnosti a úmrtie. Ich služobný pomer teda nemožno skončiť prepustením; nadriadený ich však môže odvolať z funkcie (§ 33a ods. 7 a 8, § 33b ods. 7 a 8), po čom sa postupuje podľa § 35 ods. 1 písm. k) alebo § 43 ods. 1 písm. e) a f).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/102/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-102-2022.md)
+  > „zákon č. 73/1998 Z. z. v ustanovení § 189 taxatívne vymenúva jednotlivé druhy skončenia služobného pomeru, pričom jedným z rozlišujúcich kritérií uvedených druhov je aj miera diskrécie alebo úvahy, či už policajta alebo správneho orgánu pri aplikácii príslušného druhu skončenia.“
+  >
+  > „prvé tri druhy menované v označenom ustanovení (§ 189 ods. 1 písm. a/ až c/ zákona č. 73/1998 Z. z.) sú primárne závislé od vôle, či už policajta alebo správneho orgánu, ktorých rozhodnutie je buď materiálne (čo do odôvodnenia) neobmedzené“
+  >
+  > „alebo je obmedzené taxatívne vymenovanými dôvodmi (konkrétne pre skončenie služobného pomeru prepustením splnenie niektorej z podmienok uvedených v § 192 zákona č. 73/1998 Z. z.).“
+
 ### § 190 — Zrušenie služobného pomeru v skúšobnej dobe
 
 **Znenie predpisu:**
 
 > V skúšobnej dobe môže nadriadený alebo policajt zrušiť služobný pomer písomne aj bez uvedenia dôvodov. S tehotnou policajtkou, policajtkou do konca deviateho mesiaca po pôrode a dojčiacou policajtkou môže nadriadený skončiť služobný pomer v skúšobnej dobe len vo výnimočných prípadoch, ktoré nesúvisia s jej tehotenstvom alebo materstvom, a musí ho náležite odôvodniť, inak je neplatné. Služobný pomer sa končí uplynutím troch kalendárnych dní nasledujúcich po dni doručenia písomného oznámenia nadriadeného alebo policajta, vždy však najneskôr uplynutím skúšobnej doby; ustanovenia § 266 ods. 3 a 4 sa použijú primerane.
-
-**Judikatúra (z miestnych zdrojov) — § 190**
-
-- <a name="jud-sk-126832"></a>*NS SR* [7Sžk/1/2019](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf#page=8) — 2020-04-21, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžk-1-2019.md)
-  > „Základným predpokladom pre neskoršie platné skončenie služobného pomeru v skúšobnej dobe v zmysle § 190 zákona č. 73/1998 Z. z. je preto určenie skúšobnej doby v súlade s príslušnými ustanoveniami tohto zákona.“
 
 **Výklad:**
 
@@ -88,6 +92,13 @@ Odsek 7 určuje dvojmesačnú lehotu na skončenie pomeru, ktorá začína plyn�
 Pri uvoľnení musí policajt zohľadniť prípadný záväzok zotrvania po štúdiu (§ 142b) – uvoľnenie pred jeho splnením zakladá povinnosť uhradiť náklady (§ 143), ktorú môže služobný úrad v osobitných prípadoch znížiť alebo odpustiť (§ 143 ods. 4).
 
 Príklad: Policajt doručí žiadosť o uvoľnenie 10. marca. Lehota začne plynúť 1. apríla a pomer sa skončí 31. mája, ak sa nedohodnú na skoršom dni.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Asan/14/2020](https://obcan.justice.sk/content/public/item/a40df178-ec5c-411a-bce9-b28c64b3b183) — 2. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Asan-14-2020.md)
+  > „Samotná žiadosť o uvoľnenie zo služobného pomeru podľa § 191 zákona č. 73/1998 Z.z. nie je zavŕšením procesu uvoľnenie,“
+  >
+  > „ale len jeho iniciačným prvkom. Zákon totiž aj takýchto prípadoch predpokladá, že o uvoľnení príslušníka Policajného zboru bude vydané riadne rozhodnutie (a to v lehote jedného mesiaca o doručenia jeho žiadosti o uvoľnenie). 33. Na rozdiel od výpovede v bežných pracovnoprávnych vzťahoch súkromnoprávnej povahy (kde výpoveď je jednostranným úkonom), uvoľnenie zo služobného pomeru je administratívnym postupom, ktorý začína na návrh policajta (žiadosti podľa § 191 ods. 1 zákona - ako príslušníka Policajného zboru) a je zavŕšené verejno-mocenským aktom (rozhodnutím - podľa § 191 ods. 8 zákona).“
 
 #### Prepustenie
 
@@ -135,6 +146,19 @@ Odsek 5 obsahuje **prekluzívne lehoty** pri dôvodoch d) až g): rozhodnúť a 
 
 Príklad: Policajt je právoplatne odsúdený za úmyselný trestný čin s podmienečným trestom. Nadriadený sa o tom dozvie 1. marca; prepustenie musí byť policajtovi doručené najneskôr 1. septembra, inak právo prepustiť z tohto dôvodu zanikne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/117/2025](https://obcan.justice.sk/content/public/item/2a8558b7-97bf-48a2-b567-7013c2e5cc0b) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-117-2025.md)
+  > „Konanie o prepustení policajta sa považuje za samostatné konanie upravené zákonom č. 73/ 1998 Z.z., ktoré je nezávislé od iných druhov konaní (napríklad od trestného konania podľa ustanovení Trestného poriadku). Zákonné predpoklady prepustenia musia byť dané v čase … rozhodovania o prepustení a nie sú závislé od výsledku prípadného trestného konania, keďže porušenie služobnej prísahy, respektíve služobnej povinnosti nemusí nutne dosahovať intenzitu trestného činu.“
+  >
+  > „Kým v konaní o prepustenie so služobného pomeru postačí preukázanie porušenia služobnej prísahy alebo služobnej povinnosti zvlášť hrubým spôsobom s podmienkou, že ponechanie v služobnom pomere by bolo na ujmu dôležitých záujmov štátnej služby, v trestnom konaní podmienkou o uznaní viny je preukázanie spáchania skutku, ktorý má povahu trestného činu alebo prečinu“
+- *NSS SR* [6Ssk/90/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-90-2025.md)
+  > „V kontexte na dôvod prepustenia žalobcu podľa § 192 ods. 1 písm. c/ zákona č. 73/ 1998 Z.z. platí pravidlo, že príslušník musí spĺňať podmienku duševnej spôsobilosti nielen pri prijatí do služobného pomeru (§ 14 ods. 1 písm. d/ v spojení s § 14a ods. 4 zákona č. 73/1998 Z.z.), ale aj počas celej doby trvania služobného pomeru.“
+  >
+  > „Posudok komisie je potrebné chápať ako kľúčový podklad pre rozhodnutie o prepustení príslušníka zo služobného pomeru, čo napokon explicitne vyplýva aj zo samotného zákonného znenia § 192 ods. 1 písm. c/ zákona č. 73/1998 Z.z.“
+- *NSS SR* [8Asan/10/2021](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-10-2021.md)
+  > „Kasačný súd dáva do pozornosti, že aplikáciou neurčitých právnych pojmov, v ustanovení § 192 ods. 1 písm. e) zákona č. 73/1998 Z. z. predstavovaných slovami ,,zvlášť hrubým spôsobom“ a ,,na ujmu dôležitých záujmov štátnej služby“, sa Najvyšší správny súd zaoberal v rozhodnutí sp. zn. 6Ssk/35/2025 z 25. septembra 2025, kde uviedol, že ,,Neurčité právne pojmy nejdú obsahovo presne vymedziť a ich aplikácia závisí na odbornom posúdení v každom jednotlivom prípade. Zákonodarca tak vytvára priestor správnym orgánom, aby zhodnotili, či konkrétna situácia patrí do rozsahu určitého neurčitého právneho pojmu alebo nie, a to vždy so zreteľom na kontext individuálne určenej posudzovanej veci“
+
 ### § 193
 
 **Znenie predpisu:**
@@ -150,6 +174,13 @@ Ustanovenie upravuje **prípravu návrhu na prepustenie**. Podľa odseku 1 návr
 Odsek 2 zakotvuje **právo na obhajobu** pri prepustení pre zvlášť hrubé porušenie služobnej prísahy alebo povinnosti (§ 192 ods. 1 písm. e): policajt musí mať možnosť vyjadriť sa k návrhu, navrhovať dôkazy a obhajovať sa. Ide o obdobu záruky v disciplinárnom konaní (§ 56 ods. 1). Nedodržanie tohto postupu je podstatnou vadou konania.
 
 Pri ostatných dôvodoch prepustenia zákon túto osobitnú záruku nevyžaduje, policajt má však aj tu všeobecné procesné práva účastníka konania (§ 233). Návrh na prepustenie pre organizačné zmeny alebo zvlášť hrubé porušenie povinnosti treba prerokovať s odborovým orgánom (§ 225 ods. 2 písm. c).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/10/2021](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-10-2021.md)
+  > „konanie o prepustenie príslušníka ozbrojeného zboru (napr. Policajného zboru) kvôli porušeniu služobnej prísahy, prípadne etického kódexu, však nepredstavuje trestné obvinenie podľa citovaných ustanovení, a preto sa na toto konanie ani nevzťahujú záruky uvedené v čl. 6 ods. 3 Dohovoru“
+- *NSS SR* [6Ssk/117/2025](https://obcan.justice.sk/content/public/item/2a8558b7-97bf-48a2-b567-7013c2e5cc0b) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-117-2025.md)
+  > „Zároveň návrh na prepustenie policajta zo služobného pomeru musí obsahovať odôvodnenie. Z uvedeného je teda zrejmé, že bezodkladne nadriadený nie je len povinný podať návrh na prepustenie policajta zo služobného pomeru, ale zároveň je povinný aj tento návrh riadne odôvodniť takými skutočnosťami, ktoré preukazujú zo strany dotknutého policajta porušenie služobnej prísahy alebo služobných povinností do takej miery, že toto porušenie zakladá postup podľa § 192 ods. 1 písm. e/ zákona č. 73/1998 Z.z.“
 
 ### § 194
 
@@ -396,6 +427,15 @@ Ustanovenie otvára jedenástu časť o **odborových orgánoch**. Podľa odseku
 Odsek 2 vymenúva veci, ktoré služobný úrad musí s odborovým orgánom **vopred prerokovať**: podklady systemizácie, prevedenie alebo preloženie z organizačných, zdravotných dôvodov alebo pre zákaz činnosti, prepustenie z organizačných dôvodov alebo pre zvlášť hrubé porušenie prísahy či povinnosti, služobné hodnotenie so záverom o nespôsobilosti a zásady kariérneho postupu (§ 33 ods. 3).
 
 Odsek 3 bráni blokovaniu: ak sa odborový orgán nevyjadrí do desiatich dní od doručenia písomného návrhu, postupuje sa bez jeho stanoviska. Prerokovanie nie je súhlasom – služobný úrad nie je stanoviskom viazaný (na rozdiel od súhlasu podľa § 227 ods. 2). Ustanovenia jedenástej časti sa neuplatňujú v NBÚ a SIS (§ 230).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/38/2024](https://obcan.justice.sk/content/public/item/4462c4f1-6096-4be3-88a6-b854a1871c1e) — 26. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-38-2024.md)
+  > „povinnosť služobného úradu, aby ešte pred meritórnym rozhodnutím vec vopred prerokoval s príslušným odborovým orgánom, je v zákone č. 73/ 1998 Z. z. ustanovená v záujme ochrany práv a oprávnených záujmov policajtov.“
+  >
+  > „Podľa názoru kasačného súdu, z uvedeného vyplýva, že len samotné neprerokovanie prevedenia v zmysle § 225 ods. 2 písm. b) cit. zákona nespôsobuje nezákonnosť preskúmavaného rozhodnutia.“
+- *NS SR* [3Sžk/4/2017](https://obcan.justice.sk/content/public/item/e08c8ae6-6269-46e1-b2b8-1f543950893a) — 21. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-4-2017.md)
+  > „...vady v tomto procesnom postupe služobného úradu nie sú v zmysle zákona sankcionované neplatnosťou prevedenia alebo preloženia. Je potrebné poukázať na to, že zákon explicitne ustanovuje prípady neplatnosti (napr. § 227 ods. 3 zákona č. 73/1998 Z. z. pri prepúšťaní zo služobného pomeru). Prevedenie a preloženie policajta v dôsledku organizačnej zmeny nie je svojou intenzitou sankcionované neplatnosťou z dôvodu procesných vád pri prerokovaní s odborovou organizáciou.“
 
 ### § 226
 

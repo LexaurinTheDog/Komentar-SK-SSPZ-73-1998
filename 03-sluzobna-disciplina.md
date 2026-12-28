@@ -14,6 +14,13 @@ Ustanovenie definuje **služobnú disciplínu** ako dôsledné plnenie povinnost
 
 Definícia je východiskom celej tretej časti zákona. Porušenie služobnej disciplíny môže viesť k disciplinárnemu previneniu (§ 52) a uloženiu disciplinárneho opatrenia (§ 53), naopak príkladné plnenie povinností je dôvodom na disciplinárnu odmenu (§ 51). Dodržiavanie služobnej disciplíny je zároveň samostatnou povinnosťou policajta podľa § 48 ods. 3 písm. h) a jedným z kritérií služobného hodnotenia (§ 27 ods. 2 písm. d).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/39/2025](https://obcan.justice.sk/content/public/item/01655e7b-dd6a-4868-97fa-64e86c1daeac) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-39-2025.md)
+  > „Z uvedeného je zrejmé, že porušenie služobnej disciplíny nemusí spočívať len v porušení povinnosti plynúcej výlučne z ústavy, ústavných zákonov, zákonov, ďalších všeobecne záväzných právnych predpisov a služobnej prísahy, ale tiež z porušenia rôznych rozkazov, nariadení, príkazov a pokynov daných policajtovi zo strany nadriadených. Zároveň z uvedeného ustanovenia, ani z iných ustanovení zákona č. 73/1998 Z.z. nevyplýva explicitne a striktne stanovená písomná forma uloženej povinnosti, či už vo forme rozkazu, nariadenia, príkazu a pokynu. To znamená, že takéto rozkazy, nariadenia, príkazy a pokyny môžu mať formu aj ústnu.“
+- *NSS SR* [7Ssk/175/2022](https://obcan.justice.sk/content/public/item/f35ec532-9227-4fe7-bfc3-1099ec49a8a1) — 20. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-175-2022.md)
+  > „Kasačný súd zároveň poukazuje na to, že služobné povinnosti policajta podľa § 47 a § 48 ods. 3 zákona č. 73/1998 Z. z. sa odvíjajú od služobnej prísahy policajta. Povinnosti uložené ustanovením § 48 ods. 3 cit. zákona, ktoré žalobca porušil, sú vyjadrením princípu rešpektovania zákonov, iných všeobecne záväzných právnych predpisov, ako aj rozkazov, nariadených príkazov a pokynov nadriadených.“
+
 ### § 48 — Základné práva a povinnosti policajta
 
 **Znenie predpisu:**
@@ -266,6 +273,11 @@ Ustanovenie definuje **disciplinárne previnenie** ako zavinené porušenie povi
 
 Odsek 2 zavádza dôležitú osobitosť: aj **priestupky** policajta (konanie so znakmi priestupku podľa § 10 zákona o priestupkoch) sa prejednávajú podľa tohto zákona, teda v disciplinárnom konaní pred nadriadeným, nie pred priestupkovým orgánom. Zákon tak vytvára dva typy disciplinárne postihnuteľných deliktov – disciplinárne previnenie a priestupok – s odlišnými sankciami (§ 55 ods. 1 a 3) a lehotami (§ 57, § 58). Trestné činy sa naďalej prejednávajú v trestnom konaní; súbeh trestného a disciplinárneho postihu za ten istý skutok vylučuje § 59 ods. 1.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Asan/22/2019](https://obcan.justice.sk/content/public/item/0758c376-969b-463a-bbb8-fe13a857b6a0) — 2. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-22-2019.md)
+  > „Najvyšší súd Slovenskej republiky v predmetnom kontexte uvádza, že pre naplnenie znakov skutkovej podstaty disciplinárneho previnenia v zmysle § 52 ods. 1 zákona č. 73/1998 Z.z., spočívajúceho v porušení základnej povinnosť policajta ustanovenej v § 48 ods. 3 písm. h/ zákona č. 73/1998 Z.z., je irelevatné, či sa osoba, k poskytnutiu osobných údajov ktorej v danom prípade došlo, cíti byť konaním žalobcu nejakým spôsobom dotknutá. Orgán verejnej správy sa touto otázkou nie je povinný zaoberať, pričom v rámci disciplinárneho konania obligatórne skúma predovšetkým naplnenie objektívnych a subjektívnych znakov skutkovej podstaty disciplinárneho previnenia, medzi ktoré bezpochyby nemožno zaradiť subjektívny postoj dotknutej osoby k žalobcovmu konaniu.“
+
 ### § 53 — Disciplinárne opatrenia
 
 **Znenie predpisu:**
@@ -348,11 +360,6 @@ Príklad: Policajt mimo služby spácha dopravný priestupok. V disciplinárnom 
 >
 > (4) Uložením disciplinárneho opatrenia policajt nie je zbavený povinnosti nahradiť škodu, ktorú spôsobil disciplinárnym previnením alebo priestupkom.
 
-**Judikatúra (z miestnych zdrojov) — § 56**
-
-- <a name="jud-sk-131338"></a>*NS SR* [5Sžk/32/2017](https://www.nsud.sk/data/att/88a/525167.a4fa03.pdf#page=6) — 2019-04-30, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-5Sžk-32-2017.md)
-  > „Každé protiprávne konanie, ktoré napĺňa znaky disciplinárneho previnenia, je potrebné skúmať aj z materiálneho hľadiska, pričom v tejto súvislosti kasačný súd poukazuje na ustanovenie § 56 ods. 2 zákona č.73/1998 Z.z. (materiálny korektív).“
-
 **Výklad:**
 
 Ustanovenie zakotvuje základné **procesné záruky** disciplinárneho konania. Podľa odseku 1 musí byť pred uložením opatrenia vždy objektívne zistený skutočný stav a policajt musí mať možnosť vyjadriť sa, navrhovať dôkazy a obhajovať sa. Ide o konkretizáciu práva na obhajobu; jeho porušenie je dôvodom na zrušenie rozhodnutia v odvolacom konaní (pozri aj všeobecné pravidlá dokazovania v § 233 a § 238).
@@ -360,6 +367,13 @@ Ustanovenie zakotvuje základné **procesné záruky** disciplinárneho konania.
 Odsek 2 vymenúva kritériá **individualizácie** opatrenia: povaha konania, okolnosti spáchania, následky, miera zavinenia a doterajší postoj policajta k plneniu povinností. Tieto kritériá musia byť zohľadnené v odôvodnení rozhodnutia (§ 241).
 
 Odsek 3 rieši **súbeh** disciplinárneho previnenia a priestupku prejednávaných v jednom konaní – uloží sa len jedno opatrenie podľa § 55 ods. 1, ale možno pridať zákaz činnosti a prepadnutie veci za priestupok. Odsek 4 zdôrazňuje, že disciplinárna a majetková zodpovednosť sú samostatné – uloženie opatrenia nezbavuje policajta povinnosti nahradiť škodu podľa ôsmej časti (§ 160 a nasl.).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Asan/20/2021](https://obcan.justice.sk/content/public/item/675914f6-b4fc-4f94-96ed-d0e4d2e40d56) — 2. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Asan-20-2021.md)
+  > „Nepostačuje, ak oprávnený orgán v disciplinárnom rozkaze len uvedie a popíše skutočnosti, na ktoré prihliadol, ale je … nutné, aby ich vyhodnotil vo vzájomnej súvislosti a vyvodil z nich logický záver odôvodňujúci uloženie konkrétneho disciplinárneho opatrenia.“
+- *NS SR* [4Sžk/2/2019](https://obcan.justice.sk/content/public/item/a9d7a5f1-43ac-4366-ae37-39724bed0dce) — 5. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžk-2-2019.md)
+  > „kľúčovým pri rozhodovaní o uložení vhodného disciplinárneho opatrenia, ako následku spáchaného disciplinárneho previnenia v konkrétnom prípade, je predovšetkým náležité zohľadnenie povahy protiprávneho konania, okolností, za ktorých bolo toto spáchané, jeho následkov, miery zavinenia, ako aj doterajšieho postoja policajta k plneniu služobných povinností. 58. Oprávnený subjekt je teda povinný pri rozhodovaní o forme, resp. spôsobe postihu disciplinárneho previnilca prihliadať aj na iné skutočnosti, ako je samotný skutok zakladajúci zodpovednosť za disciplinárne previnenie. 59. Práve aplikácia citovaného ustanovenia a kritérií v ňom stanovených môže vniesť do naoko rovnakého prípadu variabilitu vo vzťahu k výslednému postihu disciplinárnych previnilcov.“
 
 ### § 57
 
