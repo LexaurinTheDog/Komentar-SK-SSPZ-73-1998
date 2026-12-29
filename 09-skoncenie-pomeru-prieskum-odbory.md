@@ -61,6 +61,15 @@ Tretia veta určuje skončenie: uplynutím troch kalendárnych dní po doručen�
 
 Príklad: Nadriadený doručí policajtovi oznámenie o zrušení v pondelok, keď do konca skúšobnej doby zostáva jeden deň. Pomer sa skončí uplynutím skúšobnej doby v utorok, nie až vo štvrtok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/102/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-102-2022.md)
+  > „Čo sa týka zrušenia služobného pomeru v skúšobnej dobe, tento druh skončenia služobného pomeru je samostatný, pričom podmienky jeho aplikácie sú uvedené v ustanovení § 190 zákona č. 73/1998 Z. z. Podľa prvej vety tohto ustanovenia, v skúšobnej dobe môže nadriadený alebo policajt zrušiť služobný pomer písomne aj bez uvedenia dôvodov. Následné limity sa vzťahujú výlučne na tehotnú alebo dojčiacu policajtku, kde zákonodarca dôvody (prípady) špecifikuje pozitívne (ako výnimočné prípady) a negatívne (nesúvisiace s tehotenstvom alebo materstvom), to všetko za požiadavky náležitého odôvodnenia.“
+- *NS SR* [2Sžk/1/2017](https://obcan.justice.sk/content/public/item/001c8d33-fb7b-468a-8694-062d8a7fcd6d) — 24. 10. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-1-2017.md)
+  > „Závery krajského súdu však nie je možné považovať za založené na racionálnej argumentácii. A to predovšetkým v kontexte toho, že ustanovenie § 190 zákona č. 73/1998 Z.z. upravuje oprávnenie nadriadeného zrušiť služobný pomer policajta aj bez uvedenia dôvodov. Pokiaľ krajský súd rozporoval nielen existenciu dôvodov pre zrušenie služobného pomeru žalobkyne, ale aj ich objektivitu, čiže pri výklade zákona sa odklonil od jeho doslovného textu, bol povinný ozrejmiť závažnosť dôvodov, ktoré ho k tomu viedli a ktoré si vyžadoval účel zákona, systematická súvislosť, prípadne požiadavka ústavne súladného výkladu zákona.“
+- *NS SR* [7Sžk/1/2019](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf) — 21. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-1-2019-2013200852-3.md)
+  > „Písomné záznamy o nedostatkoch môžu byť podkladom pre zdôvodnenie prípadných personálnych riešení až po zrušenie služobného pomeru. Pokiaľ zákonodarca zmocňuje nadriadeného na skončenie služobného pomeru policajta jeho zrušením v skúšobnej dobe bez uvedenia dôvodov (ust. § 190 zákona č. 73/1998 Z. z.) i keď tento Záznam o hodnotení policajta mohol viesť nadriadeného k rozhodnutiu skončiť žalobcovi služobný pomer v skúšobnej dobe, avšak nebolo povinnosťou nadriadeného dôvody uvádzané v predmetnom zázname uviesť v preskúmavanom oznámení ako dôvody zrušenia služobného pomeru v skúšobnej dobe.“
+
 ### § 191 — Uvoľnenie
 
 **Znenie predpisu:**
@@ -251,6 +260,15 @@ Ustanovenie upravuje následky **zrušenia rozhodnutia o skončení služobného
 Odsek 2 ukladá ustanoviť policajta do pôvodnej funkcie, prípadne do inej funkcie podľa § 33, ak to nie je možné – avšak len ak spĺňa podmienky podľa § 14 ods. 5. Policajt je povinný bezodkladne nastúpiť do služby po zrušení rozhodnutia (§ 48 ods. 3 písm. t).
 
 Odsek 3 umožňuje policajtovi oznámiť, že netrvá na ďalšom výkone služby. Vtedy sa pomer skončí uvoľnením po uplynutí dvoch mesiacov, počítaných od prvého dňa mesiaca nasledujúceho po dni **pôvodného** rozhodnutia, ak sa nedohodnú inak. Fakticky to znamená, že pomer sa skončí spätne a policajtovi patrí príjem za toto obdobie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/78/2015](https://obcan.justice.sk/content/public/item/31780077-b319-4133-b867-b8778e91cf81) — 30. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-78-2015.md)
+  > „Následne po splnení zákonných podmienok ustanovených v právnej norme § 196 ods. 1, možno rozhodovať o zaradení policajta v zmysle právnej úpravy ustanovenej v § 196 ods. 2 uvedeného zákona a následne o jeho služobnom príjme a započítaní odbornej praxe a o ostatných náležitostiach spojených s neplatne skončeným služobným pomerom.“
+- *NS SR* [6Sžk/15/2019](https://obcan.justice.sk/content/public/item/5b0cdbe1-802b-4a08-a337-4eaa0aae1a0f) — 18. 6. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Sžk-15-2019.md)
+  > „Kasačný súd uvádza, že sťažovateľ ku dňu podania opätovnej žiadosti o uvoľnenie zo služobného pomeru nebol príslušníkom Policajného zboru. V dôsledku rozsudku Najvyššieho súdu Slovenskej republiky sp.zn. 2Sžo/78/2014 zo dňa 26.10.2016, ktorým bolo zrušené prepustenie sťažovateľa zo služobného pomeru príslušníka Policajného zboru sa sťažovateľ dostal do stavu po vydaní personálneho rozkazu č. 13 o uvoľnení (s poukazom na § 196 ods. 1 zákona č. 73/1998 Z.z., ak sa rozhodnutie o skončení služobného pomeru zruší, služobný pomer trvá).“
+  >
+  > „Personálny rozkaz č. 13 nadobudol právoplatnosť, týmto nastali konštitutívne účinky rozhodnutia orgánu verejnej správy, ktorý moment fixuje právne vzťahy vyplývajúce zo služobného pomeru a neumožňuje vykonávať žiadne zmeny.“
 
 ### § 197 — Skončenie služobného pomeru stratou hodnosti
 

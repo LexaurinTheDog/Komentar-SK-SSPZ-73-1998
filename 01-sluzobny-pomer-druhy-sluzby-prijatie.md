@@ -56,6 +56,11 @@ Odsek 3 definuje **miesto výkonu štátnej služby** ako obec, v ktorej je poli
 
 Odsek 4 určuje, že služobný pomer sa zakladá **k štátu**. Služobný úrad je len orgánom, ktorý v mene štátu koná (§ 3); policajt teda nie je zamestnancom konkrétneho útvaru. Praktickým dôsledkom je, že preloženie alebo prevelenie v rámci zboru nemení subjekt služobného pomeru.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/21/2013](https://obcan.justice.sk/content/public/item/74e2ea8f-861c-4d3a-bed4-7a95e0553b28) — 20. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-21-2013.md)
+  > „Služobný úrad vo veciach služobného pomeru vykonáva štátnu moc (§ 1 ods. 1, § 2 ods. 2 a 4, § 3 zákona č. 73/1998 Z. z.), a preto môže konať iba to, čo mu zákon stanovuje - odchýlka od zákonom stanoveného spôsobu konania služobného úradu je porušením zákona bez toho, aby to musel zákon explicitne deklarovať. Okrem toho odvolací súd považuje za sporné vôbec označovať štátno-mocenské rozhodnutie ako právny úkon a uvažovať v kategóriách jeho platnosti alebo neplatnosti, nakoľko ide o terminológiu príznačnú pre súkromné právo a pre akty subjektov, ktoré pri ich uskutočňovaní nevystupujú ako nositelia verejnej moci.“
+
 ### § 2a
 
 **Znenie predpisu:**
@@ -88,6 +93,13 @@ Odsek 6 má disciplinárny rozmer: ak zásadu rovnakého zaobchádzania poruší
 
 Príklad: Nadriadený opakovane vylučuje policajtku z výberu na kurzy s odôvodnením, že „má malé deti“. Policajtka sa môže obrátiť na súd podľa odseku 3 a súčasne voči nadriadenému možno viesť disciplinárne konanie podľa odseku 6.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/11/2024](https://obcan.justice.sk/content/public/item/e095838c-6b48-42d0-bff8-6ad0a0f3f16b) — 27. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-11-2024.md)
+  > „Z uvedeného je tak zrejmé, že odvolací súd správne dospel k záveru, že konanie o návrhu, ktorým sa navrhovateľ domáhal právnej ochrany pred diskrimináciou podľa § 2a ods. 3 zákona č. 73/1998 Z. z. v spojení s § 9 ods. 2 a 3 antidiskriminačného zákona, patrí do právomoci civilných súdov podľa CSP.“
+- *NS SR* [2Sžk/38/2018](https://obcan.justice.sk/content/public/item/e1ff4d78-0b13-467c-880a-1c467fa7ee6f) — 30. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-38-2018.md)
+  > „Preto pri posudzovaní konkrétneho prípadu rovnomerného a nerovnomerného rozvrhnutia základného času služby v týždni nie je možné poukazovať na zásadu rovnakého zaobchádzania v pracovnoprávnych a obdobných právnych vzťahoch vyjadrenú v § 2a zákona č. 73/1998 Z.z. Rozdielne zaradenie policajtov v rovnomernom alebo nerovnomernom rozvrhnutí základného času služby v týždni v rovnakom alebo podobnom služobnom zaradení ešte neznamená porušenie zásady rovnakého zaobchádzania. Rovnako s poukazom na 2a ods. 3 uvedeného zákona má policajt právo domáhať sa ochrany pred diskrimináciou na príslušnom súde podaním žaloby podľa antidiskriminačného zákona“
+
 ### § 3
 
 **Znenie predpisu:**
@@ -99,6 +111,11 @@ Príklad: Nadriadený opakovane vylučuje policajtku z výberu na kurzy s odôvo
 Ustanovenie určuje, kto v služobnom úrade koná v mene štátu a rozhoduje vo veciach služobného pomeru. Primárnym nositeľom tejto právomoci je **minister** (v zmysle § 1 ods. 4 písm. c) aj minister spravodlivosti a riaditelia SIS a NBÚ). Minister môže svoju právomoc rozložiť na ďalšie orgány v rozsahu, ktorý sám ustanoví; všetky takto oprávnené orgány zákon označuje legislatívnou skratkou **nadriadený**.
 
 Pojem nadriadený má v zákone dvojaký význam: jednak ide o orgán s rozhodovacou právomocou vo veciach služobného pomeru (personálna právomoc), jednak o služobne nadriadeného, ktorý riadi výkon služby (§ 4 ods. 2, § 49). Konkrétne určenie, ktorý nadriadený je príslušný na vydanie rozhodnutia, vyplýva z interných predpisov ministra; v konaní je tento orgán prvostupňovým orgánom (§ 232). Výhrada „ak tento zákon neustanovuje inak“ pokrýva prípady, keď zákon určuje rozhodujúci orgán priamo, napr. vládu pri vymenovaní prezidenta Policajného zboru (§ 33a) alebo prezidenta republiky pri vymenovaní do hodnosti generála (§ 25).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/21/2013](https://obcan.justice.sk/content/public/item/74e2ea8f-861c-4d3a-bed4-7a95e0553b28) — 20. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-21-2013.md)
+  > „Rozhodnutie o prevedení alebo preložení nadriadeného na inú funkciu podľa § 35 ods. 2 zákona č. 73/1998 Z. z. môže vydať len minister, na rozdiel od rozhodnutia o prevedení alebo preložení policajta v služobnom pomere na inú funkciu podľa § 35 ods. 1, ktoré môže vydať aj iný nadriadený policajta (§ 3, 232 zákona č. 73/1998 Z. z.). Ustanovenie § 35 ods. 2 predstavuje lex specialis vo vzťahu k všeobecnej norme v § 3 zákona č. 73/1998 Z. z., ktorá pripúšťa v rozsahu ustanovenom ministrom rozhodovanie vo veciach služobného pomeru aj ďalšími orgánmi okrem ministra, ak tento zákon neustanovuje inak.“
 
 ### § 4
 

@@ -8,9 +8,26 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [73/1998 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1998/73/)
 
-Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
+Vyťažených bolo 73 judikatúrnych téz z 58 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
+
+### [§ 2](01-sluzobny-pomer-druhy-sluzby-prijatie.md)
+
+- *NS SR* [8Sžo/21/2013](judikatura/NS-SR-8Sžo-21-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/74e2ea8f-861c-4d3a-bed4-7a95e0553b28)) — 20. 3. 2014, rozsudok, citovaná pasáž
+  > „Služobný úrad vo veciach služobného pomeru vykonáva štátnu moc (§ 1 ods. 1, § 2 ods. 2 a 4, § 3 zákona č. 73/1998 Z. z.), a preto môže konať iba to, čo mu zákon stanovuje - odchýlka od zákonom stanoveného spôsobu konania služobného úradu je porušením zákona bez toho, aby to musel zákon explicitne deklarovať. Okrem toho odvolací súd považuje za sporné vôbec označovať štátno-mocenské rozhodnutie ako právny úkon a uvažovať v kategóriách jeho platnosti alebo neplatnosti, nakoľko ide o terminológiu príznačnú pre súkromné právo a pre akty subjektov, ktoré pri ich uskutočňovaní nevystupujú ako nositelia verejnej moci.“
+
+### [§ 2a](01-sluzobny-pomer-druhy-sluzby-prijatie.md)
+
+- *NS SR* [4CdoPr/11/2024](judikatura/NS-SR-4CdoPr-11-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/e095838c-6b48-42d0-bff8-6ad0a0f3f16b)) — 27. 3. 2025, uznesenie, citovaná pasáž
+  > „Z uvedeného je tak zrejmé, že odvolací súd správne dospel k záveru, že konanie o návrhu, ktorým sa navrhovateľ domáhal právnej ochrany pred diskrimináciou podľa § 2a ods. 3 zákona č. 73/1998 Z. z. v spojení s § 9 ods. 2 a 3 antidiskriminačného zákona, patrí do právomoci civilných súdov podľa CSP.“
+- *NS SR* [2Sžk/38/2018](judikatura/NS-SR-2Sžk-38-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/e1ff4d78-0b13-467c-880a-1c467fa7ee6f)) — 30. 9. 2020, rozsudok, citovaná pasáž
+  > „Preto pri posudzovaní konkrétneho prípadu rovnomerného a nerovnomerného rozvrhnutia základného času služby v týždni nie je možné poukazovať na zásadu rovnakého zaobchádzania v pracovnoprávnych a obdobných právnych vzťahoch vyjadrenú v § 2a zákona č. 73/1998 Z.z. Rozdielne zaradenie policajtov v rovnomernom alebo nerovnomernom rozvrhnutí základného času služby v týždni v rovnakom alebo podobnom služobnom zaradení ešte neznamená porušenie zásady rovnakého zaobchádzania. Rovnako s poukazom na 2a ods. 3 uvedeného zákona má policajt právo domáhať sa ochrany pred diskrimináciou na príslušnom súde podaním žaloby podľa antidiskriminačného zákona“
+
+### [§ 3](01-sluzobny-pomer-druhy-sluzby-prijatie.md)
+
+- *NS SR* [8Sžo/21/2013](judikatura/NS-SR-8Sžo-21-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/74e2ea8f-861c-4d3a-bed4-7a95e0553b28)) — 20. 3. 2014, rozsudok, citovaná pasáž
+  > „Rozhodnutie o prevedení alebo preložení nadriadeného na inú funkciu podľa § 35 ods. 2 zákona č. 73/1998 Z. z. môže vydať len minister, na rozdiel od rozhodnutia o prevedení alebo preložení policajta v služobnom pomere na inú funkciu podľa § 35 ods. 1, ktoré môže vydať aj iný nadriadený policajta (§ 3, 232 zákona č. 73/1998 Z. z.). Ustanovenie § 35 ods. 2 predstavuje lex specialis vo vzťahu k všeobecnej norme v § 3 zákona č. 73/1998 Z. z., ktorá pripúšťa v rozsahu ustanovenom ministrom rozhodovanie vo veciach služobného pomeru aj ďalšími orgánmi okrem ministra, ak tento zákon neustanovuje inak.“
 
 ### [§ 14](01-sluzobny-pomer-druhy-sluzby-prijatie.md)
 
@@ -39,6 +56,13 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
 - *NSS SR* [6Ssk/23/2025](judikatura/NSS-SR-6Ssk-23-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/982e03f3-c6f9-40bb-8dae-b66fde087079)) — 27. 8. 2025, rozsudok, citovaná pasáž
   > „vyplýva, že zákonodarca zveril autorovi služobného hodnotenia kompetenciu posudzovať/hodnotiť policajta komplexne, teda nielen s dopadom na výkon zastávanej funkcie, ale aj s kapacitou posudzovať potenciálny výkon akejkoľvek funkcie v štátnej službe.“
 
+### [§ 28](02-povysenie-hodnotenie-funkcie-zalohy.md)
+
+- *NS SR* [8Sžk/13/2018](judikatura/NS-SR-8Sžk-13-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/4cc7d661-5036-4c16-a081-b05734197818)) — 16. 5. 2019, rozsudok, citovaná pasáž
+  > „Rovnako nedôvodne vyhodnotil kasačný súd námietku predpojatosti hodnotiteľa. Okrem toho, že zákon č. 73/1998 Z. z. v ust. § 28 vyslovene predpokladá, že hodnotenie vykonáva bezprostredne nadriadený, ktorý musí hodnoteného osobne poznať, pričom tohto z procesu hodnotenia s výnimkou vyjadrenou v ust. § 28 ods. 2 zákona č. 73/1998 Z. z. nemožno vylúčiť, zákon č. 73/1998 Z. z. v ust. § 242 ods. 2 upravuje oprávnenie policajta podať odvolanie proti služobnému hodnoteniu.“
+- *NS SR* [3Sžo/170/2015](judikatura/NS-SR-3Sžo-170-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/d51a19c6-b168-4095-8984-b6fb8c7ef889)) — 22. 2. 2017, rozsudok, citovaná pasáž
+  > „Služobné hodnotenie je také, ktoré je v súlade s ustanoveniami § 27 - 32 zákona č. 73/1998 Z.z. … Analýzu služobnej činnosti nemožno subsumovať pod pojem služobné hodnotenie v zmysle § 27 zákona č. 73/1998 Z.z. a ani ju nevykonal nadriadený v súlade s § 28 ods. 1, 2 zákona č. 73/1998 Z.z.“
+
 ### [§ 33 — Ustanovenie do funkcie a odvolanie z funkcie](02-povysenie-hodnotenie-funkcie-zalohy.md)
 
 - *NS SR* [3Sžo/170/2015](judikatura/NS-SR-3Sžo-170-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/d51a19c6-b168-4095-8984-b6fb8c7ef889)) — 22. 2. 2017, rozsudok, citovaná pasáž
@@ -53,12 +77,34 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
 - *NSS SR* [7Ssk/72/2025](judikatura/NSS-SR-7Ssk-72-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/7c1ab6e5-b710-4ba0-9dc8-901d38bffd1d)) — 17. 12. 2025, rozsudok, citovaná pasáž
   > „Dôvod uvedený v § 35 ods. 2 zák. č 73/1998 Z. z. nie je totožný s dôvodmi uvedenými v odseku 1 tohto ustanovenia, prípadne v § 52 alebo § 192 cit. zákona. V prípade naplnenia niektorého z dôvodov taxatívne vymenovaných v ustanovení § 35 ods. 1 zákona č. 73/1998 Z. z. treba postupovať práve podľa § 35 ods. 1 aj vtedy, ak ide o nadriadeného. Ak totiž nastane niektorý z dôvodov ustanovených v § 35 ods. 1 cit. zákona, zákon použitými slovesnými tvarmi „prevedie“ a „preloží“ ustanovuje obligatórnosť postupu podľa tohto ustanovenia, kým zo znenia § 35 ods. 2 cit. zákona vyplýva len fakultatívna možnosť ministra previesť alebo preložiť nadriadeného na inú funkciu, ak to vyžaduje dôležitý záujem služby.“
 
+### [§ 46 — Dočasné pozbavenie výkonu štátnej služby](02-povysenie-hodnotenie-funkcie-zalohy.md)
+
+- *NSS SR* [6Ssk/87/2024](judikatura/NSS-SR-6Ssk-87-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 21. 2. 2025, rozsudok, citovaná pasáž
+  > „Ide o dočasný inštitút, ktorý možno aplikovať u príslušníkov dôvodne podozrivých zo spáchania trestného činu, alebo (v porovnaní s trestným činom) menej závažného konania majúceho z pohľadu služobného úradu charakter porušenia služobnej povinnosti zvlášť hrubým spôsobom, a to za splnenia ďalšej k tomu prislúchajúcej podmienky, že ďalšie ponechanie policajta vo výkone štátnej služby by ohrozovalo dôležitý záujem štátnej služby.“
+  >
+  > „V závere možno len dodať, že rozhodnutie o dočasnom pozbavení výkonu štátnej služby podľa § 46 zákona č. 73/1998 Z.z. nie je rozhodnutím predbežnej povahy podľa § 7 písm. e/ SSP, z ktorého dôvodu potom takéto rozhodnutie podlieha súdnemu prieskumu. Predstavuje totiž významný zásah nielen do majetkovej sféry policajta, ale i do jeho sféry osobnej.“
+- *NSS SR* [6Ssk/63/2023](judikatura/NSS-SR-6Ssk-63-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/4025645c-cb53-4040-8ba7-78cd7416bfbc)) — 28. 3. 2024, rozsudok, citovaná pasáž
+  > „Kasačný súd v prvom rade poukazuje na skutočnosť, že dočasné pozastavenie výkonu služby predstavuje významný zásah do práv policajta, a to z dôvodu, že aplikácia predmetného inštitútu je spôsobilá byť zásahom do základného práva žalobcu na spravodlivý proces. Aj z uvedeného dôvodu je mimoriadne dôležité pri posudzovaní kritéria pre uplatnenie tohto inštitútu vychádzať zo striktného výkladu zákonných ustanovení, resp. podmienok, pri ktorých je možné dočasne pozastaviť výkon jeho služby.“
+  >
+  > „Hodnotenie a skúmanie trestnoprávnej zodpovednosti sťažovateľa a otázka jeho viny alebo neviny je … predmetom trestného konania a nie správneho konania, v ktorom sa riešilo výlučne naplnenie pojmových znakov inštitútu dočasného pozbavenia výkonu štátnej služby v zmysle § 46 ods. 1 zákona č. 73/1998 Z. z.“
+- *NS SR* [2Sžk/24/2017](judikatura/NS-SR-2Sžk-24-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/b92bffd8-2291-4c18-9c9f-19aad374f65c)) — 30. 4. 2020, rozsudok, citovaná pasáž
+  > „Počas dočasného pozbavenia výkonu štátnej služby sa na policajta nevzťahuje povinnosť vykonávať službu, ako ani služobné úkony v službe alebo mimo nej. Nadriadený je pri rozhodovaní o dočasnom pozbavení výkonu štátnej služby povinný skúmať, či sú splnené podmienky na vydanie rozhodnutia o dočasnom pozbavení výkonu štátnej služby a či tieto podmienky na vydanie rozhodnutia sú splnené kumulatívne.“
+  >
+  > „V tejto súvislosti je potrebné uviesť, že služobný pomer policajta nezaniká vydaním rozhodnutia o dočasnom pozbavení výkonu štátnej služby, ale jeho výkon je len zo zákonných dôvodov dočasne obmedzený. Dočasné pozbavenie výkonu štátnej služby má len preventívny charakter.“
+
 ### [§ 47 — Služobná disciplína](03-sluzobna-disciplina.md)
 
 - *NSS SR* [6Ssk/39/2025](judikatura/NSS-SR-6Ssk-39-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/01655e7b-dd6a-4868-97fa-64e86c1daeac)) — 30. 7. 2025, rozsudok, citovaná pasáž
   > „Z uvedeného je zrejmé, že porušenie služobnej disciplíny nemusí spočívať len v porušení povinnosti plynúcej výlučne z ústavy, ústavných zákonov, zákonov, ďalších všeobecne záväzných právnych predpisov a služobnej prísahy, ale tiež z porušenia rôznych rozkazov, nariadení, príkazov a pokynov daných policajtovi zo strany nadriadených. Zároveň z uvedeného ustanovenia, ani z iných ustanovení zákona č. 73/1998 Z.z. nevyplýva explicitne a striktne stanovená písomná forma uloženej povinnosti, či už vo forme rozkazu, nariadenia, príkazu a pokynu. To znamená, že takéto rozkazy, nariadenia, príkazy a pokyny môžu mať formu aj ústnu.“
 - *NSS SR* [7Ssk/175/2022](judikatura/NSS-SR-7Ssk-175-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/f35ec532-9227-4fe7-bfc3-1099ec49a8a1)) — 20. 12. 2023, rozsudok, citovaná pasáž
   > „Kasačný súd zároveň poukazuje na to, že služobné povinnosti policajta podľa § 47 a § 48 ods. 3 zákona č. 73/1998 Z. z. sa odvíjajú od služobnej prísahy policajta. Povinnosti uložené ustanovením § 48 ods. 3 cit. zákona, ktoré žalobca porušil, sú vyjadrením princípu rešpektovania zákonov, iných všeobecne záväzných právnych predpisov, ako aj rozkazov, nariadených príkazov a pokynov nadriadených.“
+
+### [§ 49 — Základné povinnosti nadriadeného](03-sluzobna-disciplina.md)
+
+- *NSS SR* [6Ssk/105/2025](judikatura/NSS-SR-6Ssk-105-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 4. 2026, rozsudok, citovaná pasáž
+  > „Skutočnosť, že nadriadený … nebol žalobcov organizačne nadriadeným podľa jeho zaradenia, nie je právne relevantná, keďže rozhodujúcim kritériom je existencia faktického vzťahu nadriadenosti a podriadenosti pri výkone služby. Za týchto okolností kasačný súd uzatvára, že výzva na podrobenie sa dychovej skúške bola vydaná kompetentnou osobou v súlade s nariadením Ministerstva vnútra Slovenskej republiky č. 40/2015 a rovnako ako povinnosť nadriadeného v zmysle § 49 písm. a) zákona č. 73/1998 Z. z.“
+- *NSS SR* [6Svk/5/2025](judikatura/NSS-SR-6Svk-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/64444fa6-fec1-4787-95d6-d2f50c551232)) — 30. 4. 2025, rozsudok, citovaná pasáž
+  > „Služobné hodnotenie príslušníka Policajného zboru priamo nesúvisí s výkonom štátnej služby v ponímaní vo vzťahu k verejnosti. Ide výlučne o interný vzťah medzi hodnoteným príslušníkom Policajného zboru a jeho bezprostredne nadriadeným, ktorý je povinný v súlade s § 49 písm. a/ zákona č. 73/ 1998 Z.z. (okrem iného) aj hodnotiť výkon štátnej služby podriadených policajtov. Nejde teda o prejav výkonu služobnej činnosti smerom navonok, vo vzťahu k verejnosti, ale práve naopak, ide o úkony smerujúce voči (hodnotenému) policajtovi realizujúce sa vo vnútornej sfére policajného zboru.“
 
 ### [§ 52 — Disciplinárne previnenie](03-sluzobna-disciplina.md)
 
@@ -72,6 +118,57 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
 - *NS SR* [4Sžk/2/2019](judikatura/NS-SR-4Sžk-2-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/a9d7a5f1-43ac-4366-ae37-39724bed0dce)) — 5. 11. 2019, rozsudok, citovaná pasáž
   > „kľúčovým pri rozhodovaní o uložení vhodného disciplinárneho opatrenia, ako následku spáchaného disciplinárneho previnenia v konkrétnom prípade, je predovšetkým náležité zohľadnenie povahy protiprávneho konania, okolností, za ktorých bolo toto spáchané, jeho následkov, miery zavinenia, ako aj doterajšieho postoja policajta k plneniu služobných povinností. 58. Oprávnený subjekt je teda povinný pri rozhodovaní o forme, resp. spôsobe postihu disciplinárneho previnilca prihliadať aj na iné skutočnosti, ako je samotný skutok zakladajúci zodpovednosť za disciplinárne previnenie. 59. Práve aplikácia citovaného ustanovenia a kritérií v ňom stanovených môže vniesť do naoko rovnakého prípadu variabilitu vo vzťahu k výslednému postihu disciplinárnych previnilcov.“
 
+### [§ 57](03-sluzobna-disciplina.md)
+
+- *NSS SR* [19SVs/2/2023](judikatura/NSS-SR-19SVs-2-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/64d0006b-fac3-46ce-b377-6abfb33e74e7)) — 21. 2. 2024, uznesenie, citovaná pasáž
+  > „Nie je žiadny racionálny dôvod, aby sa na plynutie týchto lehôt upravujúcich zánik disciplinárnej zodpovednosti nevzťahovalo ustanovenie § 71 ods. 1 SSP či do 30.06.2016 ustanovenie § 246d O.s.p. Ustanovenie § 254 ods. 3 zákona č. 73/1998 Z. z. zakotvuje zánik práva uložiť disciplinárne opatrenie uvedené v § 57 ods. 1 zákona č. 73/1998 Z. z., ak nebolo v ustanovenej lehote vykonané, čo znamená, že v danom prípade ide o inštitút preklúzie práva, teda potvrdzuje záver o charaktere týchto lehôt ako lehôt na zánik zodpovednosti. Toto ustanovenie žiadnym spôsobom neupravuje spočívanie či nespočívanie uvedených lehôt v čase súdneho konania. Nemôže teda ísť o lex specialis k § 71 ods. 1 SSP, resp. § 246d O.s.p.“
+- *NS SR* [2Sžk/22/2017](judikatura/NS-SR-2Sžk-22-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/c60e3281-7d9b-475d-8c6d-b93f2f420759)) — 26. 9. 2019, rozsudok, citovaná pasáž
+  > „V tejto súvislosti treba zdôrazniť, že účelom zakotvenia prekluzívnych lehôt pri úprave postihov za správne delikty je limitovanie právneho postihu jednak z dôvodov materiálnych (účel sankcie možno dosiahnuť len jej včasným uložením, sankcia uložená po uplynutí dlhej doby od protiprávneho konania stráca funkciu individuálnej a generálnej prevencie) a jednak dôvodov procesných (uplynutím dlhšej doby od spáchania protiprávneho konania sa oslabuje sila dôkazných prostriedkov).“
+
+### [§ 65 — Rozvrhnutie základného času služby v týždni](04-cas-sluzby-dovolenka-volno.md)
+
+- *NS SR* [2Sžk/38/2018](judikatura/NS-SR-2Sžk-38-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/e1ff4d78-0b13-467c-880a-1c467fa7ee6f)) — 30. 9. 2020, rozsudok, citovaná pasáž
+  > „Nerovnomerné rozvrhnutie základného času služby nie je právnou skutočnosťou, ktorá by vyplývala priamo zo zákona, ale v zmysle § 65 ods. 2 zákona č. 73/1998 Z.z. o nej rozhoduje nadriadený policajta. Toto rozhodnutie o spôsobe rozvrhnutia základného času služby musí byť písomné a policajt s ním musí byť oboznámený.“
+  >
+  > „I keď materiálne podmienky na nerovnomerné rozvrhnutie služby žalobcu síce mohli byť splnené, avšak v danom prípade absentovalo formálne rozhodnutie nadriadeného o nerovnomernom spôsobe rozvrhnutia základného času služby, ktoré má konštitutívny charakter.“
+
+### [§ 84 — Služobný príjem, služobný plat a peňažná náhrada za služobnú pohotovosť](05-sluzobny-plat-priplatky-odmeny.md)
+
+- *NS SR* [4Sžo/150/2015](judikatura/NS-SR-4Sžo-150-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/d73c6157-7e62-43ea-826c-4881a5c4292d)) — 13. 9. 2016, rozsudok, citovaná pasáž
+  > „Táto skutočnosť znamená, že zákon i judikatúra Najvyššieho súdu SR rozlišuje medzi pojmom služobný plat (za čas čerpanej dovolenky) a pojmom náhrada služobného platu (za čas nevyčerpanej dovolenky). Tieto pojmy preto nemožno stotožňovať, čo vyplýva z ustanovenia § 75 ods. 3 a ods. 4 zákona č. 73/1998 Z. z., ktoré upravujú postup pri výpočte výšky náhrady platu za nevyčerpanú dovolenku. Ďalej z ustanovenia § 84 ods. 2 a 3 zákona č. 73/1998 Z. z. jednoznačne vyplýva, čo je služobným platom policajta a ktoré zložky služobného príjmu ho tvoria, pričom náhrada za nevyčerpanú dovolenku takouto zložkou nie je.“
+
+### [§ 91 — Osobný príplatok](05-sluzobny-plat-priplatky-odmeny.md)
+
+- *NS SR* [8Sžo/9/2015](judikatura/NS-SR-8Sžo-9-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/6533259f-caf4-4518-8a96-8fa0e745a790)) — 30. 3. 2017, rozsudok, citovaná pasáž
+  > „V súvislosti s výkladom ustanovenia § 91 zákona č. 73/1998 Z. z. odvolací súd uvádza, že osobný príplatok je fakultatívnou zložkou platu, ktorá umožňuje oceniť vyššiu než štandardnú výkonnosť a kvalitu práce. Nemá slúžiť na zohľadnenie jednorazového zvýšenia výkonnosti policajta, ale na ocenenie kvality a množstva vykonanej práce, ktorá má dlhodobý charakter. Preto sa pre priznanie osobného príplatku vyžaduje, aby policajt dlhodobo dosahoval veľmi dobré pracovné výsledky. Na ocenenie mimoriadneho zvýšenia pracovného výkonu alebo kvalitného splnenia zvlášť významnej úlohy slúži iná nenárokovateľná zložka platu, a to odmena. Rovnako tak v prípade zvýšenia, zníženia alebo odňatia osobného príplatku je potrebné vychádzať z podmienok stanovených pre priznanie osobného príplatku a súčasne posúdiť, či dôvody pre jeho priznanie trvajú, prípadne či trvajú dôvody pre jeho poskytovanie v nezmenenej výške.“
+- *NSS SR* [7Ssk/11/2022](judikatura/NSS-SR-7Ssk-11-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/97dea723-b4dd-4be8-8935-4c1caeb1c432)) — 29. 3. 2023, rozsudok, citovaná pasáž
+  > „Už len na záver kasačný súd pripomína, že kritériá pre priznanie (teda aj zvýšenie, zníženie alebo odňatie) osobného príplatku príslušníka Policajného zboru ustanovuje už viackrát citovaný § 91 ods. 2 zákona č. 73/1998 Z. z. a nariadenie č. 17/2008 tieto kritériá len podrobnejšie rozoberá.“
+  >
+  > „Ak samotný vplyv na štátny rozpočet nie je medzi zákonnými medzami a hľadiskami priznania takéhoto príplatku, potom nemôže predstavovať samostatný dôvod pre nepriznanie takéhoto príplatku“
+
+### [§ 136](07-bozp-starostlivost-o-policajtov.md)
+
+- *NS SR* [4Sžk/32/2018](judikatura/NS-SR-4Sžk-32-2018.md) ([plný text](https://www.nsud.sk/data/att/6ac/519595.7e2dda.pdf)) — 8. 10. 2019, rozsudok, citovaná pasáž
+  > „Krajský súd správne poukázal na právny názor Najvyššieho súdu SR vyjadrený v rozsudku sp. zn. 2Sžo/12/2014 zo dňa 16.04.2014, v ktorom konštatoval, že zistenie požitia alkoholických nápojov policajtom počas výkonu služby sa považuje za porušenie služobnej prísahy, služobnej disciplíny zvlášť hrubým spôsobom, čím bola v prípade sťažovateľa splnená jedna zo zákonných podmienok skutkovej podstaty prepustenia zo služobného pomeru podľa § 192 ods. 1 písm. e) zákona č. 73/1998 Z. z.“
+- *NS SR* [2Sžo/78/2014](judikatura/NS-SR-2Sžo-78-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/bc7456aa-3167-464e-9ca9-907a8639d658)) — 26. 10. 2016, rozsudok, citovaná pasáž
+  > „Najvyšší súd si je vedomý, že z § 136 písm. d/ zákona č. 73/1998 Z. z. jasne vyplýva, že policajt nesmie v čase výkonu štátnej služby požívať nielen alkoholické nápoje, ale aj požívatiny a liečivá, ktoré obsahujú alkohol, a rovnako nesmie pod ich vplyvom nastupovať do výkonu štátnej služby.“
+  >
+  > „Vzhľadom na skutočnosť, že aj napriek zákonnému zákazu požívať v službe, resp. pred nástupom do nej lieky s obsahom alkoholu, bolo pre žalovaného preukázanie možnosti ovplyvnenia pozitívnych dychových skúšok na alkohol v dôsledku užitia liečiv dôležité, najvyšší súd dôvodne predpokladá, že táto skutočnosť môže mať význam pre posúdenie závažnosti porušenia služobnej disciplíny a služobných povinností policajtom.“
+
+### [§ 174](08-nahrada-skody.md)
+
+- *NSS SR* [6Ssk/6/2021](judikatura/NSS-SR-6Ssk-6-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/88e4bacb-a5db-453b-8cca-62ad4f7ee74c)) — 25. 10. 2022, rozsudok, citovaná pasáž
+  > „Skutková podstata zodpovednosti služobného úradu za škodu pri pracovnom úraze a chorobe z povolania zakotvená v § 174 ods. 1 zákona č. 73/1998 Z. z. je budovaná na princípe zodpovednosti za výsledok (objektívnej zodpovednosti), teda služobný úrad zodpovedá policajtovi za škodu bez ohľadu na to, či ju zavinil alebo nezavinil.“
+- *NSS SR* [6Ssk/64/2025](judikatura/NSS-SR-6Ssk-64-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/d0d99045-9b46-47b0-9ff9-de3629633f87)) — 29. 1. 2026, rozsudok, citovaná pasáž
+  > „Posúdenie súvislosti choroby s výkonom štátnej služby v prieskumnom konaní podľa § 223 zákona č. 73/1998 Z. z. má povahu osobitného medicínsko-posudkového … záveru viazaného na účely rozhodovania o zdravotnej spôsobilosti a služobnoprávnych dôsledkoch. Nejde však o rozhodnutie, ktorým by sa s konečnými účinkami a pre všetky právne režimy autoritatívne určovala existencia/neexistencia choroby z povolania v zmysle osobitných predpisov, ani aby sa tým vylučovala možnosť jej neskoršieho uznania podľa zákona č. 355/2007 Z. z. a z toho vyplývajúce uplatnenie nárokov podľa § 174 zákona č. 73/ 1998 Z. z.“
+
+### [§ 175](08-nahrada-skody.md)
+
+- *NSS SR* [6Ssk/6/2021](judikatura/NSS-SR-6Ssk-6-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/88e4bacb-a5db-453b-8cca-62ad4f7ee74c)) — 25. 10. 2022, rozsudok, citovaná pasáž
+  > „Zodpovednosť služobného úradu za služobný úraz sa teda predpokladá, pokiaľ služobný úrad nepreukáže naplnenie zákonom predpísaných dôvodov, na základe ktorých sa zodpovednosti zbaví, či už v celom rozsahu, alebo čiastočne. Ustanovenie § 175 zákona č. 73/1998 Z. z. taxatívne vymenúva liberačné dôvody, preukázaním ktorých sa môže služobný úrad úplne alebo čiastočne zbaviť svojej zodpovednosti za škodu na zdraví policajta založenej na objektívnom princípe. Taxatívne dané liberačné dôvody nemožno rozširovať.“
+  >
+  > „Za ľahkomyseľné konanie liberačný dôvod podľa § 175 ods. 2 písm. c/ zákona č. 73/1998 Z. z. nemožno považovať bežnú neopatrnosť ani konanie vyplývajúce z rizika výkonu štátnej služby, teda v tomto prípade sa služobný úrad nemôže ani čiastočne zbaviť zodpovednosti za služobný úraz policajta. Pojem bežná neopatrnosť je potrebné chápať tak, že policajt postupuje bežným spôsobom, obvyklým pri výkone konkrétnej práce, jeho pozornosť je sústredená na prácu, ale pritom sa nevedomky dopustí chyby, ktorá sa môže stať každému.“
+
 ### [§ 189 — Druhy skončenia služobného pomeru](09-skoncenie-pomeru-prieskum-odbory.md)
 
 - *NSS SR* [6Ssk/102/2022](judikatura/NSS-SR-6Ssk-102-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 27. 7. 2023, rozsudok, citovaná pasáž
@@ -80,6 +177,15 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
   > „prvé tri druhy menované v označenom ustanovení (§ 189 ods. 1 písm. a/ až c/ zákona č. 73/1998 Z. z.) sú primárne závislé od vôle, či už policajta alebo správneho orgánu, ktorých rozhodnutie je buď materiálne (čo do odôvodnenia) neobmedzené“
   >
   > „alebo je obmedzené taxatívne vymenovanými dôvodmi (konkrétne pre skončenie služobného pomeru prepustením splnenie niektorej z podmienok uvedených v § 192 zákona č. 73/1998 Z. z.).“
+
+### [§ 190 — Zrušenie služobného pomeru v skúšobnej dobe](09-skoncenie-pomeru-prieskum-odbory.md)
+
+- *NSS SR* [6Ssk/102/2022](judikatura/NSS-SR-6Ssk-102-2022.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 27. 7. 2023, rozsudok, citovaná pasáž
+  > „Čo sa týka zrušenia služobného pomeru v skúšobnej dobe, tento druh skončenia služobného pomeru je samostatný, pričom podmienky jeho aplikácie sú uvedené v ustanovení § 190 zákona č. 73/1998 Z. z. Podľa prvej vety tohto ustanovenia, v skúšobnej dobe môže nadriadený alebo policajt zrušiť služobný pomer písomne aj bez uvedenia dôvodov. Následné limity sa vzťahujú výlučne na tehotnú alebo dojčiacu policajtku, kde zákonodarca dôvody (prípady) špecifikuje pozitívne (ako výnimočné prípady) a negatívne (nesúvisiace s tehotenstvom alebo materstvom), to všetko za požiadavky náležitého odôvodnenia.“
+- *NS SR* [2Sžk/1/2017](judikatura/NS-SR-2Sžk-1-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/001c8d33-fb7b-468a-8694-062d8a7fcd6d)) — 24. 10. 2019, rozsudok, citovaná pasáž
+  > „Závery krajského súdu však nie je možné považovať za založené na racionálnej argumentácii. A to predovšetkým v kontexte toho, že ustanovenie § 190 zákona č. 73/1998 Z.z. upravuje oprávnenie nadriadeného zrušiť služobný pomer policajta aj bez uvedenia dôvodov. Pokiaľ krajský súd rozporoval nielen existenciu dôvodov pre zrušenie služobného pomeru žalobkyne, ale aj ich objektivitu, čiže pri výklade zákona sa odklonil od jeho doslovného textu, bol povinný ozrejmiť závažnosť dôvodov, ktoré ho k tomu viedli a ktoré si vyžadoval účel zákona, systematická súvislosť, prípadne požiadavka ústavne súladného výkladu zákona.“
+- *NS SR* [7Sžk/1/2019](judikatura/NS-SR-7Sžk-1-2019-2013200852-3.md) ([plný text](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf)) — 21. 4. 2020, rozsudok, citovaná pasáž
+  > „Písomné záznamy o nedostatkoch môžu byť podkladom pre zdôvodnenie prípadných personálnych riešení až po zrušenie služobného pomeru. Pokiaľ zákonodarca zmocňuje nadriadeného na skončenie služobného pomeru policajta jeho zrušením v skúšobnej dobe bez uvedenia dôvodov (ust. § 190 zákona č. 73/1998 Z. z.) i keď tento Záznam o hodnotení policajta mohol viesť nadriadeného k rozhodnutiu skončiť žalobcovi služobný pomer v skúšobnej dobe, avšak nebolo povinnosťou nadriadeného dôvody uvádzané v predmetnom zázname uviesť v preskúmavanom oznámení ako dôvody zrušenia služobného pomeru v skúšobnej dobe.“
 
 ### [§ 191 — Uvoľnenie](09-skoncenie-pomeru-prieskum-odbory.md)
 
@@ -108,6 +214,15 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
 - *NSS SR* [6Ssk/117/2025](judikatura/NSS-SR-6Ssk-117-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/2a8558b7-97bf-48a2-b567-7013c2e5cc0b)) — 18. 12. 2025, rozsudok, citovaná pasáž
   > „Zároveň návrh na prepustenie policajta zo služobného pomeru musí obsahovať odôvodnenie. Z uvedeného je teda zrejmé, že bezodkladne nadriadený nie je len povinný podať návrh na prepustenie policajta zo služobného pomeru, ale zároveň je povinný aj tento návrh riadne odôvodniť takými skutočnosťami, ktoré preukazujú zo strany dotknutého policajta porušenie služobnej prísahy alebo služobných povinností do takej miery, že toto porušenie zakladá postup podľa § 192 ods. 1 písm. e/ zákona č. 73/1998 Z.z.“
 
+### [§ 196](09-skoncenie-pomeru-prieskum-odbory.md)
+
+- *NS SR* [7Sžo/78/2015](judikatura/NS-SR-7Sžo-78-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/31780077-b319-4133-b867-b8778e91cf81)) — 30. 11. 2016, rozsudok, citovaná pasáž
+  > „Následne po splnení zákonných podmienok ustanovených v právnej norme § 196 ods. 1, možno rozhodovať o zaradení policajta v zmysle právnej úpravy ustanovenej v § 196 ods. 2 uvedeného zákona a následne o jeho služobnom príjme a započítaní odbornej praxe a o ostatných náležitostiach spojených s neplatne skončeným služobným pomerom.“
+- *NS SR* [6Sžk/15/2019](judikatura/NS-SR-6Sžk-15-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/5b0cdbe1-802b-4a08-a337-4eaa0aae1a0f)) — 18. 6. 2020, uznesenie, citovaná pasáž
+  > „Kasačný súd uvádza, že sťažovateľ ku dňu podania opätovnej žiadosti o uvoľnenie zo služobného pomeru nebol príslušníkom Policajného zboru. V dôsledku rozsudku Najvyššieho súdu Slovenskej republiky sp.zn. 2Sžo/78/2014 zo dňa 26.10.2016, ktorým bolo zrušené prepustenie sťažovateľa zo služobného pomeru príslušníka Policajného zboru sa sťažovateľ dostal do stavu po vydaní personálneho rozkazu č. 13 o uvoľnení (s poukazom na § 196 ods. 1 zákona č. 73/1998 Z.z., ak sa rozhodnutie o skončení služobného pomeru zruší, služobný pomer trvá).“
+  >
+  > „Personálny rozkaz č. 13 nadobudol právoplatnosť, týmto nastali konštitutívne účinky rozhodnutia orgánu verejnej správy, ktorý moment fixuje právne vzťahy vyplývajúce zo služobného pomeru a neumožňuje vykonávať žiadne zmeny.“
+
 ### [§ 225](09-skoncenie-pomeru-prieskum-odbory.md)
 
 - *NSS SR* [7Ssk/38/2024](judikatura/NSS-SR-7Ssk-38-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/4462c4f1-6096-4be3-88a6-b854a1871c1e)) — 26. 3. 2025, rozsudok, citovaná pasáž
@@ -117,6 +232,15 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
 - *NS SR* [3Sžk/4/2017](judikatura/NS-SR-3Sžk-4-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/e08c8ae6-6269-46e1-b2b8-1f543950893a)) — 21. 2. 2018, rozsudok, citovaná pasáž
   > „...vady v tomto procesnom postupe služobného úradu nie sú v zmysle zákona sankcionované neplatnosťou prevedenia alebo preloženia. Je potrebné poukázať na to, že zákon explicitne ustanovuje prípady neplatnosti (napr. § 227 ods. 3 zákona č. 73/1998 Z. z. pri prepúšťaní zo služobného pomeru). Prevedenie a preloženie policajta v dôsledku organizačnej zmeny nie je svojou intenzitou sankcionované neplatnosťou z dôvodu procesných vád pri prerokovaní s odborovou organizáciou.“
 
+### [§ 231 — Účastníci konania](10-konanie-vo-veciach-sluzobneho-pomeru.md)
+
+- *NS SR* [8Asan/6/2020](judikatura/NS-SR-8Asan-6-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/0fe0a62f-cba9-4bc5-89bb-a6cd3e6c0b6e)) — 18. 6. 2020, rozsudok, citovaná pasáž
+  > „Z povahy disciplinárneho konania vyplýva, že subjekt disciplinárneho previnenia -porušenia povinností podľa § 48 ods. 3 písm. a) a písm. h) zákona č. 73/1998 Z. z. môže byť len policajt.“
+  >
+  > „Na uvedené nemá vplyv ani žalovaným odkazované ust. § 231 zákona č. 73/1998 Z. z., podľa ktorého sú účastníkmi konania podľa zákona č. 73/1998 Z. z. aj bývalí policajti, keď zákon č. 73/1998 Z. z. upravuje široké spektrum nárokov zo služobného pomeru (napr. sociálne zabezpečenie), preto nemožno účastníctvo ponímať všeobecne, ale je potrebné prihliadať na osobitný charakter disciplinárneho konania.“
+- *NS SR* [3Sžk/14/2017](judikatura/NS-SR-3Sžk-14-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/582c8666-3dd8-44e0-8e9e-55c2e2864012)) — 13. 12. 2017, uznesenie, citovaná pasáž
+  > „Z disciplinárnych konaní a z rozhodnutí v takomto konaní vydaných vyplývajú práva a povinnosti len policajtom, voči ktorým je dané konanie vedené, preto sa žalobca, ako oznamovateľ spáchania trestného činu, nestal účastníkom disciplinárnych konaní, začatých z podnetu správneho orgánu. Krajský súd preto správne vec posúdil, keď sťažovateľa nepovažoval za opomenutého účastníka administratívneho - disciplinárneho konania.“
+
 ### [§ 233 — Postup v konaní](10-konanie-vo-veciach-sluzobneho-pomeru.md)
 
 - *NSS SR* [6Ssk/111/2025](judikatura/NSS-SR-6Ssk-111-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/5fa86c73-0883-4188-9814-84ff75442b63)) — 25. 9. 2025, rozsudok, citovaná pasáž
@@ -125,6 +249,16 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
   > „Zákon pre toto konanie neustanovuje (obligatórne) uskutočnenie ústneho pojednávania.“
 - *NS SR* [5Sžk/20/2019](judikatura/NS-SR-5Sžk-20-2019.md) ([plný text](https://www.nsud.sk/data/att/368/504219.6d1237.pdf)) — 25. 3. 2021, rozsudok, citovaná pasáž
   > „Vo vzťahu k odborným nálezom, správam a vyjadreniam kasačný súd uvádza, že nemožno všeobecne konštatovať, že tieto sú za každých okolností správne a objektívne, najmä s prihliadnutím na situáciu, keď sú v rozpore s inými odbornými nálezmi, správami alebo vyjadreniami alebo je ich správnosť namietaná účastníkom konania.“
+
+### [§ 234 — Podanie](10-konanie-vo-veciach-sluzobneho-pomeru.md)
+
+- *NS SR* [8Sžik/1/2016](judikatura/NS-SR-8Sžik-1-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/0bd88c69-33f0-44cc-b430-217c2f04885a)) — 31. 5. 2018, rozsudok, citovaná pasáž
+  > „Odvolací súd zdôrazňuje, že obsahovo ide o totožné skutočnosti, keďže z oboch ustanovení je zrejmé, že podanie účastníka konania sa hodnotí podľa jeho obsahu (bez ohľadu na jeho označenie), pričom správne mal byť uvedený odkaz na § 234 ods. 2 zákona č. 73/1998 Z.z.“
+
+### [§ 235 — Začatie konania](10-konanie-vo-veciach-sluzobneho-pomeru.md)
+
+- *NS SR* [3Sžk/6/2017](judikatura/NS-SR-3Sžk-6-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/436a9f93-3705-4a40-9b60-c69684387769)) — 21. 2. 2018, rozsudok, citovaná pasáž
+  > „Kasačný súd súhlasí s právnym názorom správneho súdu, že vyhlásením disciplinárneho rozkazu príslušným nadriadeným nedošlo k začatiu iného - odlišného disciplinárneho konania od konania, začatého na podnet priamej nadriadenej sťažovateľky, v ktorej právomoci nebolo uloženie predmetného disciplinárneho opatrenia. Nadriadená sťažovateľky … postupovala v súlade s osobitnými predpismi, keď po zistení, že nie je v jej právomoci uložiť patričné disciplinárne opatrenie, predložila svoj návrh na vydanie rozhodnutia (nie začatie konania) príslušnému nadriadenému.“
 
 ### [§ 237 — Práva a povinnosti účastníkov konania](10-konanie-vo-veciach-sluzobneho-pomeru.md)
 
@@ -158,6 +292,23 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
   >
   > „Ak sa odvolací orgán v rámci odvolacieho konania zaoberal iba skutočnosťami, ktoré existovali v čase prvostupňového konania, ale nie i tými, ktoré vyšli najavo v odvolacom konaní, je potom jeho postup porušením procesných pravidiel správneho konania.“
 
+### [§ 244 — Rozklad](10-konanie-vo-veciach-sluzobneho-pomeru.md)
+
+- *NS SR* [8Sžo/76/2014](judikatura/NS-SR-8Sžo-76-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/f71866e4-d636-48fc-aa91-704c134ab316)) — 25. 8. 2016, rozsudok, citovaná pasáž
+  > „Preto nie je možné za dôvodnú považovať ani odvolaciu námietku žalobcu, spočívajúcu v tvrdení, že napadnuté rozhodnutie - oznámenie žalovaného … je rozhodnutím ministra vnútra Slovenskej republiky, voči ktorému je v zmysle § 244 zákona č. 73/1998 Z.z. možné podať rozklad. Ako už odvolací súd uviedol, žalovaný nebol povinný o nedôvodnom podnete žalobcu vydávať rozhodnutie a vec správne vybavil neformálnym oznámením.“
+
+### [§ 245 — Obnova konania](10-konanie-vo-veciach-sluzobneho-pomeru.md)
+
+- *NS SR* [5Sžo/59/2016](judikatura/NS-SR-5Sžo-59-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/c4142a68-9415-4d1e-9dee-ae1f46cec094)) — 19. 10. 2017, rozsudok, citovaná pasáž
+  > „Ide preto o spôsobilý dôvod na obnovu konania v zmysle § 245 ods. 1 zákona č. 73/1998 Z.z. Odvolací súd sa nestotožnil s námietkou žalovaného, že dôvodom obnovy konania môžu byť len dôkazy a skutočnosti, ktoré existovali resp. nastali už v čase konania o prepustení žalobcu zo služobného pomeru. Podľa názoru odvolacieho súdu dôvodom obnovy konania môžu byť aj dôkazy, ktoré vznikli po nadobudnutí právoplatnosti rozhodnutia správneho orgánu, ak sú spôsobilé dokázať rozhodné skutočnosti tvrdené pred rozhodnutím správneho orgánu.“
+
+### [§ 246 — Preskúmanie rozhodnutia mimo odvolacieho konania](10-konanie-vo-veciach-sluzobneho-pomeru.md)
+
+- *NSS SR* [10Asan/9/2020](judikatura/NSS-SR-10Asan-9-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/5dc91623-154d-404a-abcf-8ddb855da662)) — 14. 12. 2021, rozsudok, citovaná pasáž
+  > „Pokiaľ sťažovateľ namietal vo vzťahu k postupu žalovaného, ktorý rozklad v druhej … časti posúdil a vybavil ako podnet na preskúmanie rozhodnutia mimo odvolacieho konania podľa § 246 zákona č. 73/1998 Z.z., kasačný súd poukazuje na skutočnosť, že uvedený postup je v súlade so závermi rozsudku Najvyššieho súdu SR sp.zn. 6Sžo/71/2015, pričom vzhľadom na skutočnosť, že rozklad bol zo strany sťažovateľa podaný oneskorene a žalovaný zamietol jeho žiadosť o odpustenie zmeškania lehoty, žalovaný správne vyhodnotil oneskorene podaný rozklad ako podnet na preskúmanie rozhodnutia mimo odvolacieho konania.“
+  >
+  > „Pokiaľ sťažovateľ namietal, že žalovaný mal vykonať riadne vyhodnotenie skutkového stavu, kasačný súd uvádza, že v rámci preskúmavania rozhodnutia mimo odvolacieho konania príslušný správny orgán preskúmava právne otázky, nie otázky skutkové, pričom v rámci tohto postupu v zmysle § 246 ods. 3 zákona č. 73/1998 Z.z. vychádza z z právneho stavu a skutkových okolností v čase vydania rozhodnutia.“
+
 ### [§ 247a](10-konanie-vo-veciach-sluzobneho-pomeru.md)
 
 - *NSS SR* [2Asan/14/2020](judikatura/NSS-SR-2Asan-14-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/a40df178-ec5c-411a-bce9-b28c64b3b183)) — 2. 2. 2022, rozsudok, citovaná pasáž
@@ -175,3 +326,8 @@ Vyťažených bolo 38 judikatúrnych téz z 30 miestnych rozhodnutí.
   > „Kasačný súd v súvislosti s inštitútom náhradného doručenia poukazuje na svoju ustálenú judikatúru, v zmysle ktorej trojdňová úložná lehota začína plynúť dňom, ktorý nasleduje po upovedomení adresáta o uložení písomnosti. Ide o zákonnú lehotu, ktorú správny orgán nemôže predĺžiť. Táto procesná lehota končí uplynutím posledného dňa lehoty. Účinky fikcie doručenia nastanú len za predpokladu, že adresát mal reálnu možnosť si písomnosť v tejto lehote vyzdvihnúť, ale tak neurobil.“
 - *NS SR* [6Sžo/193/2015](judikatura/NS-SR-6Sžo-193-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/fb4c5d13-db6a-4982-aa8a-08c77f96985a)) — 27. 9. 2017, rozsudok, citovaná pasáž
   > „Najvyšší súd konštatuje, že pre účinné oznámenie rozhodnutia vyhlásením (podľa § 266 ods. 2 zákona č. 73/1998 Z. z.) nie je rozhodujúce, či text rozhodnutia prečíta policajtovi jeho nadriadený alebo si ho policajt prečíta sám v prítomnosti nadriadeného, ktorý mu toto rozhodnutie vyhlasuje. Podstatné je, aby bol policajt oboznámený s jeho obsahom, nakoľko toto je účelom vyhlásenia rozhodnutia. Nedodržanie formy oznámenia rozhodnutia by malo závažný následok v prípade, ak by rozhodnutie, pre ktoré zákon ustanovuje formu jeho oznámenia doručením, správny orgán oznámil len vyhlásením.“
+
+### [§ 284](12-prechodne-ustanovenia-1.md)
+
+- *NS SR* [1So/38/2016](judikatura/NS-SR-1So-38-2016.md) ([plný text](https://www.nsud.sk/data/att/3e3/686025.e9ddf9.pdf)) — 7. 11. 2017, rozsudok, citovaná pasáž
+  > „Tomuto záveru nasvedčuje aj prechodné ustanovenie § 284 zákona č. 73/1998 Z.z. … v zmysle ktorého príspevok za službu podľa zák. č. 410/1991 Zb. sa považoval za príspevok podľa zák. č. 73/1998 Z.z. Podľa § 119 ods. 3 zák. č. 410/1991 Zb. v spojení s § 284 a § 210 ods. 2 zák. č. 73/1998 Z.z. pred účinnosťou zákona č. 328/2002 Z.z. nárok na príspevok za službu (výsluhový príspevok) patril najdlhšie do dosiahnutia 60 rokov veku, t.j. veku potrebného pre vznik nároku na starobný dôchodok podľa § 21 ods.1 písm. e/ zák. č. 100/1988 Zb. o sociálnom zabezpečení.“

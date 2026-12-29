@@ -68,6 +68,15 @@ Porušenie týchto povinností je porušením služobnej disciplíny s disciplin
 
 Príklad: Policajt odmietne dychovú skúšku pred nástupom do služby. Ide o porušenie povinnosti podľa písm. e), ktoré možno disciplinárne postihnúť bez ohľadu na to, či bol skutočne pod vplyvom alkoholu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/32/2018](https://www.nsud.sk/data/att/6ac/519595.7e2dda.pdf) — 8. 10. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžk-32-2018.md)
+  > „Krajský súd správne poukázal na právny názor Najvyššieho súdu SR vyjadrený v rozsudku sp. zn. 2Sžo/12/2014 zo dňa 16.04.2014, v ktorom konštatoval, že zistenie požitia alkoholických nápojov policajtom počas výkonu služby sa považuje za porušenie služobnej prísahy, služobnej disciplíny zvlášť hrubým spôsobom, čím bola v prípade sťažovateľa splnená jedna zo zákonných podmienok skutkovej podstaty prepustenia zo služobného pomeru podľa § 192 ods. 1 písm. e) zákona č. 73/1998 Z. z.“
+- *NS SR* [2Sžo/78/2014](https://obcan.justice.sk/content/public/item/bc7456aa-3167-464e-9ca9-907a8639d658) — 26. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-78-2014.md)
+  > „Najvyšší súd si je vedomý, že z § 136 písm. d/ zákona č. 73/1998 Z. z. jasne vyplýva, že policajt nesmie v čase výkonu štátnej služby požívať nielen alkoholické nápoje, ale aj požívatiny a liečivá, ktoré obsahujú alkohol, a rovnako nesmie pod ich vplyvom nastupovať do výkonu štátnej služby.“
+  >
+  > „Vzhľadom na skutočnosť, že aj napriek zákonnému zákazu požívať v službe, resp. pred nástupom do nej lieky s obsahom alkoholu, bolo pre žalovaného preukázanie možnosti ovplyvnenia pozitívnych dychových skúšok na alkohol v dôsledku užitia liečiv dôležité, najvyšší súd dôvodne predpokladá, že táto skutočnosť môže mať význam pre posúdenie závažnosti porušenia služobnej disciplíny a služobných povinností policajtom.“
+
 ### § 137
 
 **Znenie predpisu:**

@@ -16,6 +16,15 @@ Okruh účastníkov je teda vymedzený materiálne – rozhoduje dotknutie práv
 
 Poškodený v disciplinárnom konaní o priestupku nie je účastníkom, má však osobitné práva podľa § 58 ods. 3 až 5.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Asan/6/2020](https://obcan.justice.sk/content/public/item/0fe0a62f-cba9-4bc5-89bb-a6cd3e6c0b6e) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Asan-6-2020.md)
+  > „Z povahy disciplinárneho konania vyplýva, že subjekt disciplinárneho previnenia -porušenia povinností podľa § 48 ods. 3 písm. a) a písm. h) zákona č. 73/1998 Z. z. môže byť len policajt.“
+  >
+  > „Na uvedené nemá vplyv ani žalovaným odkazované ust. § 231 zákona č. 73/1998 Z. z., podľa ktorého sú účastníkmi konania podľa zákona č. 73/1998 Z. z. aj bývalí policajti, keď zákon č. 73/1998 Z. z. upravuje široké spektrum nárokov zo služobného pomeru (napr. sociálne zabezpečenie), preto nemožno účastníctvo ponímať všeobecne, ale je potrebné prihliadať na osobitný charakter disciplinárneho konania.“
+- *NS SR* [3Sžk/14/2017](https://obcan.justice.sk/content/public/item/582c8666-3dd8-44e0-8e9e-55c2e2864012) — 13. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Sžk-14-2017.md)
+  > „Z disciplinárnych konaní a z rozhodnutí v takomto konaní vydaných vyplývajú práva a povinnosti len policajtom, voči ktorým je dané konanie vedené, preto sa žalobca, ako oznamovateľ spáchania trestného činu, nestal účastníkom disciplinárnych konaní, začatých z podnetu správneho orgánu. Krajský súd preto správne vec posúdil, keď sťažovateľa nepovažoval za opomenutého účastníka administratívneho - disciplinárneho konania.“
+
 ### § 232 — Orgány, ktoré uskutočňujú konanie v prvom stupni a rozhodujú v ňom
 
 **Znenie predpisu:**
@@ -69,6 +78,11 @@ Ustanovenie upravuje **podania** v konaní. Podľa odseku 1 musí byť podanie p
 
 Odsek 2 vyjadruje zásadu, že podanie sa posudzuje **podľa obsahu**, nie podľa označenia. Ak policajt označí odvolanie ako „sťažnosť“, oprávnený orgán ho posúdi ako odvolanie, ak z obsahu vyplýva, že napáda rozhodnutie. Z podania musí byť zrejmé, kto ho robí, akej veci sa týka a čo sa navrhuje. Odsek 3 ukladá oprávnenému orgánu na požiadanie potvrdiť prijatie podania, čo je dôležité pre preukázanie dodržania lehôt.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžik/1/2016](https://obcan.justice.sk/content/public/item/0bd88c69-33f0-44cc-b430-217c2f04885a) — 31. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžik-1-2016.md)
+  > „Odvolací súd zdôrazňuje, že obsahovo ide o totožné skutočnosti, keďže z oboch ustanovení je zrejmé, že podanie účastníka konania sa hodnotí podľa jeho obsahu (bez ohľadu na jeho označenie), pričom správne mal byť uvedený odkaz na § 234 ods. 2 zákona č. 73/1998 Z.z.“
+
 ### § 235 — Začatie konania
 
 **Znenie predpisu:**
@@ -86,6 +100,11 @@ Ustanovenie upravuje **začatie konania**. Podľa odseku 1 sa konanie začína n
 Odsek 3 upravuje konanie z podnetu ministra alebo nadriadeného (ex offo): je začaté dňom, keď voči účastníkovi urobil prvý úkon (napr. oznámenie o začatí disciplinárneho konania, výzva na vyjadrenie k návrhu na prepustenie).
 
 Okamih začatia konania má význam pre plynutie lehôt (napr. lehota na vyrozumenie podľa § 243 ods. 2) a pre prechodné ustanovenia (§ 274). Prekluzívne lehoty na uloženie disciplinárneho opatrenia (§ 57) či na prepustenie (§ 192 ods. 5) sa však viažu na vydanie alebo doručenie rozhodnutia, nie na začatie konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/6/2017](https://obcan.justice.sk/content/public/item/436a9f93-3705-4a40-9b60-c69684387769) — 21. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-6-2017.md)
+  > „Kasačný súd súhlasí s právnym názorom správneho súdu, že vyhlásením disciplinárneho rozkazu príslušným nadriadeným nedošlo k začatiu iného - odlišného disciplinárneho konania od konania, začatého na podnet priamej nadriadenej sťažovateľky, v ktorej právomoci nebolo uloženie predmetného disciplinárneho opatrenia. Nadriadená sťažovateľky … postupovala v súlade s osobitnými predpismi, keď po zistení, že nie je v jej právomoci uložiť patričné disciplinárne opatrenie, predložila svoj návrh na vydanie rozhodnutia (nie začatie konania) príslušnému nadriadenému.“
 
 ### § 236 — Postúpenie
 
@@ -329,6 +348,11 @@ Ustanovenie upravuje **rozklad** ako opravný prostriedok proti rozhodnutiu mini
 
 Na rozklad a konanie o ňom sa primerane použijú ustanovenia o odvolaní (§ 242, § 243) – teda lehoty, odkladný účinok, rozsah preskúmania a spôsoby rozhodnutia. Rozklad je prípustný aj proti rozhodnutiu o obnove konania (§ 245 ods. 4) a proti rozhodnutiu o preskúmaní mimo odvolacieho konania (§ 246 ods. 5). Členstvo policajta v rozkladovej komisii je zlučiteľné s výkonom služby (§ 48 ods. 7).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/76/2014](https://obcan.justice.sk/content/public/item/f71866e4-d636-48fc-aa91-704c134ab316) — 25. 8. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-76-2014.md)
+  > „Preto nie je možné za dôvodnú považovať ani odvolaciu námietku žalobcu, spočívajúcu v tvrdení, že napadnuté rozhodnutie - oznámenie žalovaného … je rozhodnutím ministra vnútra Slovenskej republiky, voči ktorému je v zmysle § 244 zákona č. 73/1998 Z.z. možné podať rozklad. Ako už odvolací súd uviedol, žalovaný nebol povinný o nedôvodnom podnete žalobcu vydávať rozhodnutie a vec správne vybavil neformálnym oznámením.“
+
 ### § 245 — Obnova konania
 
 **Znenie predpisu:**
@@ -351,6 +375,11 @@ Odsek 2 stanovuje lehoty: subjektívnu tri mesiace od zistenia dôvodu a objekt�
 
 Príklad: Policajt bol prepustený pre údajné zvlášť hrubé porušenie povinnosti na základe výpovede svedka. Po roku sa ukáže, že svedok vypovedal nepravdivo, čo potvrdí právoplatný rozsudok. Policajt môže do troch mesiacov od zistenia navrhnúť obnovu konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/59/2016](https://obcan.justice.sk/content/public/item/c4142a68-9415-4d1e-9dee-ae1f46cec094) — 19. 10. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-59-2016.md)
+  > „Ide preto o spôsobilý dôvod na obnovu konania v zmysle § 245 ods. 1 zákona č. 73/1998 Z.z. Odvolací súd sa nestotožnil s námietkou žalovaného, že dôvodom obnovy konania môžu byť len dôkazy a skutočnosti, ktoré existovali resp. nastali už v čase konania o prepustení žalobcu zo služobného pomeru. Podľa názoru odvolacieho súdu dôvodom obnovy konania môžu byť aj dôkazy, ktoré vznikli po nadobudnutí právoplatnosti rozhodnutia správneho orgánu, ak sú spôsobilé dokázať rozhodné skutočnosti tvrdené pred rozhodnutím správneho orgánu.“
+
 ### § 246 — Preskúmanie rozhodnutia mimo odvolacieho konania
 
 **Znenie predpisu:**
@@ -372,6 +401,13 @@ Ustanovenie upravuje **preskúmanie rozhodnutia mimo odvolacieho konania** – d
 Odsek 2 umožňuje vec vrátiť na nové prerokovanie s viazanosťou právnym názorom ministra. Odsek 3 obmedzuje preskúmanie na **zákonnosť v čase vydania** – nemožno zrušiť rozhodnutie pre neskoršiu zmenu skutkových okolností. Odsek 4 stanovuje objektívnu lehotu päť rokov od právoplatnosti. Proti rozhodnutiu ministra možno podať rozklad (odsek 5).
 
 Na rozdiel od obnovy konania (§ 245), ktorá reaguje na nové skutočnosti, preskúmanie mimo odvolacieho konania napráva právne vady rozhodnutia. Ak je rozhodnutie o skončení služobného pomeru zrušené, uplatnia sa následky podľa § 196.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Asan/9/2020](https://obcan.justice.sk/content/public/item/5dc91623-154d-404a-abcf-8ddb855da662) — 14. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Asan-9-2020.md)
+  > „Pokiaľ sťažovateľ namietal vo vzťahu k postupu žalovaného, ktorý rozklad v druhej … časti posúdil a vybavil ako podnet na preskúmanie rozhodnutia mimo odvolacieho konania podľa § 246 zákona č. 73/1998 Z.z., kasačný súd poukazuje na skutočnosť, že uvedený postup je v súlade so závermi rozsudku Najvyššieho súdu SR sp.zn. 6Sžo/71/2015, pričom vzhľadom na skutočnosť, že rozklad bol zo strany sťažovateľa podaný oneskorene a žalovaný zamietol jeho žiadosť o odpustenie zmeškania lehoty, žalovaný správne vyhodnotil oneskorene podaný rozklad ako podnet na preskúmanie rozhodnutia mimo odvolacieho konania.“
+  >
+  > „Pokiaľ sťažovateľ namietal, že žalovaný mal vykonať riadne vyhodnotenie skutkového stavu, kasačný súd uvádza, že v rámci preskúmavania rozhodnutia mimo odvolacieho konania príslušný správny orgán preskúmava právne otázky, nie otázky skutkové, pričom v rámci tohto postupu v zmysle § 246 ods. 3 zákona č. 73/1998 Z.z. vychádza z z právneho stavu a skutkových okolností v čase vydania rozhodnutia.“
 
 ### § 247 — Splnomocňovacie ustanovenie
 

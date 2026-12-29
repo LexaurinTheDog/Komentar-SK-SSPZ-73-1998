@@ -100,6 +100,12 @@ Odsek 3 vymedzuje užší pojem **služobného platu** (výber zložiek), ktorý
 
 Pri výklade piatej časti treba preto ustanovenia viazané na odsek 1 (osobitný príplatok, príplatky za noc, víkend a sviatok, ďalší služobný plat a pod.) čítať s vedomím, že sa od 1. marca 2009 na žiadny zbor neuplatňujú, a vychádzať z režimu odseku 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/150/2015](https://obcan.justice.sk/content/public/item/d73c6157-7e62-43ea-826c-4881a5c4292d) — 13. 9. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-150-2015.md)
+  > „Táto skutočnosť znamená, že zákon i judikatúra Najvyššieho súdu SR rozlišuje medzi pojmom služobný plat (za čas čerpanej dovolenky) a pojmom náhrada služobného platu (za čas nevyčerpanej dovolenky). Tieto pojmy preto nemožno stotožňovať, čo vyplýva z ustanovenia § 75 ods. 3 a ods. 4 zákona č. 73/1998 Z. z., ktoré upravujú postup pri výpočte výšky náhrady platu za nevyčerpanú dovolenku. Ďalej z ustanovenia § 84 ods. 2 a 3 zákona č. 73/1998 Z. z. jednoznačne vyplýva, čo je služobným platom policajta a ktoré zložky služobného príjmu ho tvoria, pričom náhrada za nevyčerpanú dovolenku takouto zložkou nie je.“
+  *Poznámka:* Číslovanie odsekov § 84 v rozhodnutí zodpovedá zneniu účinnému v čase rozhodovania (2016).
+
 ### § 85 — Funkčný plat
 
 **Znenie predpisu:**
@@ -352,6 +358,15 @@ Odsek 1 určuje limity pre policajtov okrem Policajného zboru – do 100 % pri 
 Odsek 4 rozdeľuje kompetenciu: o príplatku podľa odsekov 1 a 2 rozhoduje príslušný nadriadený, o príplatku v osobitných prípadoch podľa odseku 3 minister; súbeh príplatkov podľa odsekov 1 a 3 je vylúčený. Osobný príplatok sa priznáva pevnou sumou (odsek 5).
 
 Podľa § 287d ods. 1 a 3 sa od 1. marca 2009 limity odseku 2 a druhej vety odseku 3 uplatňujú na všetky zbory, kým odsek 1 a prvá veta odseku 3 sa nepoužívajú. Ide o nenárokovú zložku – nadriadený ho môže priznať, zvýšiť, znížiť alebo odňať. Rozhodnutie však musí vychádzať z kritérií zákona (množstvo, kvalita, zložitosť a náročnosť úloh) a nesmie byť diskriminačné (§ 2a); zníženie bez vecného dôvodu by bolo napadnuteľné v odvolacom konaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/9/2015](https://obcan.justice.sk/content/public/item/6533259f-caf4-4518-8a96-8fa0e745a790) — 30. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-9-2015.md)
+  > „V súvislosti s výkladom ustanovenia § 91 zákona č. 73/1998 Z. z. odvolací súd uvádza, že osobný príplatok je fakultatívnou zložkou platu, ktorá umožňuje oceniť vyššiu než štandardnú výkonnosť a kvalitu práce. Nemá slúžiť na zohľadnenie jednorazového zvýšenia výkonnosti policajta, ale na ocenenie kvality a množstva vykonanej práce, ktorá má dlhodobý charakter. Preto sa pre priznanie osobného príplatku vyžaduje, aby policajt dlhodobo dosahoval veľmi dobré pracovné výsledky. Na ocenenie mimoriadneho zvýšenia pracovného výkonu alebo kvalitného splnenia zvlášť významnej úlohy slúži iná nenárokovateľná zložka platu, a to odmena. Rovnako tak v prípade zvýšenia, zníženia alebo odňatia osobného príplatku je potrebné vychádzať z podmienok stanovených pre priznanie osobného príplatku a súčasne posúdiť, či dôvody pre jeho priznanie trvajú, prípadne či trvajú dôvody pre jeho poskytovanie v nezmenenej výške.“
+- *NSS SR* [7Ssk/11/2022](https://obcan.justice.sk/content/public/item/97dea723-b4dd-4be8-8935-4c1caeb1c432) — 29. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-11-2022.md)
+  > „Už len na záver kasačný súd pripomína, že kritériá pre priznanie (teda aj zvýšenie, zníženie alebo odňatie) osobného príplatku príslušníka Policajného zboru ustanovuje už viackrát citovaný § 91 ods. 2 zákona č. 73/1998 Z. z. a nariadenie č. 17/2008 tieto kritériá len podrobnejšie rozoberá.“
+  >
+  > „Ak samotný vplyv na štátny rozpočet nie je medzi zákonnými medzami a hľadiskami priznania takéhoto príplatku, potom nemôže predstavovať samostatný dôvod pre nepriznanie takéhoto príplatku“
 
 ### § 92 — Príplatok za štátnu službu v sťaženom a zdraviu škodlivom pracovnom prostredí
 

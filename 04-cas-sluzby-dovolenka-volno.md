@@ -52,6 +52,13 @@ Odseky 3 a 4 definujú rovnomerné a nerovnomerné rozvrhnutie. Pri nerovnomerno
 
 Príklad: Policajt hliadkovej služby má nerovnomerne rozvrhnutý čas v 12-hodinových zmenách so štvortýždňovým vyrovnávacím obdobím. Jeho týždenný základný čas je 38 hodín (§ 64 ods. 2), takže za štyri týždne musí odslúžiť v priemere 152 hodín.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžk/38/2018](https://obcan.justice.sk/content/public/item/e1ff4d78-0b13-467c-880a-1c467fa7ee6f) — 30. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-38-2018.md)
+  > „Nerovnomerné rozvrhnutie základného času služby nie je právnou skutočnosťou, ktorá by vyplývala priamo zo zákona, ale v zmysle § 65 ods. 2 zákona č. 73/1998 Z.z. o nej rozhoduje nadriadený policajta. Toto rozhodnutie o spôsobe rozvrhnutia základného času služby musí byť písomné a policajt s ním musí byť oboznámený.“
+  >
+  > „I keď materiálne podmienky na nerovnomerné rozvrhnutie služby žalobcu síce mohli byť splnené, avšak v danom prípade absentovalo formálne rozhodnutie nadriadeného o nerovnomernom spôsobe rozvrhnutia základného času služby, ktoré má konštitutívny charakter.“
+
 ### § 66 — Nepretržitý odpočinok medzi dvoma službami a v týždni
 
 **Znenie predpisu:**

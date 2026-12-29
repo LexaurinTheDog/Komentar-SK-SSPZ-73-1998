@@ -189,6 +189,13 @@ Ak bezprostredne nadriadený nepozná policajta dostatočne dlho, spracuje návr
 
 Odsek 3 garantuje policajtovi právo **vyjadriť sa k návrhu** vrátane záverov a úloh. Ak podá v určenej lehote písomné pripomienky alebo námietky a bezprostredne nadriadený im celkom nevyhovie, predloží ich so svojím stanoviskom schvaľujúcemu nadriadenému. Ak je spracovateľ a schvaľovateľ tá istá osoba, vyhodnotí námietky písomným stanoviskom sám. Opomenutie tohto postupu je procesnou vadou, ktorú možno namietať v odvolaní proti schválenému hodnoteniu (§ 31 ods. 2, § 242).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžk/13/2018](https://obcan.justice.sk/content/public/item/4cc7d661-5036-4c16-a081-b05734197818) — 16. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžk-13-2018.md)
+  > „Rovnako nedôvodne vyhodnotil kasačný súd námietku predpojatosti hodnotiteľa. Okrem toho, že zákon č. 73/1998 Z. z. v ust. § 28 vyslovene predpokladá, že hodnotenie vykonáva bezprostredne nadriadený, ktorý musí hodnoteného osobne poznať, pričom tohto z procesu hodnotenia s výnimkou vyjadrenou v ust. § 28 ods. 2 zákona č. 73/1998 Z. z. nemožno vylúčiť, zákon č. 73/1998 Z. z. v ust. § 242 ods. 2 upravuje oprávnenie policajta podať odvolanie proti služobnému hodnoteniu.“
+- *NS SR* [3Sžo/170/2015](https://obcan.justice.sk/content/public/item/d51a19c6-b168-4095-8984-b6fb8c7ef889) — 22. 2. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-170-2015.md)
+  > „Služobné hodnotenie je také, ktoré je v súlade s ustanoveniami § 27 - 32 zákona č. 73/1998 Z.z. … Analýzu služobnej činnosti nemožno subsumovať pod pojem služobné hodnotenie v zmysle § 27 zákona č. 73/1998 Z.z. a ani ju nevykonal nadriadený v súlade s § 28 ods. 1, 2 zákona č. 73/1998 Z.z.“
+
 ### § 30
 
 **Znenie predpisu:**
@@ -864,3 +871,18 @@ Odsek 2 obmedzuje trvanie na dobu nevyhnutnú na objasnenie, najdlhšie šesť m
 Odsek 4 zakladá **nárok na doplatenie** rozdielu po skončení pozbavenia, okrem prípadov právoplatného odsúdenia za trestný čin, neskončeného trestného stíhania alebo prepustenia pre rovnaké konanie. Odsek 5 zakazuje nosiť rovnošatu a odoberá služobný preukaz, odznak a zbraň; policajt nie je povinný vykonávať službu ani zákroky, ostatné povinnosti však trvajú. Odsek 6 ukladá skončiť pozbavenie po odpadnutí dôvodov, odsek 7 upravuje jeho obnovenie pri zrušení rozhodnutia o prepustení. Podľa odseku 8 sa policajt musí zdržiavať v určenom mieste v rozsahu základného času služby; vzdialiť sa môže z dôvodov podľa § 80 až § 83 po predchádzajúcom informovaní nadriadeného.
 
 Príklad: Policajt je obvinený z prijímania úplatku. Nadriadený ho pozbaví výkonu služby, policajt poberá zníženú sumu platu. Ak je trestné stíhanie zastavené, doplatí sa mu celý rozdiel a doba sa započíta do výsluhy rokov (§ 20 ods. 3 písm. a).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/87/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 21. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-87-2024.md)
+  > „Ide o dočasný inštitút, ktorý možno aplikovať u príslušníkov dôvodne podozrivých zo spáchania trestného činu, alebo (v porovnaní s trestným činom) menej závažného konania majúceho z pohľadu služobného úradu charakter porušenia služobnej povinnosti zvlášť hrubým spôsobom, a to za splnenia ďalšej k tomu prislúchajúcej podmienky, že ďalšie ponechanie policajta vo výkone štátnej služby by ohrozovalo dôležitý záujem štátnej služby.“
+  >
+  > „V závere možno len dodať, že rozhodnutie o dočasnom pozbavení výkonu štátnej služby podľa § 46 zákona č. 73/1998 Z.z. nie je rozhodnutím predbežnej povahy podľa § 7 písm. e/ SSP, z ktorého dôvodu potom takéto rozhodnutie podlieha súdnemu prieskumu. Predstavuje totiž významný zásah nielen do majetkovej sféry policajta, ale i do jeho sféry osobnej.“
+- *NSS SR* [6Ssk/63/2023](https://obcan.justice.sk/content/public/item/4025645c-cb53-4040-8ba7-78cd7416bfbc) — 28. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-63-2023.md)
+  > „Kasačný súd v prvom rade poukazuje na skutočnosť, že dočasné pozastavenie výkonu služby predstavuje významný zásah do práv policajta, a to z dôvodu, že aplikácia predmetného inštitútu je spôsobilá byť zásahom do základného práva žalobcu na spravodlivý proces. Aj z uvedeného dôvodu je mimoriadne dôležité pri posudzovaní kritéria pre uplatnenie tohto inštitútu vychádzať zo striktného výkladu zákonných ustanovení, resp. podmienok, pri ktorých je možné dočasne pozastaviť výkon jeho služby.“
+  >
+  > „Hodnotenie a skúmanie trestnoprávnej zodpovednosti sťažovateľa a otázka jeho viny alebo neviny je … predmetom trestného konania a nie správneho konania, v ktorom sa riešilo výlučne naplnenie pojmových znakov inštitútu dočasného pozbavenia výkonu štátnej služby v zmysle § 46 ods. 1 zákona č. 73/1998 Z. z.“
+- *NS SR* [2Sžk/24/2017](https://obcan.justice.sk/content/public/item/b92bffd8-2291-4c18-9c9f-19aad374f65c) — 30. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-24-2017.md)
+  > „Počas dočasného pozbavenia výkonu štátnej služby sa na policajta nevzťahuje povinnosť vykonávať službu, ako ani služobné úkony v službe alebo mimo nej. Nadriadený je pri rozhodovaní o dočasnom pozbavení výkonu štátnej služby povinný skúmať, či sú splnené podmienky na vydanie rozhodnutia o dočasnom pozbavení výkonu štátnej služby a či tieto podmienky na vydanie rozhodnutia sú splnené kumulatívne.“
+  >
+  > „V tejto súvislosti je potrebné uviesť, že služobný pomer policajta nezaniká vydaním rozhodnutia o dočasnom pozbavení výkonu štátnej služby, ale jeho výkon je len zo zákonných dôvodov dočasne obmedzený. Dočasné pozbavenie výkonu štátnej služby má len preventívny charakter.“

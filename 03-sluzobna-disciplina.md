@@ -215,6 +215,13 @@ Ustanovenie dopĺňa § 4 ods. 2 o **základné povinnosti nadriadeného**. Pís
 
 Písmeno c) vyžaduje vytvárať priaznivé podmienky na riadny výkon služby (korelát práva policajta podľa § 48 ods. 1 písm. a) a viesť podriadených k disciplíne. Písmeno d) spája nadriadeného s disciplinárnou právomocou – musí oceňovať príkladné plnenie povinností (disciplinárne odmeny, § 51) a navrhovať alebo vyvodzovať dôsledky z porušovania povinností (disciplinárne opatrenia, § 53). Nečinnosť nadriadeného pri zjavnom porušovaní povinností podriadenými je sama osebe porušením jeho povinnosti, ktoré môže založiť jeho vlastnú disciplinárnu zodpovednosť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/105/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-105-2025.md)
+  > „Skutočnosť, že nadriadený … nebol žalobcov organizačne nadriadeným podľa jeho zaradenia, nie je právne relevantná, keďže rozhodujúcim kritériom je existencia faktického vzťahu nadriadenosti a podriadenosti pri výkone služby. Za týchto okolností kasačný súd uzatvára, že výzva na podrobenie sa dychovej skúške bola vydaná kompetentnou osobou v súlade s nariadením Ministerstva vnútra Slovenskej republiky č. 40/2015 a rovnako ako povinnosť nadriadeného v zmysle § 49 písm. a) zákona č. 73/1998 Z. z.“
+- *NSS SR* [6Svk/5/2025](https://obcan.justice.sk/content/public/item/64444fa6-fec1-4787-95d6-d2f50c551232) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-5-2025.md)
+  > „Služobné hodnotenie príslušníka Policajného zboru priamo nesúvisí s výkonom štátnej služby v ponímaní vo vzťahu k verejnosti. Ide výlučne o interný vzťah medzi hodnoteným príslušníkom Policajného zboru a jeho bezprostredne nadriadeným, ktorý je povinný v súlade s § 49 písm. a/ zákona č. 73/ 1998 Z.z. (okrem iného) aj hodnotiť výkon štátnej služby podriadených policajtov. Nejde teda o prejav výkonu služobnej činnosti smerom navonok, vo vzťahu k verejnosti, ale práve naopak, ide o úkony smerujúce voči (hodnotenému) policajtovi realizujúce sa vo vnútornej sfére policajného zboru.“
+
 ### § 50 — Disciplinárna právomoc
 
 **Znenie predpisu:**
@@ -386,6 +393,15 @@ Odsek 3 rieši **súbeh** disciplinárneho previnenia a priestupku prejednávan�
 Ustanovenie stanovuje **objektívnu prekluzívnu lehotu** na uloženie disciplinárneho opatrenia za disciplinárne previnenie – dva roky od spáchania. Po jej uplynutí opatrenie nemožno uložiť bez ohľadu na to, kedy sa nadriadený o previnení dozvedel. Zákon pritom nepozná subjektívnu lehotu viazanú na vedomosť nadriadeného.
 
 Rozhodujúce je uloženie opatrenia, ktoré podľa § 60 ods. 2 nastáva jeho vyhlásením. Ak teda rozhodnutie nie je vyhlásené do dvoch rokov od spáchania, právo uložiť opatrenie zaniká. Pri pokračujúcom alebo trvajúcom porušovaní povinností treba za deň spáchania považovať deň ukončenia protiprávneho konania. Pre priestupky platí obdobná, ale osobitne formulovaná lehota v § 58 ods. 1.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/2/2023](https://obcan.justice.sk/content/public/item/64d0006b-fac3-46ce-b377-6abfb33e74e7) — 21. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-19SVs-2-2023.md)
+  > „Nie je žiadny racionálny dôvod, aby sa na plynutie týchto lehôt upravujúcich zánik disciplinárnej zodpovednosti nevzťahovalo ustanovenie § 71 ods. 1 SSP či do 30.06.2016 ustanovenie § 246d O.s.p. Ustanovenie § 254 ods. 3 zákona č. 73/1998 Z. z. zakotvuje zánik práva uložiť disciplinárne opatrenie uvedené v § 57 ods. 1 zákona č. 73/1998 Z. z., ak nebolo v ustanovenej lehote vykonané, čo znamená, že v danom prípade ide o inštitút preklúzie práva, teda potvrdzuje záver o charaktere týchto lehôt ako lehôt na zánik zodpovednosti. Toto ustanovenie žiadnym spôsobom neupravuje spočívanie či nespočívanie uvedených lehôt v čase súdneho konania. Nemôže teda ísť o lex specialis k § 71 ods. 1 SSP, resp. § 246d O.s.p.“
+  *Poznámka:* Uznesenie veľkého senátu sa týka § 57 ods. 1 v znení účinnom k 22. 6. 2015 (subjektívna 30-dňová a objektívna jednoročná lehota); platné znenie upravuje jednotnú dvojročnú lehotu od spáchania previnenia.
+- *NS SR* [2Sžk/22/2017](https://obcan.justice.sk/content/public/item/c60e3281-7d9b-475d-8c6d-b93f2f420759) — 26. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-22-2017.md)
+  > „V tejto súvislosti treba zdôrazniť, že účelom zakotvenia prekluzívnych lehôt pri úprave postihov za správne delikty je limitovanie právneho postihu jednak z dôvodov materiálnych (účel sankcie možno dosiahnuť len jej včasným uložením, sankcia uložená po uplynutí dlhej doby od protiprávneho konania stráca funkciu individuálnej a generálnej prevencie) a jednak dôvodov procesných (uplynutím dlhšej doby od spáchania protiprávneho konania sa oslabuje sila dôkazných prostriedkov).“
+  *Poznámka:* Rozhodnutie sa vzťahuje na znenie § 57 účinné do 31. 12. 2015, resp. od 1. 1. 2016, ktoré sa od platného znenia líši dĺžkou a konštrukciou lehôt.
 
 ### § 58
 

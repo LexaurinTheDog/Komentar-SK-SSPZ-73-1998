@@ -308,6 +308,13 @@ Odsek 3 upravuje **chorobu z povolania**: zodpovedá služobný úrad, v ktorom 
 
 Možnosti zbavenia sa zodpovednosti upravujú § 175 a § 176.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/6/2021](https://obcan.justice.sk/content/public/item/88e4bacb-a5db-453b-8cca-62ad4f7ee74c) — 25. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-6-2021.md)
+  > „Skutková podstata zodpovednosti služobného úradu za škodu pri pracovnom úraze a chorobe z povolania zakotvená v § 174 ods. 1 zákona č. 73/1998 Z. z. je budovaná na princípe zodpovednosti za výsledok (objektívnej zodpovednosti), teda služobný úrad zodpovedá policajtovi za škodu bez ohľadu na to, či ju zavinil alebo nezavinil.“
+- *NSS SR* [6Ssk/64/2025](https://obcan.justice.sk/content/public/item/d0d99045-9b46-47b0-9ff9-de3629633f87) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-64-2025.md)
+  > „Posúdenie súvislosti choroby s výkonom štátnej služby v prieskumnom konaní podľa § 223 zákona č. 73/1998 Z. z. má povahu osobitného medicínsko-posudkového … záveru viazaného na účely rozhodovania o zdravotnej spôsobilosti a služobnoprávnych dôsledkoch. Nejde však o rozhodnutie, ktorým by sa s konečnými účinkami a pre všetky právne režimy autoritatívne určovala existencia/neexistencia choroby z povolania v zmysle osobitných predpisov, ani aby sa tým vylučovala možnosť jej neskoršieho uznania podľa zákona č. 355/2007 Z. z. a z toho vyplývajúce uplatnenie nárokov podľa § 174 zákona č. 73/ 1998 Z. z.“
+
 ### § 175
 
 **Znenie predpisu:**
@@ -339,6 +346,13 @@ Ustanovenie upravuje **liberačné dôvody** služobného úradu pri služobnom 
 Odsek 2 upravuje **čiastočné** zbavenie sa zodpovednosti, ak bolo porušenie predpisov alebo požitie návykovej látky len jednou z príčin, alebo ak policajt konal **ľahkomyseľne** v rozpore s obvyklým správaním, hoci si musel byť vzhľadom na kvalifikáciu a skúsenosti vedomý rizika. Podľa odseku 3 sa podiel policajta určí podľa miery zavinenia, pri ľahkomyseľnosti však služobný úrad uhradí aspoň tretinu škody.
 
 Odsek 4 je dôležitým ochranným pravidlom: za ľahkomyseľné konanie nemožno považovať **bežnú neopatrnosť** a konanie vyplývajúce z **rizika výkonu služby**. Dôkazné bremeno nesie služobný úrad. Definíciu predpisov na ochranu zdravia obsahuje § 139.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/6/2021](https://obcan.justice.sk/content/public/item/88e4bacb-a5db-453b-8cca-62ad4f7ee74c) — 25. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-6-2021.md)
+  > „Zodpovednosť služobného úradu za služobný úraz sa teda predpokladá, pokiaľ služobný úrad nepreukáže naplnenie zákonom predpísaných dôvodov, na základe ktorých sa zodpovednosti zbaví, či už v celom rozsahu, alebo čiastočne. Ustanovenie § 175 zákona č. 73/1998 Z. z. taxatívne vymenúva liberačné dôvody, preukázaním ktorých sa môže služobný úrad úplne alebo čiastočne zbaviť svojej zodpovednosti za škodu na zdraví policajta založenej na objektívnom princípe. Taxatívne dané liberačné dôvody nemožno rozširovať.“
+  >
+  > „Za ľahkomyseľné konanie liberačný dôvod podľa § 175 ods. 2 písm. c/ zákona č. 73/1998 Z. z. nemožno považovať bežnú neopatrnosť ani konanie vyplývajúce z rizika výkonu štátnej služby, teda v tomto prípade sa služobný úrad nemôže ani čiastočne zbaviť zodpovednosti za služobný úraz policajta. Pojem bežná neopatrnosť je potrebné chápať tak, že policajt postupuje bežným spôsobom, obvyklým pri výkone konkrétnej práce, jeho pozornosť je sústredená na prácu, ale pritom sa nevedomky dopustí chyby, ktorá sa môže stať každému.“
 
 ### § 176
 
