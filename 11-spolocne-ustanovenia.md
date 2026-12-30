@@ -56,6 +56,16 @@ Osobitný význam má písm. d): policajt sa nemôže vopred vzdať svojich prá
 
 Odsek 2 stanovuje, že nedodržanie formy spôsobuje neplatnosť len vtedy, ak to zákon výslovne ustanovuje (napr. § 191 ods. 1, § 194 ods. 1, § 263 ods. 5, § 264), alebo ak to ustanovuje osobitný predpis – poznámka uvádza § 7 ods. 8 zákona č. 307/2014 Z. z. o niektorých opatreniach súvisiacich s oznamovaním protispoločenskej činnosti. Odsek 3 pripúšťa čiastočnú neplatnosť, ak je dotknutá časť oddeliteľná. Následky neplatnosti v neprospech policajta zmierňuje § 251 ods. 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/137/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 5. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-137-2022.md)
+  > „Vzhľadom na to kasačný súd dospel k záveru, že ak pod dojmom takejto vyhrážky urobil právny úkon - žiadosť o uvoľnenie, tento právny úkon je podľa § 250 ods. 1 písm. e) zákona č. 73/1998 Z. z. neplatný pre nedostatok jeho slobodnej vôle. Neplatnosť žiadosti, na ktorú žalobca vo svojej podstate poukazoval okamžite po jej podaní a konzekventne počas celého konania, znamenalo, že takáto žiadosť nemá právne účinky, teda nemohla ani založiť oprávnenie nadriadeného vydať personálny rozkaz o uvoľnení žalobcu zo služobného pomeru v zmysle § 191 ods. 1 cit. zákona.“
+  *Poznámka:* V tejto vete rozhodnutie odkazuje na písm. e), v závere (bod 13) však na § 250 ods. 1 písm. c); nedostatok slobodnej vôle zodpovedá písm. c).
+- *NS SR* [8Sžo/21/2013](https://obcan.justice.sk/content/public/item/74e2ea8f-861c-4d3a-bed4-7a95e0553b28) — 20. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-21-2013.md)
+  > „Výhrada žalovaného, že ustanovenie § 35 ods. 2 zákona č. 73/1998 Z. z. neobsahuje tzv. doložku sankcie neplatnosti v zmysle § 250 ods. 2 zákona, nie je dôvodná.“
+  >
+  > „Z koncepcie ustanovení zákona č. 73/1998 Z. z. o právnych úkonoch možno usúdiť, že má ísť predovšetkým o právne úkony policajtov týkajúce sa ich služobného pomeru. Konkrétnymi právnymi úkonmi, u ktorých zákon č. 73/1998 Z. z. výslovne určuje pri absencii ich predpísanej formy neplatnosť v zmysle § 250 ods. 2, sú napríklad žiadosť policajta o uvoľnenie zo služobného pomeru (§ 191 ods. 1), či odvolanie alebo vypovedanie plnomocenstva (§ 264).“
+
 ### § 251 — Bezdôvodné obohatenie
 
 **Znenie predpisu:**

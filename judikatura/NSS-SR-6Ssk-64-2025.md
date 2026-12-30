@@ -16,6 +16,13 @@
 
 > „Posúdenie súvislosti choroby s výkonom štátnej služby v prieskumnom konaní podľa § 223 zákona č. 73/1998 Z. z. má povahu osobitného medicínsko-posudkového … záveru viazaného na účely rozhodovania o zdravotnej spôsobilosti a služobnoprávnych dôsledkoch. Nejde však o rozhodnutie, ktorým by sa s konečnými účinkami a pre všetky právne režimy autoritatívne určovala existencia/neexistencia choroby z povolania v zmysle osobitných predpisov, ani aby sa tým vylučovala možnosť jej neskoršieho uznania podľa zákona č. 355/2007 Z. z. a z toho vyplývajúce uplatnenie nárokov podľa § 174 zákona č. 73/ 1998 Z. z.“
 
+**K § 223 — Prieskumné konanie:**
+
+> „V súhrne uvedeného je kasačný súd názoru, že komisia nie je oprávnená dodatočne nahrádzať konanie o uznaní choroby z povolania alebo služobného úrazu ani vytvárať nové skutkové závery mimo tohto rámca.“
+>
+> „Posúdenie súvislosti choroby s výkonom štátnej služby v prieskumnom konaní podľa § 223 zákona č. 73/1998 Z. z. má povahu osobitného medicínsko-posudkového … záveru viazaného na účely rozhodovania o zdravotnej spôsobilosti a služobnoprávnych dôsledkoch. Nejde však o rozhodnutie, ktorým by sa s konečnými účinkami a pre všetky právne režimy autoritatívne určovala existencia/neexistencia choroby z povolania v zmysle osobitných predpisov, ani aby sa tým vylučovala možnosť jej neskoršieho uznania podľa zákona č. 355/2007 Z. z. a z toho vyplývajúce uplatnenie nárokov podľa § 174 zákona č. 73/ 1998 Z. z.“
+
 ## Citované v komentári
 
 - § 174 — [08-nahrada-skody.md](../08-nahrada-skody.md)
+- § 223 — Prieskumné konanie — [09-skoncenie-pomeru-prieskum-odbory.md](../09-skoncenie-pomeru-prieskum-odbory.md)

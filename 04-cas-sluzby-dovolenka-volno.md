@@ -26,6 +26,11 @@ Odsek 3 zahŕňa do základného času služby sviatky, ktoré sú dňami pracov
 
 Odsek 5 umožňuje na žiadosť policajta zo zdravotných alebo iných vážnych dôvodov určiť **kratší čas služby** alebo ho inak upraviť (napr. posunúť začiatok služby), ak tomu nebráni dôležitý záujem služby. Služobný príjem sa potom kráti pomerne. Dĺžka základného času služby je súčasťou rozhodnutia o prijatí (§ 16 ods. 2 písm. i) a je východiskom pre posúdenie služby nad základný čas (§ 68) a príplatkov za ňu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/17/2021](https://obcan.justice.sk/content/public/item/979f07af-c32a-4105-a491-d352f0040ea1) — 30. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-17-2021.md)
+  > „Samotná skutočnosť, že základný čas služby bol rozvrhnutý nerovnomerne nemožno bez ďalšieho vykladať v prospech žalobcu na účely splnenia podmienky riadnej osobnej starostlivosti o maloleté dieťa v súvislosti s posudzovaním vzniku nároku na materské iného poistenca, nakoľko pri nerovnomerne rozvrhnutom základnom čase služby je základný čas služby rozvrhnutý nerovnomerne na jednotlivé týždne tak, že v niektorých týždňoch je kratší, v iných dlhší než určený základný čas služby v týždni, ale v rámci príslušného obdobia, spravidla štvortýždenného, najdlhšie ročného, sa jeho priemerná dĺžka rovná dĺžke základného času služby v týždni (§ 65 ods. 4 zákona č. 73/1998 Z.z.).“
+
 ### § 65 — Rozvrhnutie základného času služby v týždni
 
 **Znenie predpisu:**
@@ -280,6 +285,17 @@ Odsek 2 priznáva náhradu za nevyčerpanú dovolenku len vtedy, ak ju policajt 
 Odsek 3 určuje, čo je posledný služobný plat – zložky podľa § 84 ods. 1 písm. a) až m), pri príslušníkovi Policajného zboru podľa § 84 ods. 2 písm. a) až m), priznané v mesiaci, v ktorom mohol policajt naposledy čerpať dovolenku. Pri vyslaní do zahraničia sa vychádza z platu pred vynásobením objektivizovaným platovým koeficientom. Odsek 4 stanovuje výpočet dennej sumy (mesačný plat delený koeficientom 30,417) a zaokrúhlenie na 50 eurocentov nahor.
 
 Príklad: Policajt s mesačným služobným platom 2 433,36 eura si nemohol vyčerpať päť dní dovolenky. Denná suma je 2 433,36 / 30,417 = 80 eur, náhrada teda predstavuje 400 eur.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/150/2015](https://obcan.justice.sk/content/public/item/d73c6157-7e62-43ea-826c-4881a5c4292d) — 13. 9. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-150-2015.md)
+  > „Najvyšší súd už vo svojich rozhodnutiach sp. zn. 7Sžso/l8/2012 zo dňa 24.04.2013 a sp. zn. 9Sžso/83/2011 zo dňa 28.11.2012 uviedol, že za čas dovolenky má policajt nárok na služobný plat, avšak za nevyčerpanú dovolenku alebo za jej pomernú časť patrí policajtovi náhrada vo výške posledného služobného platu zodpovedajúceho času nevyčerpanej základnej dĺžky dovolenky. Táto skutočnosť znamená, že zákon i judikatúra Najvyššieho súdu SR rozlišuje medzi pojmom služobný plat (za čas čerpanej dovolenky) a pojmom náhrada služobného platu (za čas nevyčerpanej dovolenky).“
+  >
+  > „Z uvedeného je zrejmé, že v prípade náhrady za nevyčerpanú dovolenku ide o náhradu, nie plat, pričom treba zdôrazniť, že uvedenie pojmu služobný plat v kontexte tohto ustanovenia je výlučne pre účel určenia výšky tejto náhrady.“
+- *NSS SR* [9Sžsk/35/2021](https://obcan.justice.sk/content/public/item/6aaa6f67-e58c-4624-90e5-0925204f3eed) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-35-2021.md)
+  > „Reflexia zmeny vyvolanej konkrétnou sociálnou udalosťou (starostlivosť o dieťa) do finančnej sféry žiadateľa (poistenca) je jednou z podmienok vzniku nároku na materské, pričom táto podmienka vyplýva z pojmového vymedzenia nemocenského poistenia (§ 2 písm. a/ zákona č. 461/2003 Z. z.) ako poistenia pre prípad straty alebo zníženia príjmu zo zárobkovej činnosti.“
+  >
+  > „tak najvyšší správny súd, práve v súvislosti s vyššie opísanou „podmienkou straty alebo zníženia príjmu“, poukazuje na ustanovenie § 75 ods. 1 zákona č. 73/1998 Z. z., podľa ktorého má policajt za čas dovolenky nárok na služobný plat. Aplikácia ustanovenia § 75 ods. 1 zákona č. 73/1998 Z. z. teda vylučuje možnosť splnenia vyššie opísanej podmienky.“
 
 ### § 76 — Vplyv skončenia služobného pomeru na dovolenku
 

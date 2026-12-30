@@ -234,6 +234,11 @@ Ustanovenie zveruje **disciplinárnu právomoc** nadriadeným. Tí môžu podria
 
 Disciplinárne konanie sa vedie podľa procesných pravidiel dvanástej časti (§ 231 a nasl.) s osobitosťami podľa § 56 až § 60. Proti rozhodnutiu o uložení disciplinárneho opatrenia je prípustné odvolanie (§ 242). Niektoré oprávnenia sú vyhradené výlučne ministrovi – udelenie odmeny pred zahladením opatrenia (§ 51 ods. 4), mimoriadne povýšenie in memoriam (§ 51 ods. 5) či abolícia a hromadné zahladenie (§ 59 ods. 3).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžo/66/2016](https://obcan.justice.sk/content/public/item/469e9018-563d-446d-856d-708cc7871b5f) — 23. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-66-2016.md)
+  > „Najvyšší súd … sa stotožnil s názorom krajského súdu, že žiadne ustanovenie citovaného zákona nevylučuje nadriadeného policajta z jeho disciplinárneho oprávnenia voči podriadenému policajtovi … Námietka žalobcu, podľa ktorej by o zistenom disciplinárnom opatrení nemohol rozhodovať priamy nadriadený policajta, ktorý zistil spáchanie disciplinárneho previnenia, by bola podľa súdu v priamom rozpore so zákonnou povinnosťou nadriadeného policajta riadiť, organizovať, kontrolovať a hodnotiť výkon štátnej služby podriadených policajtov“
+
 ### § 51 — Disciplinárne odmeny
 
 **Znenie predpisu:**
@@ -325,6 +330,13 @@ Zníženie hodnosti má aj nepriame následky: doba jeho trvania sa nezapočíta
 
 Výčitka umožňuje nadriadenému reagovať primerane bez formálnych následkov – nezapisuje sa ako disciplinárne opatrenie do prehľadu podľa § 62, nebráni udeleniu disciplinárnej odmeny (§ 51 ods. 4) ani neovplyvňuje výsluhu rokov. Ide o prejav zásady primeranosti, ktorú v rozhodovaní o opatreniach vyjadruje aj § 56 ods. 2. Pred vyslovením výčitky by mal byť stav veci dostatočne zistený, hoci zákon nevyžaduje formálne konanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/2/2019](https://obcan.justice.sk/content/public/item/a9d7a5f1-43ac-4366-ae37-39724bed0dce) — 5. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžk-2-2019.md)
+  > „Rozporuplným v danom prípade bolo posúdenie primeranosti disciplinárneho opatrenia písomného pokarhania, uloženého žalobkyni za spáchané disciplinárne previnenie … predovšetkým s poukazom na skutočnosť, že u kolegyne … bolo považované za adekvátny prostriedok nápravy, resp. dostačujúci postih za disciplinárne previnenie založené na obdobných skutkových okolnostiach uloženie výčitky v zmysle § 54 zákona č. 73/1998 Z.z.“
+  >
+  > „Najvyšší súd Slovenskej republiky sa stotožnil s názorom krajského súdu prezentovaným v odôvodnení napadnutého rozhodnutia, že vzhľadom na absenciu správnej úvahy, na základe ktorej správne orgány rozhodli o tom, akým spôsobom potrestajú žalobkyňu za spáchanie disciplinárneho previnenia, možno konštatovať, že ich konanie vykazuje znaky diskriminácie, nakoľko odlišné zaobchádzanie s dvoma policajtmi v rovnakej situácii bez odôvodnenia správnej úvahy, ktorá ich k takémuto odlišnému zaobchádzaniu viedla, je neprípustné.“
+
 #### Ukladanie disciplinárnych opatrení
 
 ### § 55
@@ -354,6 +366,11 @@ Odsek 3 upravuje sankcie za **priestupok**: pokarhanie, zníženie platu, zákaz
 Odsek 6 umožňuje vykonať zákaz činnosti a prepadnutie veci aj po skončení služobného pomeru; o upustení od výkonu zvyšku zákazu rozhoduje nadriadený, ktorý ho uložil.
 
 Príklad: Policajt mimo služby spácha dopravný priestupok. V disciplinárnom konaní mu možno uložiť zníženie platu (v hraniciach pokuty podľa zákona o priestupkoch) a zároveň zákaz činnosti viesť motorové vozidlo, ak to pripúšťa zákon o priestupkoch.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/151/2022](https://obcan.justice.sk/content/public/item/4f1ea2e6-b718-4b14-9d36-ff443178c8d1) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-151-2022.md)
+  > „V prejednávanej veci je nepochybné, že prvostupňový správny orgán vydal rozhodnutie (disciplinárny rozkaz) na základe zákonom povolenej voľnej úvahy, čomu zodpovedá aj dikcia § 53 ods. 1 zákona č. 73/1998 Z. z. v spojení s § 55 zákona č. 73/1998 Z. z. Z tohto ustanovenia vyplýva, že sám zákonodarca ponechal na správnom orgáne určitú mieru uváženia, … pričom túto mieru uváženia ohraničil v uvedených ustanoveniach špecifikovanými zákonnými podmienkami.“
 
 ### § 56
 
@@ -460,6 +477,13 @@ Odsek 4 zdôrazňuje, že uloženie disciplinárneho opatrenia nebráni **skonč
 Ustanovenie upravuje **vyhlásenie rozhodnutia** o uložení disciplinárneho opatrenia. Podľa odseku 1 ho vyhlasuje nadriadený, ktorý rozhodol, alebo ním poverený iný nadriadený. Odsek 2 viaže na vyhlásenie právny účinok – vyhlásením je opatrenie **uložené**.
 
 Okamih uloženia je rozhodujúci pre dodržanie lehôt podľa § 57 a § 58 ods. 1. Od právoplatnosti uloženia sa počíta aj lehota na zahladenie podľa § 61. Vyhlásenie je osobitným spôsobom oznámenia rozhodnutia v zmysle § 266, ktorý ako základný spôsob oznamovania predpokladá práve vyhlásenie a len subsidiárne doručenie. Proti vyhlásenému rozhodnutiu môže policajt podať odvolanie v lehote podľa § 242.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžk/27/2017](https://obcan.justice.sk/content/public/item/5a67c71d-4d85-4edc-99e9-6fbeeadc25b8) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-27-2017.md)
+  > „V zmysle § 60 ods. 2 zákona č. 73/1998 Z.z. je disciplinárne opatrenie uložené jeho vyhlásením, a preto ak správne orgány v tejto súvislosti prihliadli aj na v tom čase vedené ďalšie disciplinárne konanie voči žalobcovi v štádiu odvolacieho konania, najvyšší súd súhlasí s názorom krajského súdu, že tento postup správnych orgánov nemožno považovať za sporný.“
+- *NS SR* [8Asan/6/2020](https://obcan.justice.sk/content/public/item/0fe0a62f-cba9-4bc5-89bb-a6cd3e6c0b6e) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Asan-6-2020.md)
+  > „Bez ohľadu na ust. § 60 zákona č. 73/1998 Z. z., podané odvolanie voči disciplinárnemu opatreniu má v zmysle ust. § 242 ods. 6 písm. a) zákona č. 73/1998 Z. z. odkladný účinok, a teda žalovaný rozhodoval o právach a povinnostiach sťažovateľa v pozícii policajta, hoc týmto s účinnosťou od 31. augusta 2017 nebol.“
 
 ### § 61 — Zahladenie disciplinárneho opatrenia
 

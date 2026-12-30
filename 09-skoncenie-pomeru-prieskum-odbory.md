@@ -414,6 +414,17 @@ Podľa odseku 2 určí komisia pri dlhodobo zmenenej spôsobilosti klasifikáciu
 
 Policajt je povinný podrobiť sa prieskumnému konaniu (§ 48 ods. 3 písm. s). Odvolanie proti rozhodnutiu lekárskej komisie rieši ústredná lekárska komisia (§ 222 ods. 6).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/64/2025](https://obcan.justice.sk/content/public/item/d0d99045-9b46-47b0-9ff9-de3629633f87) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-64-2025.md)
+  > „V súhrne uvedeného je kasačný súd názoru, že komisia nie je oprávnená dodatočne nahrádzať konanie o uznaní choroby z povolania alebo služobného úrazu ani vytvárať nové skutkové závery mimo tohto rámca.“
+  >
+  > „Posúdenie súvislosti choroby s výkonom štátnej služby v prieskumnom konaní podľa § 223 zákona č. 73/1998 Z. z. má povahu osobitného medicínsko-posudkového … záveru viazaného na účely rozhodovania o zdravotnej spôsobilosti a služobnoprávnych dôsledkoch. Nejde však o rozhodnutie, ktorým by sa s konečnými účinkami a pre všetky právne režimy autoritatívne určovala existencia/neexistencia choroby z povolania v zmysle osobitných predpisov, ani aby sa tým vylučovala možnosť jej neskoršieho uznania podľa zákona č. 355/2007 Z. z. a z toho vyplývajúce uplatnenie nárokov podľa § 174 zákona č. 73/ 1998 Z. z.“
+- *NSS SR* [6Ssk/115/2024](https://obcan.justice.sk/content/public/item/96f3b588-04c0-4903-9657-5595c338782e) — 30. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-115-2024.md)
+  > „Výrok predmetného rozhodnutia totiž nekonštatuje riešenie medicínskej otázky, ale priamo zasahuje do právnej sféry adresáta rozhodnutia a je rozhodnutím o právach a povinnostiach žalobkyne a od jeho právoplatnosti nesmie žalobkyňa pri výkone povolania manipulovať so zbraňou, a to bez existencie akéhokoľvek ďalšieho administratívneho rozhodnutia. Ide o rozhodnutie, ktoré je podľa názoru súdu spôsobilé zasiahnuť do subjektívnej sféry žalobkyne, keďže konečným spôsobom ukladá žalobkyni (v tom čase) ako príslušníčke Zboru väzenskej a justičnej stráže obmedzenie dopadajúce na výkon jej povolania“
+- *NS SR* [5Sžk/20/2019](https://www.nsud.sk/data/att/368/504219.6d1237.pdf) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-20-2019.md)
+  > „Kasačný súd týmto nespochybňuje, že členovia lekárskej komisie sú zo zákona povinní zachovávať mlčanlivosť o údajoch zo zdravotnej dokumentácie a zabezpečiť ich ochranu tak, aby nedošlo k ich strate alebo zneužitiu (§ 18 ods. 3 zákona č. 576/2004 Z.z.), táto povinnosť však zaväzuje členov lekárskej komisie predovšetkým vo vzťahu k tretím osobám stojacim mimo prieskumného konania podľa § 223 zákona č. 73/1998 Z.z., a nie voči samotnému účastníkovi prieskumného konania, ktorý je posudzovanou osobou.“
+
 #### JEDENÁSTA ČASŤ — ČINNOSŤ ODBOROVÝCH ORGÁNOV V ŠTÁTNEJ SLUŽBE
 
 #### Činnosť odborových orgánov
@@ -492,6 +503,14 @@ Ustanovenie poskytuje **ochranu odborovým funkcionárom** pred skončením slu�
 Odsek 2 vyžaduje **predchádzajúci súhlas odborového orgánu** s prepustením policajta, ktorý bol zvolený do odborovej funkcie, a to počas funkčného obdobia a dva roky po ňom. Súhlas sa nevyžaduje pri prepustení podľa § 192 ods. 1 písm. b) až g); pri prepustení podľa písm. d) (nespôsobilosť podľa služobného hodnotenia) sa však vyžaduje súhlas ministra. Súhlas odborov je teda potrebný najmä pri prepustení pre zníženie stavov (§ 192 ods. 1 písm. a) a pri dôvodoch podľa § 192 ods. 2 a 3.
 
 Odsek 3 ustanovuje sankciu **neplatnosti** rozhodnutia o prepustení, ak odborový orgán súhlas odmietol. Na rozdiel od prerokovania podľa § 225 ide o skutočný súhlas s blokujúcim účinkom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/3/2019](https://obcan.justice.sk/content/public/item/13dfb033-dbd9-4f98-b352-48a2cdb6ce99) — 25. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-3-2019.md)
+  > „najvyšší súd poukazuje na to, že vady v tomto procesnom postupe služobného úradu nie sú v zmysle zákona sankcionované neplatnosťou prevedenia alebo preloženia. Je potrebné poukázať na to, že zákon explicitne ustanovuje prípady neplatnosti (napr. § 227 ods. 3 zákona č. 73/1998 Z. z. pri prepúšťaní zo služobného pomeru). Prevedenie a preloženie policajta v dôsledku organizačnej zmeny nie je svojou intenzitou sankcionované neplatnosťou z dôvodu procesných vád pri prerokovaní s odborovou organizáciou.“
+- *NSS SR* [4Stk/4/2024](https://obcan.justice.sk/content/public/item/e723f22b-7167-4e20-8618-41f66933ae64) — 20. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-4-2024.md)
+  > „V súlade s § 225 ods. 1 písm. c/ zákona č. 73/1998 Z. z. má služobný úrad síce povinnosť vopred prerokovať s príslušným odborovým orgánom návrh na prepustenie policajta pre zvlášť hrubé porušenie služobnej prísahy alebo služobnej povinnosti, avšak menovaný zákon neupravuje povinnosť pre služobný úrad, aby bol viazaný stanoviskom odborového orgánu, tak ako je to v prípade § 227 ods. 2 zákona č. 73/ 1998 Z. z.“
+  *Poznámka:* Kasačný súd tu cituje a preberá záver rozsudku NS SR sp. zn. 7Sžo/8/2015 z 24. 8. 2016.
 
 ### § 228
 

@@ -210,6 +210,13 @@ Späťvzatie návrhu je prejavom dispozičnej zásady v konaniach na návrh. Pri
 
 Osobitné pravidlo platí pre konanie o uvoľnení, ktoré sa pri súhlasnom späťvzatí žiadosti končí bez ďalšieho opatrenia (§ 191 ods. 4).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Asan/6/2020](https://obcan.justice.sk/content/public/item/0fe0a62f-cba9-4bc5-89bb-a6cd3e6c0b6e) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Asan-6-2020.md)
+  > „Vzhľadom na to, že kasačný súd ustálil, že ukončením služobného pomeru sťažovateľa s účinnosťou od 31. augusta 2017 disciplinárna právomoc žalovaného zanikla, odpadol dôvod konania začatého z podnetu oprávneného orgánu, a teda bolo úlohou žalovaného disciplinárne konanie sťažovateľa postupom podľa § 239a zákona č. 73/1998 Z. z. zastaviť.“
+- *NSS SR* [4Svk/30/2024](https://obcan.justice.sk/content/public/item/bde7e16e-770e-4e6b-9ffa-6dbd0031b182) — 24. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-30-2024.md)
+  > „Sťažovateľka sa mylne domnieva, že administratívne konanie sa ukončuje len rozhodnutím o zastavení konania podľa § 239a zákona č. 73/1998 Z. z. Podľa uvedeného ustanovenia sa konanie zastaví v prípade, že odpadol dôvod konania, čo však v tomto prípade nenastalo.“
+
 ### § 240 — Náklady konania
 
 **Znenie predpisu:**
@@ -420,6 +427,13 @@ Na rozdiel od obnovy konania (§ 245), ktorá reaguje na nové skutočnosti, pre
 Ustanovenie obsahuje **splnomocnenie** ministerstva vydať všeobecne záväzný právny predpis o podrobnostiach konania vo veciach služobného pomeru. Vykonávací predpis môže upraviť napr. zloženie a činnosť poradných komisií (§ 243 ods. 2) a rozkladovej komisie (§ 244), postup pri doručovaní, vedenie spisu a nahliadanie doň.
 
 Splnomocnenie je obmedzené na podrobnosti; základné procesné inštitúty (účastníci, dokazovanie, opravné prostriedky, lehoty) upravuje zákon priamo a vykonávací predpis ich nemôže meniť. Vzhľadom na § 1 ods. 4 písm. a) sa splnomocnenie vzťahuje aj na ostatné rezorty v ich pôsobnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/43/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-43-2025.md)
+  > „Okrem toho však nariadenie č. 103/2005 V. m. v. nebolo nikdy vyhlásené v zbierke zákonov, a to ani oznámením v zmysle § 4 ods. 2 a § 5 zákona č. 1/ 1993 Z. z. … a preto - aj keby išlo o všeobecne záväzný právny predpis - nikdy nemohlo nadobudnúť platnosť v zmysle cit. § 1 ods. 1 a § 3 ods. 1 zákona č. 1/1993 Z. z., a tým ani účinnosť a záväznosť pre súdy“
+  >
+  > „Konečne, otázne je, či úpravu psychodiagnostického a psychologického vyšetrenia vôbec možno považovať za úpravu konania vo veciach služobného pomeru (v zmysle § 247 zákona č. 73/1998 Z. z.), keď obsahom tohto nariadenia nie sú len procesné otázky, ale aj hmotnoprávne ustanovenia upravujúce duševnú spôsobilosť uchádzačov a policajtov“
 
 ### § 247a
 

@@ -223,6 +223,13 @@ Odsek 8 ukladá nadriadenému započítať prax pri prijatí na základe potvrde
 
 Príklad: Policajt pred prijatím pracoval päť rokov ako IT technik a je prijatý na funkciu analytika kybernetickej kriminality. Ak ide o prax v odbore, započíta sa celých päť rokov a od začiatku mu patrí prídavok 12,2 %.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/35/2013](https://obcan.justice.sk/content/public/item/c123eb3b-42e9-4d77-bcc5-c40f6f03c878) — 20. 8. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-35-2013-1012201353-1.md)
+  > „Teda úlohou správneho orgánu je v takomto prípade skúmať spoločné a odlišné znaky pracovnej náplne, význam vykonávaných činností, predpoklady na ich vykonávanie a ich obtiažnosť a zároveň vyjadriť, či s ohľadom na zistenú mieru podobnosti zohľadniac v celkovom kontexte zistené skutočnosti, ide v danom prípade o obdobnú pracovnú činnosť.“
+  >
+  > „Odvolací súd súčasne dodáva, že vzhľadom na skutočnosť, že v prejednávanej veci pre naplnenie zákonnej definície praxe v odbore požadovanej pracovnej činnosti podľa § 86 ods. 4 zákona č. 73/1998 Z. z. postačuje alternatívne splnenie ustanovených podmienok, nemá konštatovanie žalovaného o potrebe iného odborného vzdelania na výkon funkcie referent - psovod v služobnom pomere príslušníka Policajného zboru vplyv na záver odvolacieho súdu o nevyhnutnom naplnení požiadavky jasného a zrozumiteľného odôvodnenia splnenia, či nesplnenia ostatného zákonného predpokladu.“
+
 ### § 87 — Hodnostný príplatok
 
 **Znenie predpisu:**

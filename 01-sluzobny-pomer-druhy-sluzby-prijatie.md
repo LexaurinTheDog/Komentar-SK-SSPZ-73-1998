@@ -133,6 +133,14 @@ Odsek 1 stanovuje, že nadriadeným môže byť len policajt zaradený do **stá
 
 Odsek 2 vymedzuje obsah nadriadenej funkcie: riadiť, organizovať, kontrolovať a hodnotiť výkon štátnej služby podriadených „v ustanovenom rozsahu“. Tento rozsah vyplýva z organizačných predpisov a z povinností nadriadeného podľa § 49. Hodnotiaca funkcia sa formalizuje v služobnom hodnotení (§ 27 a nasl.), kontrolná funkcia sa premieta do disciplinárnej právomoci (§ 50 a nasl.).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/48/2022](https://obcan.justice.sk/content/public/item/39944d88-69f1-4ffd-9ae2-63e28f13fe0c) — 20. 9. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-48-2022.md)
+  > „Kasačný súd však v bode 50 tohto rozsudku uzavrel, že dotknutá osoba nemá postavenie vedúceho zamestnanca v zmysle zákonníka práce, preto nemôže byť (ani hypoteticky - na základe zákonníka práce) ani nadriadeným mimo výkonu, ktorého právny vzťah upravuje osobitný predpis.“
+  *Poznámka:* Vec sa týkala lekárky ústavu ZVJS, ktorá vykonávala činnosť na základe dohody o pracovnej činnosti podľa Zákonníka práce.
+- *NS SR* [2Sžk/38/2018](https://obcan.justice.sk/content/public/item/e1ff4d78-0b13-467c-880a-1c467fa7ee6f) — 30. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-38-2018.md)
+  > „Tu treba zdôrazniť, že každá organizačná jednotka Policajného zboru, Okresné riaditeľstvo PZ v Bratislave V nevynímajúc, plní úlohy samostatne, v odlišných podmienkach výkonu služby a osobitnej bezpečnostnej situácie prostredníctvom príslušného nadriadeného, ktorý riadi, organizuje, kontroluje a hodnotí výkon štátnej služby podriadených policajtov (§ 4 ods. 2 zákona č. 73/1998 Z.z.). Preto pri posudzovaní konkrétneho prípadu rovnomerného a nerovnomerného rozvrhnutia základného času služby v týždni nie je možné poukazovať na zásadu rovnakého zaobchádzania v pracovnoprávnych a obdobných právnych vzťahoch vyjadrenú v § 2a zákona č. 73/1998 Z.z.“
+
 ### § 5
 
 **Znenie predpisu:**

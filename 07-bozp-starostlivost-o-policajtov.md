@@ -337,6 +337,11 @@ Záväzok vzniká priamo zo zákona na základe rozkazu, bez potreby osobitnej d
 
 Príklad: Policajt bol vyslaný na trojročné externé štúdium práva. Po jeho skončení musí zotrvať v Policajnom zbore šesť rokov; ak odíde po dvoch rokoch, musí uhradiť pomernú časť nákladov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/102/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-102-2022.md)
+  > „Ide o zákonom aprobovanú vzájomnosť poskytovania výhod spočívajúcu na jednej strane v umožnení získať/zvýšiť si kvalifikáciu zo strany služobného úradu a na druhej strane v zotrvaní príslušníka PZ so získanou/zvýšenou kvalifikáciou v služobnom pomere po určitý čas, ktoré zotrvanie predstavuje akési kompenzačné pravidlo. Alternatívou neposkytnutia tejto kompenzácie je povinnosť uhradiť vynaložené náklady. To platí aj pre situáciu, ak štúdium nebolo ukončené alebo kvalifikácia nebola získaná či zvýšená (§ 142b ods. 3 zákona č. 73/1998 Z. z.).“
+
 ### § 142c
 
 **Znenie predpisu:**
@@ -398,6 +403,13 @@ Odsek 2 vymedzuje započítateľné náklady: služobný príjem vyplácaný po�
 Odsek 4 umožňuje v prípadoch hodných osobitného zreteľa znížiť alebo odpustiť úhradu policajtovi uvoľnenému na vlastnú žiadosť alebo prepustenému pre odsúdenie za nedbanlivostný trestný čin. Podľa odseku 7 povinnosť nevznikne vôbec pri prepustení z dôvodov podľa § 192 ods. 1 písm. a) až c) a ods. 3, ktoré nespočívajú v správaní policajta.
 
 Odseky 5 a 6 upravujú procesný postup: povinnosť a jej výška sa vyhlasujú v rozhodnutí nadriadeného oprávneného rozhodnúť o skončení pomeru, s lehotou na úhradu; o spôsobe úhrady sa možno dohodnúť, inak sa pohľadávka uspokojí zrážkami z príjmu v medziach nariadenia vlády o rozsahu zrážok zo mzdy. Odseky 8 a 9 umožňujú ministrovi rozhodnúť, že pri opätovnom prijatí do tej istej zložky policajt pokračuje v plnení záväzku, ak náklady ešte neuhradil.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/102/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-102-2022.md)
+  > „Vo svetle vyššie uvedeného následne najvyšší správny súd vyložil aj ustanovenie § 143 ods. 7 zákona č. 73/1998 Z. z., ktoré ako jedinú (tam artikulovanú) výnimku z povinnosti úhrady nákladov na vzdelávanie pomenúva skončenie služobného pomeru prepustením podľa § 192 ods. 1 písm. a) až c) a ods. 3 zákona č. 73/1998 Z. z. Ako vyplýva z vyššie uvedeného daná výnimka sa na žalobkyňu nevzťahuje, keďže jej služobný pomer skončil nie prepustením podľa § 192 zákona č. 73/1998 Z. z., ale zrušením v skúšobnej dobe podľa § 190 zákona č. 73/ 1998 Z. z. Pokiaľ krajský súd možnosť „prelomenia“ takejto explicitne formulovanej právnej normy vzhliadol v rozsudku Najvyššieho súdu Slovenskej republiky sp. zn. 3Sžo/67/2015 z 2. decembra 2015, najvyšší správny súd za nutné považuje uviesť, že uvedený rozsudok bol najvyšším súdom prekonaný (naviac vo veci tých istých účastníkov, ako boli v spomínanom rozsudku) rozsudkom sp. zn. 2Sžk/1/2017 z 24. októbra 2019.“
+- *NS SR* [3Sžk/8/2020](https://obcan.justice.sk/content/public/item/55b19a3a-bcba-4d61-bfce-ebbe7a6670d6) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-8-2020.md)
+  > „Skončenie služobného pomeru policajta má charakter prejudiciality v zmysle § 132 ods. 2 SSP k úhrade nákladov na vzdelávanie bývalého policajta podľa § 143 zákona č. 73/1998 Z. z. o štátnej službe príslušníkov Policajného zboru, Slovenskej informačnej služby, Zboru väzenskej a justičnej stráže Slovenskej republiky a Železničnej polície.“
 
 ### § 144 — Úschova zvrškov
 

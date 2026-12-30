@@ -20,6 +20,11 @@ Odsek 2 ukladá policajtovi konať tak, aby nedochádzalo ku škodám na zdraví
 
 Porušenie prevenčnej povinnosti policajtom môže založiť jeho zodpovednosť podľa § 162 (nezakročenie proti hroziacej škode), porušenie povinnosti služobným úradom je relevantné pre jeho zodpovednosť podľa § 173 a nasl. a pre posúdenie spoluzavinenia (§ 167 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/18/2024](https://obcan.justice.sk/content/public/item/e9a97439-73af-4c07-a03b-73f27a0368a8) — 30. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-18-2024.md)
+  > „K poukazu žalobcu na § 48 ods. 3 písm. c/ zákona č. 73/1998 Z.z., podľa ktorého je policajt povinný oznámiť bezodkladne nadriadenému poruchy a nedostatky, ktoré ohrozujú alebo sťažujú výkon štátnej služby a hroziacu škodu, najvyšší správny súd uvádza, že pre vyvodenie zodpovednosti za škodu v prejednávanom prípade bolo rozhodujúce porušenie prevenčnej povinnosti plynúcej z § 159 ods. 2 zákona č. 73/1998 Z.z. v spojení s § 160 ods. 1 zákona č. 73/1998 Z.z.“
+
 #### Všeobecná zodpovednosť policajta
 
 ### § 160
@@ -49,6 +54,11 @@ Odsek 2 vymenúva päť kumulatívnych predpokladov: vznik škody, porušenie po
 Zodpovednosť policajta je teda subjektívna a obmedzená – výška náhrady pri nedbanlivosti je limitovaná trojnásobkom služobného platu (§ 166 ods. 2) a možno ju ďalej znížiť (§ 169). Zodpovednosť sa uplatňuje rozhodnutím nadriadeného alebo dohodou (§ 170), nie žalobou.
 
 Príklad: Policajt pri cúvaní služobným vozidlom z nepozornosti narazí do stĺpa. Služobný úrad musí preukázať jeho nedbanlivosť; náhrada je obmedzená trojnásobkom jeho služobného platu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Asan/23/2020](https://obcan.justice.sk/content/public/item/8c35ff4d-3f28-49b3-8634-7f8aecae0732) — 9. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Asan-23-2020.md)
+  > „Žalobca nebol priamo poverený ani oboznámený so žiadnym poverením, preto povinnosť uvedenú v čl. 18 a 19 pokynu č. 2/2010 žalobca nemohol naplniť. V zmysle uvedeného sa záver administratívneho konania javí ako predčasný, nakoľko nebolo preukázané, že boli kumulatívne naplnené predpoklady na vznik zodpovednosti policajta za škodu služobnému úradu podľa § 160 ods. 1 a ods. 2 zákona č. 73/1998 Z.z.“
 
 ### § 161
 
@@ -125,6 +135,17 @@ Odsek 2 obracia dôkazné bremeno: policajt sa zbaví zodpovednosti celkom alebo
 Odsek 3 ukladá služobnému úradu písomne prevziať zverené hodnoty pri prevedení, preložení alebo prevelení policajta – inak by bolo sporné, kedy schodok vznikol. Odsek 4 splnomocňuje ministerstvo určiť zoznam funkcií, pre ktoré sa vyžaduje písomné zverenie, a podrobnosti o inventúrach.
 
 Pri osobitnej zodpovednosti sa neuplatní obmedzenie výšky náhrady (§ 166 ods. 3 písm. a) a nemožno upustiť od vymáhania zvyšku (§ 172). Zníženie náhrady môže určiť len odvolací orgán alebo súd (§ 169 ods. 1).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/184/2021](https://obcan.justice.sk/content/public/item/743548c2-af08-4f47-8ffd-79d3f893662a) — 27. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-184-2021.md)
+  > „Pri zodpovednosti policajta podľa § 164 zákona č. 73/1998 Z. z. (osobitná zodpovednosť) ide o zodpovednosť policajta s prezumpciu viny. V tomto smere sa dovolací súd stotožňuje s názorom vysloveným v dovolaní žalobcu, pričom v praxi uvedená skutočnosť znamená, že služobný úrad preukazuje pri tejto zodpovednosti len existenciu písomného potvrdenia, ktorým zveruje policajtovi hotovosť, ceniny, tovar, zásoby materiálu alebo iné hodnoty a existenciu schodku na týchto hodnotách. Napriek tomu, že zákon podrobne neupravuje obsahové náležitosti písomného zverenia, stanovuje obligatórne jeho písomnú formu.“
+  >
+  > „pokutové bloky vzhľadom na uvedenú skutočnosť nie sú inou hodnotou v zmysle § 164 ods. 1 Zákona č. 73/1998 Z.z.“
+- *NS SR* [7Sžk/12/2016](https://obcan.justice.sk/content/public/item/325da2aa-1cae-454e-ab02-6f871869771d) — 26. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-12-2016.md)
+  > „Kasačný súd poukazuje na to, že v prípade osobitnej zodpovednosti upravenej v § 164 zákona č. 73/1998 Z. z. sa policajt zbaví zodpovednosti celkom alebo čiastočne, ak preukáže, že schodok vznikol celkom alebo čiastočne bez jeho zavinenia, čo túto vyviňovaciu povinnosť v prípade všeobecnej zodpovednosti policajta (§ 160 zákona č. 73/1998 Z. z.), policajt nemá.“
+  >
+  > „keď z ustálenej judikatúry, ktorá sa týka civilného konania, ale je aplikovateľná aj na prejednávanú vec, a na ktorú poukazoval v konaní žalobca, je vyvinením, resp. čiastočne vyvinením osoby za schodok na zverených hodnotách aj skutočnosť, že k zvereným hodnotám majú nekontrolovateľný prístup aj viaceré osoby.“
 
 ### § 165
 
