@@ -305,6 +305,17 @@ Odseky 3 a 4 obsahujú osobitné pravidlo o **dvojnásobnej náhrade za bolesť*
 
 Príklad: Pri zatýkaní páchateľ udrie policajta a zlomí mu nos. Policajtovi patrí náhrada za bolesť v dvojnásobnej výške voči služobnému úradu; služobný úrad si môže uplatniť regres voči páchateľovi (§ 188).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/78/2018](https://obcan.justice.sk/content/public/item/8c5e9105-06a1-4eea-aa86-5849a66a447d) — 28. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-78-2018.md)
+  > „Nadriadený policajta v takomto prípade nevystupuje ako orgán verejnej moci (neplní niektorú z úloh Policajného zboru uvedených v ustanovení 2 ods. 1 zákona č. 171/1993 Z.z.), ale uplatňuje voči nemu pôsobnosť služobne nadriadeného, ktorá mu vyplýva zo zákona č. 73/1998 Z.z.“
+  >
+  > „Ak by aj (prípadne) bol postup nadriadeného policajta pri aplikácii § 113 zákona č. 73/1998 Z.z. nesprávny, prípadne pokiaľ ním policajtovi vznikla škoda, nešlo by o nesprávny úradný postup orgánu verejnej moci v zmysle zákona č. 514/2003 Z.z. Nešlo by ani o škodu v zmysle tohto zákona, ale o osobitný druh zodpovednosti služobného úradu za škodu podľa § 173 ods. 2 zákona č. 73/1998 Z.z., v zmysle ktorého totiž služobný úrad (a nie štát podľa zákona č. 514/2003 Z.z.) zodpovedá za škodu, ktorú mu spôsobil nadriadený porušením právnej povinnosti v rámci plnenia služobných úloh.“
+- *NS SR* [9Sžsk/126/2019](https://obcan.justice.sk/content/public/item/556b6243-2484-416d-b58e-948608056b77) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-126-2019.md)
+  > „Najvyšší súd SR súhlasí s názorom krajského súdu, na základe ktorého zákonodarca v ustanovení § 173 ods. 3 zákona č. 73/1998 Z. z. mal zámer zvýšiť náhradu za bolesť na dvojnásobok v prípadoch služobných zákrokov policajtov, pri ktorých bolo spôsobené poškodenie zdravia policajtovi inou osobou, za podmienky, že jej konanie smerovalo proti tomuto zákroku. Krajský súd správne poznamenal, že zámerom danej právnej úpravy nebolo vyčleniť v súvislosti s dvojnásobnou výškou odškodnenia iba také konania smerujúce proti zákroku policajta, ktoré majú vyslovene útočnú povahu voči zákroku príslušníka Policajného zboru. Ide totiž vo všeobecnosti o konanie smerujúce akýmkoľvek spôsobom proti zákroku realizovaného policajtom.“
+  >
+  > „Najvyšší súd konštatuje, že osoba sa nemusí brániť aktívne (napr. kopmi, údermi, atď.), aby jeho konanie smerovalo proti zákroku.“
+
 #### Zodpovednosť služobného úradu pri služobných úrazoch a chorobách z povolania
 
 ### § 174
@@ -392,6 +403,13 @@ Ustanovenie obmedzuje liberačné dôvody podľa § 175. Služobný úrad sa **n
 Ustanovenie vyjadruje, že policajt pri zákroku koná v záujme štátu a v situácii, ktorá často neumožňuje dodržať všetky bezpečnostné pravidlá. Bolo by neprimerané, aby nesol následky úrazu len preto, že v náročnej situácii postupoval inak, než predpisujú bezpečnostné pokyny. Zodpovednosť služobného úradu je v týchto prípadoch absolútna.
 
 Príklad: Policajt pri zákroku proti ozbrojenému páchateľovi nepoužije predpísanú ochrannú vestu, pretože na jej obliekanie nebol čas, a je zranený. Služobný úrad sa nemôže odvolávať na porušenie bezpečnostných predpisov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/59/2025](https://obcan.justice.sk/content/public/item/358d3528-a265-4bd3-9883-675c30a981be) — 28. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-59-2025.md)
+  > „Inak povedané, v právnom poriadku Slovenskej republiky neexistuje domnienka, že úraz policajta počas služobného pomeru je služobný úraz, ktorá by sa v nadväzujúcom konaní musela vyvracať.“
+  >
+  > „Opak nemožno vyvodzovať ani zo žalobcom citovaného § 176 zákona č. 73/1998 Z. z., pretože toto ustanovenie upravuje len zbavenie sa zodpovednosti služobného úradu za služobný úraz, teda situáciu, kedy je ustálené, že úraz je služobný a ide len o to, či zaň služobný úrad zodpovedá. Ani z neho však nemožno vyvodiť domnienku, že každý úraz počas trvania služobného pomeru je služobným úrazom“
 
 #### Rozsah a spôsob náhrady škody
 

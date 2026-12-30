@@ -543,6 +543,11 @@ Odsek 3 ukladá policajtovi vopred požiadať o voľno, ak je prekážka vopred 
 
 Príklad: Osamelá policajtka s dieťaťom v prvom ročníku základnej školy ošetruje choré dieťa. Má nárok na služobné voľno so služobným platom počas prvých 14 dní ošetrovania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/4/2016](https://obcan.justice.sk/content/public/item/9ea4c774-6c87-491d-ab79-a11290c1e701) — 21. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-4-2016.md)
+  > „Krajský súd správne poukázal na nesprávne právne posúdenie veci správnymi orgánmi, ktoré pri aplikácii ust. § 81 ods. 3 zákona č. 73/1998 Z. z. použili jednostranný a príliš formalistický výklad, pričom zároveň necitovali žiaden právny, príp. interný predpis, ktorý by výslovne vyžadoval určitú formu pre oznámenie prekážky pre výkon štátnej služby. Ako správne konštatoval súd v napadnutom rozhodnutí, zákon predmetným ustanovením neupravuje formu žiadosti o služobné voľno.“
+
 ### § 82 — Dôležité osobné prekážky v štátnej službe v súvislosti so štúdiom pri výkone štátnej služby
 
 **Znenie predpisu:**

@@ -464,6 +464,11 @@ Odsek 2 vylučuje uloženie alebo výkon opatrenia za priestupok, na ktorý sa v
 
 Odsek 4 zdôrazňuje, že uloženie disciplinárneho opatrenia nebráni **skončeniu služobného pomeru** pre to isté konanie, ak dodatočne vyšli najavo skutočnosti odôvodňujúce prepustenie (§ 192). Disciplinárne opatrenie teda nepredstavuje „spotrebovanie“ postihu, ak sa závažnosť konania ukáže neskôr.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžk/27/2017](https://obcan.justice.sk/content/public/item/5a67c71d-4d85-4edc-99e9-6fbeeadc25b8) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-27-2017.md)
+  > „Krajský súd správne vyložil § 59 ods. 1 zákona č. 73/1998 Z.z., ktorý rieši stret disciplinárneho konania s konaním trestným za jasne vymedzených podmienok, a to až keď je právoplatne ukončené trestné konanie v tej istej veci toho istého policajta. Až keď by bol žalobca právoplatne v trestnom konaní odsúdený, bolo by úlohou správneho orgánu skúmať, či ide o skutok, ktorý je totožný s disciplinárnym previnením a ak by dospel k záveru o totožnosti skutku, bolo by jeho povinnosťou začaté disciplinárne konanie zastaviť. V prípade žalobcu preto nebola porušená procesná zásada ne bis in idem, keďže v čase rozhodovania správnych orgánov o disciplinárnom previnení žalobca nebol za ten istý skutok právoplatné odsúdený v trestnom konaní.“
+
 ### § 60
 
 **Znenie predpisu:**
@@ -500,6 +505,13 @@ Ustanovenie upravuje **zahladenie** disciplinárneho opatrenia. Podľa odseku 1 
 Odsek 2 umožňuje **predčasné zahladenie** vykonaného opatrenia, ak policajt výkonom služby a správaním preukázal, že si to zasluhuje. Pri znížení hodnosti a zákaze činnosti je to možné až po uplynutí polovice doby ich výkonu.
 
 Zahladenie má praktický význam najmä pre udeľovanie disciplinárnych odmien (§ 51 ods. 4) a pre evidenciu (§ 62). Hromadné zahladenie ministrom upravuje § 59 ods. 3.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Asan/22/2019](https://obcan.justice.sk/content/public/item/0758c376-969b-463a-bbb8-fe13a857b6a0) — 2. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-22-2019.md)
+  > „Na uvedenom závere nemení nič ani skutočnosť, že medzičasom došlo v zmysle § 61 ods. 1 zákona č. 73/1998 Z.z. k zahladeniu disciplinárnych opatrení za minulé disciplinárne previnenia žalobcu, nakoľko aj zahladené disciplinárne potrestanie dáva obraz o osobe disciplinárneho previnilca a o jeho tendencii dopúšťať sa disciplinárnych previnení, resp. nerešpektovať základné povinnnosti policajta.“
+  >
+  > „Inými slovami povedané, zahladením disciplinárneho opatrenia nedochádza k zániku skutočnosti, že disciplinárny previnilec sa dopustil disciplinárneho previnenia. Zahladenie disciplinárneho opatrenia nebráni tomu, aby orgán verejnej správy pri hodnotení možností nápravy disciplinárneho previnilca prihliadol na skutočnosť, že tento sa už v minulosti dopustil disciplinárneho previnenia, a na základe tejto skutočnosti vyvodil príslušné závery vo vzťahu k voľbe adekvátnej sankcie.“
 
 ### § 62 — Evidencia disciplinárnych opatrení
 

@@ -184,6 +184,15 @@ Ustanovenie upravuje **viazanosť právoplatným rozhodnutím** o predbežnej ot
 
 Typicky ide o rozhodnutia súdu v trestnom konaní (napr. o tom, či policajt spáchal trestný čin – relevantné pre prepustenie podľa § 192 ods. 1 písm. f) alebo pre doplatenie platu podľa § 46 ods. 4), rozhodnutia lekárskej komisie o zdravotnej klasifikácii (§ 222) alebo právoplatné služobné hodnotenie. Oprávnený orgán nemôže takúto otázku posúdiť inak. Ak o otázke rozhodnuté nebolo, oprávnený orgán si ju môže posúdiť sám, ak to zákon nevylučuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Asan/22/2020](https://obcan.justice.sk/content/public/item/9748e301-1ef7-496b-bb7b-b5a5912e0f98) — 14. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Asan-22-2020.md)
+  > „To znamená, že správne orgány a ani krajský súd neboli povinní prerušiť svoje konania do skončenia trestného alebo priestupkového konania. Jedine, ak by v čase rozhodovania správnych orgánov bolo trestné alebo priestupkové konanie už skončené, malo by príslušné rozhodnutie záväzný charakter aj pre rozhodovanie správnych orgánov v zmysle § 238a zákona č. 73/1998 Z.z., prípadne aj správnych súdov (§ 131 SSP).“
+  >
+  > „Pokiaľ sťažovateľ namietal, že v trestnom alebo priestupkovom konaní nebolo ešte rozhodnuté o tom, že „zavinil dopravnú nehodu, pri ktorej spôsobil materiálnu škodu“, je potrebné uviesť, že táto skutočnosť mala povahu predbežnej otázky, o ktorej si správne orgány na podklade vykonaného dokazovania boli oprávnené urobiť príslušný záver. Týmto záverom pritom neprejudikovali, že sa sťažovateľ dopustil trestného činu alebo priestupku, pretože takéto konštatovanie z ich rozhodnutí nevyplývalo.“
+- *NS SR* [1Sžso/67/2014](https://obcan.justice.sk/content/public/item/45ccc8ad-1e18-40ae-85d4-ac082ed83463) — 16. 3. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-67-2014.md)
+  > „Takisto z rozsudku Okresného súdu … vyplýva nespochybniteľný záver, že žalobca ako obžalovaný na hlavnom pojednávaní uznal svoju vinu zo spáchania skutku, ktoré viedlo k záveru okresného súdu o zavinenom porušení § 16 ods. 1 zák. č. 8/2009 Z. z. Uvedené skutočnosti je možné v súlade s ustanovením § 238a zák. č. 73/1998 Z. z. označiť za rozhodnutie o otázke, ktorým je prvostupňový orgán viazaný a o ktorom si nemôže vytvoriť svoj právny úsudok.“
+
 ### § 239 — Dožiadanie
 
 **Znenie predpisu:**

@@ -28,6 +28,14 @@ Ustanovenie vyjadruje zásadu **zákazu pravej retroaktivity**. Podľa doterajš
 
 Rozhodujúci je teda okamih vzniku nároku alebo urobenia úkonu, nie okamih rozhodovania. Napríklad žiadosť o uvoľnenie podaná v marci 1998 sa posudzovala podľa doterajších predpisov aj vtedy, ak sa pomer skončil až po 1. apríli 1998. Ustanovenie dopĺňa § 274, ktorý naopak pre procesné otázky stanovuje okamžitú aplikáciu nového zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/108/2022](https://obcan.justice.sk/content/public/item/abf92a7e-deaf-424e-9d4a-5e673c42081a) — 31. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-108-2022.md)
+  > „Ohľadom tejto námietky najvyšší správny súd uvádza, že od 01.01.2016 skutočne nadobudol účinnosť zákon č. 406/2015 Z. z., ktorým sa zmenil zákon č. 73/1998 Z. z. v ustanovení § 192 ods. 5 tak, že dvojmesačná lehota bola nahradená lehotou šesťmesačnou.“
+  >
+  > „Z vyššie uvedeného je teda zrejmé, že lehota na rozhodnutie a doručenie rozhodnutia začala plynúť v režime § 192 ods. 5 zákona č. 73/ 1998 Z. z. účinného do 31.12.2015 a prvostupňový správny orgán postupoval správne, keď v tejto dvojmesačnej lehote rozhodol a rozhodnutie aj doručil.“
+  *Poznámka:* Súd tu na základe § 273 posúdil lehotu podľa § 192 ods. 5, ktorá začala plynúť pred účinnosťou novely č. 406/2015 Z. z., podľa znenia účinného do 31. 12. 2015.
+
 ### § 274
 
 **Znenie predpisu:**

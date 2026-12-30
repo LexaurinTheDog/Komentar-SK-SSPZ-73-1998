@@ -441,6 +441,11 @@ Odsek 8 umožňuje ministrovi **uznať** čakateľskú prax z prokuratúry, súd
 
 Príklad: Advokátsky koncipient, ktorý zložil advokátsku skúšku, je prijatý do Policajného zboru. Minister môže jeho koncipientskú prax uznať, takže ho môže určiť za vyšetrovateľa bez ďalšej čakateľskej praxe a vyšetrovateľskej skúšky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2To/6/2018](https://www.nsud.sk/data/att/e79/513624.24c33e.pdf) — 28. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2To-6-2018.md)
+  > „Z hľadiska vyšetrovateľa Policajného zboru sú podstatné tie skutočnosti, že ide o policajta (príslušníka Policajného zboru podľa § 7 ods. 1 zák. č. 171/1993 Z. z. o Policajnom zbore) v štátnoslužobnom pomere policajta podľa zákona o štátnej službe policajtov, ktorý bol do funkcie vyšetrovateľa určený ministrom vnútra (§ 34 zák. č. 73/1998 Z. z. o štátnej službe policajtov) a vykonáva procesnú činnosť podľa Trestného poriadku. Pri tejto činnosti (výkone procesných úkonov) nie je riadený príslušným riaditeľom policajného útvaru, ani ministrom vnútra, ale v rozsahu úpravy Trestného poriadku je podriadený prokurátorovi (jeho dohľadu v zákonom vymedzenej podobe).“
+
 ### § 35 — Prevedenie na inú funkciu a preloženie na inú funkciu
 
 **Znenie predpisu:**

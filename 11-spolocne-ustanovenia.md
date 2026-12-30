@@ -132,6 +132,15 @@ Odsek 2 vymedzuje **nepremlčateľné** základné práva – napr. právo na n�
 
 Odsek 3 upravuje **zánik práva** (prekluziu) – nastáva len v prípadoch podľa § 57, § 58, § 185 ods. 3, § 192 ods. 5, § 245 a § 246 a prihliada sa naň aj bez námietky. Odsek 4 stanovuje, že premlčacia lehota neplynie počas riadne vedeného konania ani počas výkonu rozhodnutia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/44/2021](https://obcan.justice.sk/content/public/item/9f27d4f7-fd79-435c-a42b-5850e24055bd) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-44-2021.md)
+  > „Ustanovenie § 254 ods. 3 zákona č. 73/1998 Z. z. zakotvuje zánik práva uložiť disciplinárne opatrenie uvedené v § 57 ods. 1 zákona č. 73/1998 Z. z., ak nebolo v ustanovenej lehote vykonané, čo znamená, že v danom prípade ide o inštitút preklúzie práva, teda potvrdzuje záver o charaktere týchto lehôt ako lehôt na zánik zodpovednosti. Toto ustanovenie žiadnym spôsobom neupravuje spočívanie či nespočívanie uvedených lehôt v čase súdneho konania. Nemôže teda ísť o lex specialis k § 71 ods. 1 SSP, resp. § 246d O.s.p.“
+- *NS SR* [10Asan/12/2019](https://obcan.justice.sk/content/public/item/2f581cfb-d9e0-4f58-b5f3-836849e376cd) — 26. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Asan-12-2019.md)
+  > „Od tohoto dátumu tak začala sťažovateľovi plynúť dvojmesačná prekluzívna lehota, v ktorej mal sťažovateľ podľa § 192 ods. 5 zákona č. 73/1998 Z.z. povinnosť začať konanie a aj vydať personálny rozkaz o prepustení žalobcu zo služobného pomeru.“
+  >
+  > „Tým, že o prepustení žalobcu nerozhodol sťažovateľ v lehote danej § 192 ods. 5 zákona č. 73/1998 Z.z., sťažovateľovi jeho právo na prepustenie žalobcu podľa § 254 ods. 3 zákona č. 73/1998 Z.z. zaniklo.“
+
 #### Lehoty a úroky
 
 ### § 255
@@ -322,6 +331,12 @@ Výnimku zo všeobecných pravidiel obsahuje § 266 ods. 4 pri fikcii doručenia
 
 Príklad: Rozhodnutie o disciplinárnom opatrení je vyhlásené v piatok. Osemdňová lehota na odvolanie (§ 242 ods. 1) začne plynúť v sobotu a skončí sa v sobotu nasledujúceho týždňa; keďže ide o sobotu, posledným dňom je pondelok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/93/2025](https://obcan.justice.sk/content/public/item/e29db302-e432-451b-85a0-be1bf25eb21c) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-93-2025.md)
+  > „Ustanovenia § 262 zákona č. 73/1998 Z. z. a § 250 zákona č. 200/ 1998 Z. z. upravovali počítanie času úplne totožne, ako tu sporný § 308 zákona č. 35/2019 Z. z. účinný do 31. decembra 2021, teda ani jeden z nich neustanovoval, že by sa lehota považovala za zachovanú odovzdaním úkonu na poštu. Kým § 262 zákona č. 73/1998 Z. z. bol v tomto smere novelizovaný od 1. januára 2008, § 250 zákona č. 200/1998 Z. z. novelizovaný nebol, až kým sa prakticky v pôvodnom znení neprevzal do § 308 zákona č. 35/2019 Z. z.“
+  *Poznámka:* Pasáž opisuje znenie § 262 pred 1. 1. 2008; súčasný ods. 4 považuje lehotu za zachovanú aj vtedy, ak sa podanie v posledný deň lehoty odovzdá orgánu, ktorý má povinnosť ho doručiť.
+
 #### Zastúpenie
 
 ### § 263
@@ -345,6 +360,11 @@ Ustanovenie upravuje **zastúpenie**. Podľa odseku 1 vzniká na základe plnomo
 Odsek 3 vyžaduje osobné konanie zástupcu; substitúcia je možná len ak to ustanovuje predpis alebo dohoda. Odsek 4 viaže zastúpeného prekročením oprávnenia len pri jeho dodatočnom schválení alebo konaní na jeho základe. Odsek 5 vyžaduje **písomné splnomocnenie** s uvedením rozsahu oprávnenia, inak je neplatné.
 
 Policajt sa teda môže v konaní vo veciach služobného pomeru nechať zastúpiť napr. advokátom alebo zástupcom odborovej organizácie, pričom splnomocnenie musí byť písomné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Asan/1/2019](https://obcan.justice.sk/content/public/item/bd0accab-952d-4a1f-8600-7d42667cbf55) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Asan-1-2019.md)
+  > „Na základe splnomocnenia teda splnomocnenec vykonáva právne úkony v mene splnomocniteľa, pričom účinky vznikajú priamo splnomocniteľovi. Najvyšší súd má za to, že v prvom stupni konajúci služobný úrad postupoval v súlade so zákonom, keď personálny rozkaz … doručoval právnemu zástupcovi (advokátovi) žalobcu, keďže predložením plnomocenstva žalobcom mal preukázané, že žalobca bol v konaní zastúpený advokátom. Plnomocenstvom ako dvojstranným právnym úkonom, žalobca deklaroval správnemu orgánu, v akom rozsahu a komu udeľuje oprávnenie na zastupovanie.“
 
 ### § 264
 

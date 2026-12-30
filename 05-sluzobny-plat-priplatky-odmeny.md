@@ -493,6 +493,11 @@ Druhá skupina (odseky 4 a 5) odmeňuje **skutočnú jazdu**: vodičovi referent
 
 Príplatok podľa odsekov 1 až 3 a podľa odseku 4 alebo 5 sa môžu kumulovať – vodič, ktorý má pridelené vozidlo a skutočne ním jazdí, má nárok na obe zložky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/34/2012](https://obcan.justice.sk/content/public/item/6265ea46-d8a8-4107-b137-40cd61336cbd) — 29. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-34-2012.md)
+  > „Na tomto mieste odvolací súd považuje za potrebné zdôrazniť, že zákon 73/1998 Z. z. okrem v citovanom ustanovení uvedených podmienok, inak právny nárok na priznanie príplatku za starostlivosť a vedenie služobného cestného vozidla neobmedzuje. Neobsahuje teda ani podmienku, že policajt, poberateľ príplatku, nemá mať starostlivosť o vozidlo uvedenú v popise služobnej činnosti. Zákon č. 73/1998 Z. z. priznanie príplatku za starostlivosť o služobné cestné vozidlo podľa § 95 ods. 1 neviaže na skutočnosť, či starostlivosť o pridelené služobné cestné vozidlo vyplýva, resp. nevyplýva z popisu služobnej činnosti zodpovedajúcej zastávanej funkcii.“
+
 ### § 96 — Príplatok za výkon potápačskej činnosti
 
 **Znenie predpisu:**
@@ -528,6 +533,14 @@ Výška je odstupňovaná podľa kvalifikačného stupňa: do 33,50 eura pri stu
 Odsek 3 sa týka policajtov, ktorí príplatok podľa odseku 1 alebo 2 nemajú, ale ich služba si vyžaduje výkon v noci a v dňoch služobného pokoja. Príplatok sa im priznáva podľa počtu skutočne odslúžených hodín vo výške určenej ministrom, najviac do 100 eur mesačne.
 
 Príplatok patrí do štruktúry príjmu oboch platových režimov (§ 84 ods. 1 písm. m) a ods. 2 písm. m). Keďže sa § 97 podľa § 287d ods. 1 uplatňuje na všetky zbory a príplatky za nočnú a víkendovú službu (§ 99, § 100) sa na ne od 1. marca 2009 nevzťahujú, je tento príplatok v platnom práve hlavnou osobitnou kompenzáciou nepravidelného režimu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/37/2019](https://obcan.justice.sk/content/public/item/385a5a7f-9257-4a8d-b34c-fcdf94de9c28) — 26. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-37-2019.md)
+  > „Kasačný súd uvádza, že predpokladom príplatku za nerovnomernosť času služby policajta je skutočnosť, že policajt v zmysle § 97 ods. 1 zákona č. 73/1998 Z. z. mal základný čas služby v týždni rozvrhnutý nerovnomerne počas celého kalendárneho mesiaca. Nerovnomerné rozvrhnutie základného času služby nie je právnou skutočnosťou, ktorá by vyplývala priamo zo zákona, ale o nej rozhoduje v zmysle § 65 ods. 2 zákona č. 73/1998 Z. z. nadriadený. Toto rozhodnutie o spôsobe rozvrhnutia základného času služby musí byť písomné a policajt musí byť s ním oboznámený.“
+- *NS SR* [1Sžk/37/2018](https://obcan.justice.sk/content/public/item/c96dcb08-66cf-4864-8778-414e15bc4d29) — 27. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-37-2018.md)
+  > „Kasačný súd konštatuje, že materiálne podmienky na nerovnomerné rozvrhnutie služby sťažovateľa boli splnené, avšak v danom prípade absentovalo formálne rozhodnutie nadriadeného o nerovnomernom spôsobe rozvrhnutia základného času služby. Rozhodnutie nadriadeného malo konštitutívny charakter.“
+  *Poznámka:* Kasačný súd tu podľa § 464 ods. 1 SSP doslovne preberá odôvodnenie rozsudku NS SR sp. zn. 3Sžk/37/2019.
 
 ### § 98 — Príplatok za výkon štátnej služby nad základný čas služby v týždni
 
