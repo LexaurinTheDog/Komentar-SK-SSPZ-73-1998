@@ -77,6 +77,10 @@ Príklad: Policajt odmietne dychovú skúšku pred nástupom do služby. Ide o p
   >
   > „Vzhľadom na skutočnosť, že aj napriek zákonnému zákazu požívať v službe, resp. pred nástupom do nej lieky s obsahom alkoholu, bolo pre žalovaného preukázanie možnosti ovplyvnenia pozitívnych dychových skúšok na alkohol v dôsledku užitia liečiv dôležité, najvyšší súd dôvodne predpokladá, že táto skutočnosť môže mať význam pre posúdenie závažnosti porušenia služobnej disciplíny a služobných povinností policajtom.“
 
+**Stav počas služby po predchádzajúcom požití alkoholu.** Pri aplikácii písm. d) krajský súd rozlíšil čas požitia alkoholu a stav počas výkonu služby. Pre prepustenie bol rozhodujúci vplyv alkoholu počas služby. Súd ho posudzoval podľa opakovaných meraní a odborného posúdenia koncentrácie pri nástupe do služby.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 10. 2015, [6S/148/2013](https://obcan.justice.sk/content/public/item/49fe224e-d1fd-4256-a67c-c944bc74bf02), ECLI:SK:KSBA:2015:1013201061.1.*
+
 ### § 137
 
 **Znenie predpisu:**

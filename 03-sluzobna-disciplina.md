@@ -21,6 +21,10 @@ Definícia je východiskom celej tretej časti zákona. Porušenie služobnej di
 - *NSS SR* [7Ssk/175/2022](https://obcan.justice.sk/content/public/item/f35ec532-9227-4fe7-bfc3-1099ec49a8a1) — 20. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-175-2022.md)
   > „Kasačný súd zároveň poukazuje na to, že služobné povinnosti policajta podľa § 47 a § 48 ods. 3 zákona č. 73/1998 Z. z. sa odvíjajú od služobnej prísahy policajta. Povinnosti uložené ustanovením § 48 ods. 3 cit. zákona, ktoré žalobca porušil, sú vyjadrením princípu rešpektovania zákonov, iných všeobecne záväzných právnych predpisov, ako aj rozkazov, nariadených príkazov a pokynov nadriadených.“
 
+**Obsah služobnej disciplíny.** Pri hodnotení konania policajta súd spojil všeobecnú požiadavku disciplíny s konkrétnymi povinnosťami chrániť cudzí majetok a zachovať dôveru v zbor aj mimo služby. Vychádzal z konania, ktoré sa podarilo preukázať v personálnom konaní. V trestnej veci bol policajt spod obžaloby oslobodený.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
 ### § 48 — Základné práva a povinnosti policajta
 
 **Znenie predpisu:**
@@ -122,6 +126,22 @@ Odsek 4 upravuje **remonštráciu**: ak policajt považuje rozkaz za nezákonný
 Odseky 5 až 7 obsahujú **obmedzenia**: zákaz členstva v politickej strane a činnosti v jej prospech (okrem policajta s prerušeným výkonom funkcie podľa § 44 ods. 2), zákaz inej platenej funkcie, podnikania a inej zárobkovej činnosti a členstva v orgánoch podnikajúcich právnických osôb (výnimky: legenda, členstvo zo zákona). Odsek 7 vymenúva povolené činnosti – zdravotnú starostlivosť, osobnú asistenciu, vedeckú, pedagogickú, publicistickú, umeleckú, znaleckú, tlmočnícku činnosť, správu vlastného majetku, činnosť v táboroch pre deti, v komisiách a ďalšie. Porušenie týchto zákazov je dôvodom neprijatia (§ 14 ods. 1 písm. i) a môže viesť k disciplinárnej zodpovednosti.
 
 Príklad: Policajt chce popri službe pracovať ako lektor autoškoly. Ak ide o prednášateľskú alebo lektorskú činnosť, spadá pod výnimku odseku 7; ak by však prevádzkoval autoškolu ako podnikateľ, porušil by zákaz podnikateľskej činnosti.
+
+**Oznámenie o nenastúpení do služby a upozornenie na rozpor s predpisom.** Policajt v dovolaní tvrdil, že nadriadený mal vydať písomný rozkaz. Podľa výpovedí, z ktorých súd vychádzal, však na porade iba oznámil, že do služby nenastúpi. V rozhodnom čase nadriadeného na rozpor s právnym predpisom neupozornil. Najvyšší súd nezistil taký rozpor ani pri samotnom rozkaze a pláne služieb. Za týchto okolností nepovažoval postup podľa vtedajšieho odseku 4 vrátane písomného potvrdenia za potrebný.
+
+*NS SR, uznesenie zo dňa 21. 7. 2010, [1 Tdo 22/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=2701).*
+
+**Dôvera v zbor mimo služby.** Pri povinnosti podľa odseku 3 písm. g) súd posudzoval aj správanie policajta mimo výkonu služby. Podľa skutkových zistení personálneho konania viedol vozidlo, v ktorom sa nachádzala zbraň a prevážala neoprávnene ulovená zver. Súd skúmal spôsobilosť konania ohroziť dôveru v zbor. Oslobodzujúci trestný rozsudok tým nespochybnil.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
+**Služobné vozidlo použité bez oprávnenia.** Pri hodnotení povinnosti podľa odseku 3 písm. a) Najvyšší súd vychádzal z konkrétnych pravidiel používania služobných vozidiel a schvaľovania jázd, na ktoré rozsudok odkazuje. Za rozhodujúce považoval použitie vozidla bez oprávnenia na iné než služobné účely. Závažnosť porušenia skúmal v spojení s dôvodom prepustenia.
+
+*NS SR, rozsudok zo dňa 5. 2. 2013, [3Sžo/39/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171627), ECLI:SK:NSSR:2013:1011201665.1.*
+
+**Dôvera v zbor pri výkone služby na školení.** Najvyšší súd vztiahol povinnosť podľa ods. 3 písm. g) aj na účasť policajta na služobnom školení. Pri posúdení výkonu služby pod vplyvom alkoholu prihliadol aj na to, že policajt poznal príslušné interné pravidlá.
+
+*NS SR, rozsudok zo dňa 28. 9. 2017, [8Sžo/265/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143737), ECLI:SK:NSSR:2017:1013201061.1.*
 
 ### § 48a — Majetkové priznanie
 
@@ -398,6 +418,11 @@ Odsek 3 rieši **súbeh** disciplinárneho previnenia a priestupku prejednávan�
   > „Nepostačuje, ak oprávnený orgán v disciplinárnom rozkaze len uvedie a popíše skutočnosti, na ktoré prihliadol, ale je … nutné, aby ich vyhodnotil vo vzájomnej súvislosti a vyvodil z nich logický záver odôvodňujúci uloženie konkrétneho disciplinárneho opatrenia.“
 - *NS SR* [4Sžk/2/2019](https://obcan.justice.sk/content/public/item/a9d7a5f1-43ac-4366-ae37-39724bed0dce) — 5. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžk-2-2019.md)
   > „kľúčovým pri rozhodovaní o uložení vhodného disciplinárneho opatrenia, ako následku spáchaného disciplinárneho previnenia v konkrétnom prípade, je predovšetkým náležité zohľadnenie povahy protiprávneho konania, okolností, za ktorých bolo toto spáchané, jeho následkov, miery zavinenia, ako aj doterajšieho postoja policajta k plneniu služobných povinností. 58. Oprávnený subjekt je teda povinný pri rozhodovaní o forme, resp. spôsobe postihu disciplinárneho previnilca prihliadať aj na iné skutočnosti, ako je samotný skutok zakladajúci zodpovednosť za disciplinárne previnenie. 59. Práve aplikácia citovaného ustanovenia a kritérií v ňom stanovených môže vniesť do naoko rovnakého prípadu variabilitu vo vzťahu k výslednému postihu disciplinárnych previnilcov.“
+
+- <a name="jud-sk-131338"></a>*NS SR* [5Sžk/32/2017](https://www.nsud.sk/data/att/88a/525167.a4fa03.pdf#page=6) — 2019-04-30, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-5Sžk-32-2017.md)
+  > „Každé protiprávne konanie, ktoré napĺňa znaky disciplinárneho previnenia, je potrebné skúmať aj z materiálneho hľadiska, pričom v tejto súvislosti kasačný súd poukazuje na ustanovenie § 56 ods. 2 zákona č.73/1998 Z.z. (materiálny korektív).“
+
+  **Závažnosť previnenia a výber opatrenia.** Policajt nepotvrdil oboznámenie sa so zmenou plánu služieb, do služby však nastúpil. Podľa kasačného súdu bolo potrebné vysvetliť, prečo malo opomenutie takú závažnosť, že odôvodňovalo práve zníženie služobného platu o 5 % na tri mesiace. Samotný výpočet okolností bez posúdenia ich vzájomných súvislostí znemožnil preskúmanie rozhodnutia. Súd tiež odmietol, aby opis skutku a čas jeho spáchania vo výroku nahradila znalosť účastníkov alebo údaje v odôvodnení (bod 28). Rozhodnutie žalovaného zrušil a vec mu vrátil. V bode 25 sa pri výpočte kritérií opakovane uvádza § 56 ods. 2, pri ich uplatnení na skutok sa v texte nachádza aj odkaz na § 52 ods. 2.
 
 ### § 57
 

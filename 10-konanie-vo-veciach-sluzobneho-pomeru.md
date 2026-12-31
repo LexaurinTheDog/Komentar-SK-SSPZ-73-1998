@@ -62,6 +62,14 @@ Porušenie týchto zásad (napr. nevykonanie navrhnutých dôkazov, opomenutie o
 - *NS SR* [5Sžk/20/2019](https://www.nsud.sk/data/att/368/504219.6d1237.pdf) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-20-2019.md)
   > „Vo vzťahu k odborným nálezom, správam a vyjadreniam kasačný súd uvádza, že nemožno všeobecne konštatovať, že tieto sú za každých okolností správne a objektívne, najmä s prihliadnutím na situáciu, keď sú v rozpore s inými odbornými nálezmi, správami alebo vyjadreniami alebo je ich správnosť namietaná účastníkom konania.“
 
+**Rozsah skutkových zistení a oslobodenie spod obžaloby.** Trestný súd nemal za preukázané, že policajt spáchal žalovaný skutok. Pri preskúmaní personálneho rozhodnutia Najvyšší súd odlíšil užšiu otázku, kto viedol vozidlo na mieste činu. Poukázal na výpoveď, ktorá podľa neho preukázala totožnosť vodiča. Práve takto zistené správanie bolo podkladom na hodnotenie služobných povinností.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
+**Podklady získané v inom konaní.** Pri kontrole zistenia skutkového stavu Najvyšší súd vychádzal z úradných záznamov policajtov, spôsobu ich získania a obsahu neskoršieho uznesenia prokurátora. Prihliadol tiež na to, že žalobca nenavrhol dôkazy, ktoré by tieto zistenia vyvrátili. Táto okolnosť dopĺňala posúdenie podkladov, ktoré si obstaral služobný orgán.
+
+*NS SR, rozsudok zo dňa 5. 2. 2013, [3Sžo/39/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171627), ECLI:SK:NSSR:2013:1011201665.1.*
+
 ### § 234 — Podanie
 
 **Znenie predpisu:**
@@ -143,6 +151,10 @@ Právo nahliadať do spisu je predpokladom účinnej obrany, napr. pri vyjadren�
 - *NS SR* [8Sžik/1/2016](https://obcan.justice.sk/content/public/item/0bd88c69-33f0-44cc-b430-217c2f04885a) — 31. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžik-1-2016.md)
   > „Aj podľa názoru odvolacieho súdu prvostupňový súd dospel k správnemu právnemu záveru, že predmetnú žiadosť žalobcu bolo potrebné vyhodnotiť postupom cez predmetné ustanovenie § 237 ods. 2 zákona č. 73/1998 Z.z., nakoľko správne podľa obsahu žiadosti išlo o nahliadnutie žalobcu ako účastníka konania do svojej spisovej dokumentácie so žiadosťou o vyhotovenie fotokópie spisu, bez ohľadu na to, že žalobca chcel tento spis sprístupniť, resp. vyhotoviť fotokópie tohto spisu podľa zákona č. 211/2000 Z.z.. Aj podľa názoru súdu ide v predmetnom zákone o zákon špeciálny - lex specialis k zákonu č. 211/2000 Z.z..“
 
+**Prístup zástupkyne k novým dôkazom v odvolacom konaní.** Odvolací orgán doplnil podklady z trestného spisu, ale právnej zástupkyni neumožnil nahliadnuť do spisu. Účastník sa tak mohol o použití nových dôkazov dozvedieť až z rozhodnutia. Najvyšší súd odlíšil právo účastníka podľa odseku 2 od požiadavky preukázať právne dôvody pri iných osobách. Pre sťaženie účinnej obrany zmenil rozsudok krajského súdu, zrušil rozhodnutie odvolacieho orgánu a vec mu vrátil.
+
+*NS SR, rozsudok zo dňa 23. 3. 2011, [4Sžo/10/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=1714).*
+
 ### § 238 — Dôkazy
 
 **Znenie predpisu:**
@@ -171,6 +183,22 @@ Odsek 4 zakotvuje zásadu **voľného hodnotenia dôkazov** – každý dôkaz j
   > „Krajský súd uzavrel, že zákon č. 73/1998 Z. z. nezveruje disciplinárnemu orgánu právomoc predvolať alebo zabezpečiť fyzickú osobu na účel podania výpovede, ani povinnosť fyzickej osoby vypovedať ako svedok, ani oprávnenie účastníkovi konania klásť svedkom na ústnom pojednávaní otázky. Tento záver krajského súdu je s poukazom na absentujúcu zákonnú úpravu správny a nie je mu možné nič vytknúť. V konaniach vo veciach služobného pomeru môžu ako dôkaz slúžiť výpovede, vyjadrenia osôb vrátane účastníkov konania, tak ako demonštratívne ustanovuje § 238 ods. 2 zákona č. 73/1998 Z. z V ustanoveniach zákona však absentuje oprávnenie, ako získať predmetné výpovede.“
 - *NS SR* [5Sžk/20/2019](https://www.nsud.sk/data/att/368/504219.6d1237.pdf) — 25. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-20-2019.md)
   > „Hodnotenie dôkazov v zmysle zásady voľného hodnotenia dôkazov nemôže byť však svojvoľné. Orgán verejnej správy môže pristúpiť k hodnoteniu dôkazov v zmysle zásady voľného hodnotenia dôkazov až potom, ako vykonal všetky úkony s cieľom odstrániť existujúce rozpory v skutkových zisteniach. Hodnotenie dôkazov predstavuje zložitý myšlienkový postup, v rámci ktorého orgán verejnej správy na základe svojich logických, systematických a historických úsudkov v zmysle zákonnej úpravy vychádzajúc z účelu zákona, určité tvrdenia prijíma a iné odmieta, pričom zistenia a závery musia byť uvedené a zdôvodnené v odôvodnení rozhodnutia.“
+
+**Voľné hodnotenie dôkazov v personálnom konaní.** K odseku 4 je významná úvaha súdu o výbere medzi protichodnými tvrdeniami. Nadriadený má vysvetliť, prečo prijal jednu verziu a inú odmietol. Jeho úsudok musí byť logický a zlučiteľný so skúsenosťami z praxe. V tejto veci súd rozlíšil poznatky o pohybe vozidla a výpoveď identifikujúcu vodiča. Ide o vecnú súvislosť s odsekom 4, ktorý rozsudok výslovne necituje.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
+**Úradné záznamy z trestného spisu.** Najvyšší súd preveril, ako boli záznamy získané. Predseda komisie nahliadol do trestného spisu so súhlasom orgánu činného v trestnom konaní a následne prevzal kópie písomností. Súd nezistil prekážku použitia takto získaných dôkazov pri rozhodovaní o prepustení. Osobitnou otázkou zostáva prístup účastníka k doplneným podkladom.
+
+*NS SR, rozsudok zo dňa 5. 2. 2013, [3Sžo/39/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171627), ECLI:SK:NSSR:2013:1011201665.1.*
+
+**Odlišný čas na výstupe z analyzátora.** Krajský súd preveril vysvetlenie časového rozdielu v písomných stanoviskách kontrolórov. Tlačiareň nebola prestavená na zimný čas. Súd prihliadol na platné overenie prístroja, dve merania a odborné posúdenie. Dojmy iných osôb pri odchode policajta z baru nepovažoval za rozhodujúce.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 10. 2015, [6S/148/2013](https://obcan.justice.sk/content/public/item/49fe224e-d1fd-4256-a67c-c944bc74bf02), ECLI:SK:KSBA:2015:1013201061.1.*
+
+**Čo preukazovali jednotlivé časti spisu.** Najvyšší súd spojil úradný záznam o kontrole s výstupmi dychových skúšok. Kým tieto podklady osvedčovali stav policajta počas služby, záznam o preškolení dokladal jeho oboznámenie s pravidlami o alkohole a dôvodoch prepustenia.
+
+*NS SR, rozsudok zo dňa 28. 9. 2017, [8Sžo/265/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143737), ECLI:SK:NSSR:2017:1013201061.1.*
 
 ### § 238a
 
@@ -272,6 +300,21 @@ Odseky 2 až 4 bližšie upravujú výrok (rozhodnutie s uvedením predpisu, pri
 
 Odseky 6 a 7 definujú **právoplatnosť** (nemožnosť podať odvolanie) a **vykonateľnosť** (právoplatnosť alebo absencia odkladného účinku odvolania). Keďže odvolanie má podľa § 242 ods. 6 spravidla odkladný účinok len vo vymenovaných prípadoch, väčšina rozhodnutí je vykonateľná už pred právoplatnosťou. Vykonateľnosť je napríklad rozhodujúca pre platnosť služobného hodnotenia (§ 32 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- <a name="jud-sk-166734"></a>*NS SR* [8Sžo/35/2013](https://www.nsud.sk/data/att/6de/695327.0fde61.pdf#page=6) — 2014-08-20, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-8Sžo-35-2013.md)
+  > „Nemožno za súladné s § 241 ods. 3 zákona č. 73/1998 Z. z. považovať odôvodnenie obsahujúce len všeobecnú konštatáciu, že z porovnania popisu služobnej činnosti a pracovnej náplne je zrejmé, že sa v žiadnom prípade nemôže jednať o rovnaké, ani obdobné pracovné činnosti bez podrobnejšieho vymedzenia dôvodov.“
+
+  **Odôvodnenie porovnania činností.** Správny orgán síce uviedol výsledok porovnania služobnej činnosti a pracovnej náplne, nevysvetlil však, ktoré konkrétne rozdiely vylučovali aj ich obdobnosť. Podľa odvolacieho súdu sa odôvodnenie malo vzťahovať na zistené okolnosti jednotlivého prípadu. Súd zmenil rozsudok krajského súdu, rozhodnutie žalovaného zrušil a vec mu vrátil na ďalšie konanie.
+
+**Odôvodnenie pri rozporných tvrdeniach.** Súd spojil požiadavku zrozumiteľného odôvodnenia s povinnosťou vysvetliť výber medzi viacerými verziami udalosti. Pri preskúmaní prepustenia skúmal podklady v spise aj právny záver vyvodený zo zistených okolností. Rozhodnutie žalovaného podľa neho spĺňalo formálne i obsahové náležitosti.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
+**Preskúmateľnosť rozhodnutia o prepustení.** Krajský súd posudzoval náležitosti podľa osobitnej úpravy v § 241. Pri námietke nedostatku dôvodov skúmal, ako orgán vysvetlil porušenie prísahy a služobnej povinnosti a čím odôvodnil ujmu pri ponechaní policajta v službe. V rozhodnutí našiel odpoveď na obe otázky.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 10. 2015, [6S/148/2013](https://obcan.justice.sk/content/public/item/49fe224e-d1fd-4256-a67c-c944bc74bf02), ECLI:SK:KSBA:2015:1013201061.1.*
+
 ### § 242 — Odvolacie konanie
 
 **Znenie predpisu:**
@@ -351,6 +394,10 @@ Odsek 5 umožňuje zrušiť rozhodnutie a vrátiť vec prvostupňovému orgánu,
   > „prvostupňové personálne konanie spolu s druhostupňovým správnym konaním tvorí jeden celok, čo napokon vyplýva z § 243 ods. 3 zákona č. 73/1998 Z.z.“
   >
   > „Ak sa odvolací orgán v rámci odvolacieho konania zaoberal iba skutočnosťami, ktoré existovali v čase prvostupňového konania, ale nie i tými, ktoré vyšli najavo v odvolacom konaní, je potom jeho postup porušením procesných pravidiel správneho konania.“
+
+**Doplnenie podkladov pri preskúmaní odvolania.** Pri preskúmaní personálneho rozkazu sa ukázalo, že podklady prvostupňového orgánu nestačia. Pre posúdenie vady postupu bolo významné, že ďalšie dôkazy pribudli až v odvolacom konaní. Skoršie vyjadrenie policajta k návrhu na prepustenie mu preto nemohlo umožniť reagovať na tieto nové dôkazy.
+
+*NS SR, rozsudok zo dňa 23. 3. 2011, [4Sžo/10/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=1714).*
 
 ### § 244 — Rozklad
 
