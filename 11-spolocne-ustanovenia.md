@@ -24,6 +24,14 @@ Odsek 2 pripúšťa prejav vôle konaním aj opomenutím, výslovne alebo konklu
 
 Treba zdôrazniť, že väčšina úkonov služobného úradu nie sú právne úkony v tomto zmysle, ale rozhodnutia vydávané v konaní podľa dvanástej časti (§ 241).
 
+<a name="jud-sk-249-vola"></a>
+
+**Prejav vôle policajta.** Najvyšší správny súd posúdil žiadosť o uvoľnenie ako právny úkon podľa odseku 1. Policajt ňou prejavuje vôľu skončiť služobný pomer. S riadnou a zákonnou žiadosťou spája § 191 ods. 1 povinnosť nadriadeného vydať personálny rozkaz. Preto sa pri posudzovaní žiadosti uplatní aj § 250.
+
+*NSS SR, rozsudok 7Ssk/137/2022 z 31. 5. 2023, ECLI:SK:NSSSR:2023:9622200147.1, body 8 a 9.*
+
+[Karta rozhodnutia](judikatura/NSS-SR-7Ssk-137-2022.md)
+
 ### § 250 — Neplatnosť právneho úkonu
 
 **Znenie predpisu:**
@@ -65,6 +73,20 @@ Odsek 2 stanovuje, že nedodržanie formy spôsobuje neplatnosť len vtedy, ak t
   > „Výhrada žalovaného, že ustanovenie § 35 ods. 2 zákona č. 73/1998 Z. z. neobsahuje tzv. doložku sankcie neplatnosti v zmysle § 250 ods. 2 zákona, nie je dôvodná.“
   >
   > „Z koncepcie ustanovení zákona č. 73/1998 Z. z. o právnych úkonoch možno usúdiť, že má ísť predovšetkým o právne úkony policajtov týkajúce sa ich služobného pomeru. Konkrétnymi právnymi úkonmi, u ktorých zákon č. 73/1998 Z. z. výslovne určuje pri absencii ich predpísanej formy neplatnosť v zmysle § 250 ods. 2, sú napríklad žiadosť policajta o uvoľnenie zo služobného pomeru (§ 191 ods. 1), či odvolanie alebo vypovedanie plnomocenstva (§ 264).“
+
+<a name="jud-sk-250-vola"></a>
+
+**Hranica medzi poučením a bezprávnou vyhrážkou.** Podľa kasačného súdu pravdivá a úplná informácia o nevyhnutnom následku sama osebe nie je bezprávnou vyhrážkou. V posudzovanej veci však posudkový lekár prezentoval nepriaznivý výsledok prieskumného konania ako istý. Policajt mohol jeho informácii vzhľadom na okolnosti dôverovať. Aj neutrálne podaná, ale vecne nesprávna informácia tak v tomto prípade viedla k nedostatku slobodnej vôle.
+
+**Rozdiel v označení ustanovenia.** Body 9 a 13 rozsudku odkazujú na § 250 ods. 1 písm. c), bod 12 uvádza písm. e). V znení účinnom 8. novembra 2016 upravovalo nedostatok slobody prejavu vôle písm. c). Písmeno e) sa týkalo úkonu v duševnej poruche spôsobujúcej nespôsobilosť na daný úkon.
+
+*NSS SR, rozsudok 7Ssk/137/2022 z 31. 5. 2023, ECLI:SK:NSSSR:2023:9622200147.1, body 9 až 13.*
+
+**Ústavný prieskum.** Ústavný súd vytkol všeobecným súdom, že tvrdenie o pravdivosti informácie lekára neoverili porovnaním internej úpravy s dôkazmi o zdravotnom stave policajta. Poukázal aj na psychický tlak, ktorému bol policajt vystavený. Pre arbitrárne posúdenie neplatnosti právneho úkonu zrušil rozsudok najvyššieho súdu sp. zn. 5Sžk/33/2020 a vec vrátil najvyššiemu správnemu súdu. Ten potom posúdil platnosť žiadosti v rozsudku uvedenom vyššie.
+
+*ÚS SR, nález [II. ÚS 201/2021](https://www.ustavnysud.sk/docDownload/16947c4f-26bf-47d7-9818-4e88ee173198) z 29. 6. 2022, ECLI:SK:USSR:2022:2.US.201.2021.1, výroky 1 a 2 a body 17.3 a 23 až 28.*
+
+[Karta rozhodnutia](judikatura/NSS-SR-7Ssk-137-2022.md)
 
 ### § 251 — Bezdôvodné obohatenie
 
@@ -365,6 +387,10 @@ Policajt sa teda môže v konaní vo veciach služobného pomeru nechať zastúp
 
 - *NS SR* [7Asan/1/2019](https://obcan.justice.sk/content/public/item/bd0accab-952d-4a1f-8600-7d42667cbf55) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Asan-1-2019.md)
   > „Na základe splnomocnenia teda splnomocnenec vykonáva právne úkony v mene splnomocniteľa, pričom účinky vznikajú priamo splnomocniteľovi. Najvyšší súd má za to, že v prvom stupni konajúci služobný úrad postupoval v súlade so zákonom, keď personálny rozkaz … doručoval právnemu zástupcovi (advokátovi) žalobcu, keďže predložením plnomocenstva žalobcom mal preukázané, že žalobca bol v konaní zastúpený advokátom. Plnomocenstvom ako dvojstranným právnym úkonom, žalobca deklaroval správnemu orgánu, v akom rozsahu a komu udeľuje oprávnenie na zastupovanie.“
+
+**Splnomocnenie a nahliadanie do spisu.** Keďže riadne splnomocnená zástupkyňa konala v mene účastníka, vzťahovalo sa na ňu aj jeho oprávnenie nahliadať do spisu. Podľa Najvyššieho súdu sa orgán proti jej žiadosti v prebiehajúcom správnom konaní nemohol dovolávať interného pravidla o osobitnom odôvodnení žiadosti zástupcu určeného na zastupovanie pred súdom.
+
+*NS SR, rozsudok zo dňa 23. 3. 2011, [4Sžo/10/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=1714).*
 
 ### § 264
 

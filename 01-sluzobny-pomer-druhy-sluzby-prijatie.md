@@ -615,6 +615,10 @@ Prísaha nie je len slávnostným aktom; má priame právne účinky. Jej poruš
 - *NSS SR* [4Stk/4/2024](https://obcan.justice.sk/content/public/item/e723f22b-7167-4e20-8618-41f66933ae64) — 20. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-4-2024.md)
   > „Pre naplnenie predmetnej podmienky prepustenia je pritom irelevantné, že sa daného konania sťažovateľ dopustil mimo výkonu pracovnej činnosti, pretože kvalifikácia porušenia služobnej prísahy a služobnej povinnosti nie je viazaná len na výkon služobnej činnosti policajta. Súčasťou služobnej prísahy policajta v zmysle § 17 ods. 1 zákona č. 73/1998 Z. z. je aj sľub byť čestný, statočný a disciplinovaný a riadiť sa právnymi predpismi“
 
+**Význam prísahy pri hodnotení konania policajta.** Krajský súd vyložil prísahu ako záväzok, ktorým sa meria aj neskoršie plnenie služobných povinností. Jej obsah spojil so služobnou disciplínou podľa § 47 a pri preskúmaní prepustenia skúmal aj intenzitu porušenia a následky ďalšieho zotrvania v službe.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 10. 2015, [6S/148/2013](https://obcan.justice.sk/content/public/item/49fe224e-d1fd-4256-a67c-c944bc74bf02), ECLI:SK:KSBA:2015:1013201061.1.*
+
 ### § 18 — Príbuzenské a iné obdobné vzťahy policajtov v štátnej službe
 
 **Znenie predpisu:**

@@ -1,8 +1,8 @@
 # Judikatúra citovaná v komentári (SSPZ-73-1998)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 90 rozhodnutí, 118 citácií pri 73 z 309 komentovaných ustanovení.
+Prvá tabuľka obsahuje rozhodnutia citované v komentári — 90 rozhodnutí, 118 citácií pri 73 z 309 komentovaných ustanovení.
 
-**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+**Metóda prvého výberu:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
@@ -107,6 +107,15 @@ Výber z odôvodnení rozhodnutí. Použiteľnosť na konkrétny prípad a časo
 | [§ 190](../09-skoncenie-pomeru-prieskum-odbory.md#jud-sk-126832) | [7Sžk/1/2019](NS-SR-7Sžk-1-2019.md) | 2020-04-21 | [PDF, s. 8](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf#page=8) |
 | [§ 241](../10-konanie-vo-veciach-sluzobneho-pomeru.md#jud-sk-166734) | [8Sžo/35/2013](NS-SR-8Sžo-35-2013.md) | 2014-08-20 | [PDF, s. 6](https://www.nsud.sk/data/att/6de/695327.0fde61.pdf#page=6) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (172):** § 1, § 5, § 6, § 8, § 9, § 11, § 12, § 13, § 16, § 19, § 20, § 24, § 25, § 26, § 30, § 31, § 32, § 33b, § 33k, § 36, § 36a, § 38, § 41, § 42, § 43, § 45, § 48, § 48a, § 51, § 53, § 58, § 66, § 67, § 70, § 72, § 76, § 77, § 78, § 79, § 80, § 83, § 85, § 88a, § 89, § 90, § 93, § 93a, § 94, § 96, § 99, § 99a, § 100, § 101, § 102b, § 102c, § 103, § 104, § 105, § 107, § 108, § 109, § 110, § 111, § 114, § 116, § 117, § 118, § 119, § 120, § 120a, § 121, § 122, § 123, § 124, § 125, § 126, § 127, § 128, § 129, § 130, § 131, § 132, § 133, § 134, § 138, § 139, § 140, § 141c, § 141d, § 142c, § 144, § 145, § 145a, § 145b, § 147, § 148, § 149, § 153, § 154, § 155, § 156, § 161, § 166, § 168, § 170, § 171, § 172, § 177, § 185, § 186, § 187, § 188a, § 194, § 195, § 197, § 198, § 198a, § 198b, § 222, § 230, § 232, § 236, § 239, § 240, § 241, § 253, § 257, § 258, § 259, § 260, § 261, § 265, § 267, § 267a, § 268, § 271, § 274, § 275, § 276, § 276a, § 276b, § 276c, § 276d, § 277, § 278, § 279, § 279a, § 280, § 281, § 283, § 285, § 286, § 287, § 287a, § 287b, § 287c, § 287e, § 287f, § 287g, § 287h, § 287i, § 287j, § 287k, § 287l, § 287m, § 287n, § 287o, § 287p, § 287r, § 287s, § 288, § 289
+**Judikatúra priamo v texte komentára**
 
-Ďalších 64 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+[§ 48](../03-sluzobna-disciplina.md#-48--z%C3%A1kladn%C3%A9-pr%C3%A1va-a-povinnosti-policajta), [§ 241](../10-konanie-vo-veciach-sluzobneho-pomeru.md#-241--rozhodnutie)
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (170):** § 1, § 5, § 6, § 8, § 9, § 11, § 12, § 13, § 16, § 19, § 20, § 24, § 25, § 26, § 30, § 31, § 32, § 33b, § 33k, § 36, § 36a, § 38, § 41, § 42, § 43, § 45, § 48a, § 51, § 53, § 58, § 66, § 67, § 70, § 72, § 76, § 77, § 78, § 79, § 80, § 83, § 85, § 88a, § 89, § 90, § 93, § 93a, § 94, § 96, § 99, § 99a, § 100, § 101, § 102b, § 102c, § 103, § 104, § 105, § 107, § 108, § 109, § 110, § 111, § 114, § 116, § 117, § 118, § 119, § 120, § 120a, § 121, § 122, § 123, § 124, § 125, § 126, § 127, § 128, § 129, § 130, § 131, § 132, § 133, § 134, § 138, § 139, § 140, § 141c, § 141d, § 142c, § 144, § 145, § 145a, § 145b, § 147, § 148, § 149, § 153, § 154, § 155, § 156, § 161, § 166, § 168, § 170, § 171, § 172, § 177, § 185, § 186, § 187, § 188a, § 194, § 195, § 197, § 198, § 198a, § 198b, § 222, § 230, § 232, § 236, § 239, § 240, § 253, § 257, § 258, § 259, § 260, § 261, § 265, § 267, § 267a, § 268, § 271, § 274, § 275, § 276, § 276a, § 276b, § 276c, § 276d, § 277, § 278, § 279, § 279a, § 280, § 281, § 283, § 285, § 286, § 287, § 287a, § 287b, § 287c, § 287e, § 287f, § 287g, § 287h, § 287i, § 287j, § 287k, § 287l, § 287m, § 287n, § 287o, § 287p, § 287r, § 287s, § 288, § 289
+
+Pôvodný zoznam kandidátov zahŕňal ďalších 64 ustanovení.
+
+## Žiadosť o uvoľnenie a sloboda vôle
+
+- NSS SR, [7Ssk/137/2022](NSS-SR-7Ssk-137-2022.md) z 31. 5. 2023 — [§ 191](../09-skoncenie-pomeru-prieskum-odbory.md#jud-sk-191-vola), [§ 249](../11-spolocne-ustanovenia.md#jud-sk-249-vola), [§ 250](../11-spolocne-ustanovenia.md#jud-sk-250-vola)
+- ÚS SR, [II. ÚS 201/2021](NSS-SR-7Ssk-137-2022.md) z 29. 6. 2022 — [§ 250](../11-spolocne-ustanovenia.md#jud-sk-250-vola)

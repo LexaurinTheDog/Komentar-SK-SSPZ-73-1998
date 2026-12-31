@@ -45,6 +45,10 @@ Odsek 2 obmedzuje spôsoby skončenia pri **prezidentovi Policajného zboru** a 
   >
   > „alebo je obmedzené taxatívne vymenovanými dôvodmi (konkrétne pre skončenie služobného pomeru prepustením splnenie niektorej z podmienok uvedených v § 192 zákona č. 73/1998 Z. z.).“
 
+**Povaha prepustenia podľa písm. c).** Najvyšší súd vysvetlil prepustenie ako následok správania nezlučiteľného s ďalším trvaním služobného pomeru. Hoci obe konania vychádzali z tej istej udalosti, odlíšil personálne rozhodnutie od trestnej sankcie. Právoplatné oslobodenie spod obžaloby preto v tejto veci samo osebe nevylúčilo prepustenie.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
 ### § 190 — Zrušenie služobného pomeru v skúšobnej dobe
 
 **Znenie predpisu:**
@@ -69,6 +73,13 @@ Príklad: Nadriadený doručí policajtovi oznámenie o zrušení v pondelok, ke
   > „Závery krajského súdu však nie je možné považovať za založené na racionálnej argumentácii. A to predovšetkým v kontexte toho, že ustanovenie § 190 zákona č. 73/1998 Z.z. upravuje oprávnenie nadriadeného zrušiť služobný pomer policajta aj bez uvedenia dôvodov. Pokiaľ krajský súd rozporoval nielen existenciu dôvodov pre zrušenie služobného pomeru žalobkyne, ale aj ich objektivitu, čiže pri výklade zákona sa odklonil od jeho doslovného textu, bol povinný ozrejmiť závažnosť dôvodov, ktoré ho k tomu viedli a ktoré si vyžadoval účel zákona, systematická súvislosť, prípadne požiadavka ústavne súladného výkladu zákona.“
 - *NS SR* [7Sžk/1/2019](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf) — 21. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-1-2019-2013200852-3.md)
   > „Písomné záznamy o nedostatkoch môžu byť podkladom pre zdôvodnenie prípadných personálnych riešení až po zrušenie služobného pomeru. Pokiaľ zákonodarca zmocňuje nadriadeného na skončenie služobného pomeru policajta jeho zrušením v skúšobnej dobe bez uvedenia dôvodov (ust. § 190 zákona č. 73/1998 Z. z.) i keď tento Záznam o hodnotení policajta mohol viesť nadriadeného k rozhodnutiu skončiť žalobcovi služobný pomer v skúšobnej dobe, avšak nebolo povinnosťou nadriadeného dôvody uvádzané v predmetnom zázname uviesť v preskúmavanom oznámení ako dôvody zrušenia služobného pomeru v skúšobnej dobe.“
+
+**Judikatúra (z miestnych zdrojov):**
+
+- <a name="jud-sk-126832"></a>*NS SR* [7Sžk/1/2019](https://www.nsud.sk/data/att/91c/639078.c0d015.pdf#page=8) — 2020-04-21, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžk-1-2019.md)
+  > „Základným predpokladom pre neskoršie platné skončenie služobného pomeru v skúšobnej dobe v zmysle § 190 zákona č. 73/1998 Z. z. je preto určenie skúšobnej doby v súlade s príslušnými ustanoveniami tohto zákona.“
+
+  **Predpoklady skončenia v skúšobnej dobe.** Kasačný súd odlíšil zákonné určenie skúšobnej doby a písomné oznámenie od otázky, či treba uviesť dôvod skončenia. V posudzovanej veci samotné neuvedenie dôvodu v oznámení nespôsobilo nezákonnosť skončenia. Predmetom prieskumu bolo oznámenie, osobitné rozhodnutie o náhrade nákladov na vzdelanie žalobca nenapadol. Kasačný súd odlíšil vec 3Sžo/67/2015, v ktorej sa preskúmavala práve náhrada nákladov. V tejto súvislosti pripomenul možnosť preukázať objektívne dôvody skončenia napríklad z osobného spisu. Kasačnú sťažnosť zamietol (body 33 až 37 a 40).
 
 ### § 191 — Uvoľnenie
 
@@ -110,6 +121,14 @@ Príklad: Policajt doručí žiadosť o uvoľnenie 10. marca. Lehota začne plyn
   > „ale len jeho iniciačným prvkom. Zákon totiž aj takýchto prípadoch predpokladá, že o uvoľnení príslušníka Policajného zboru bude vydané riadne rozhodnutie (a to v lehote jedného mesiaca o doručenia jeho žiadosti o uvoľnenie). 33. Na rozdiel od výpovede v bežných pracovnoprávnych vzťahoch súkromnoprávnej povahy (kde výpoveď je jednostranným úkonom), uvoľnenie zo služobného pomeru je administratívnym postupom, ktorý začína na návrh policajta (žiadosti podľa § 191 ods. 1 zákona - ako príslušníka Policajného zboru) a je zavŕšené verejno-mocenským aktom (rozhodnutím - podľa § 191 ods. 8 zákona).“
 
 #### Prepustenie
+
+<a name="jud-sk-191-vola"></a>
+
+**Žiadosť podaná pod nátlakom.** Písomnú žiadosť doručenú nadriadenému treba posúdiť aj z hľadiska platnosti prejavu vôle. V tejto veci policajt dostal nesprávnu informáciu, že ak sám nepožiada o uvoľnenie, prieskumné konanie sa nevyhnutne skončí záverom o jeho nespôsobilosti na ďalší výkon služby. Podľa kasačného súdu takto vynútená žiadosť neoprávňovala nadriadeného vydať personálny rozkaz. Súd zrušil rozhodnutie žalovaného aj personálny rozkaz a vec vrátil riaditeľovi krajského riaditeľstva. Ten mal ďalej postupovať bez prihliadania na žiadosť.
+
+*NSS SR, rozsudok 7Ssk/137/2022 z 31. 5. 2023, ECLI:SK:NSSSR:2023:9622200147.1, výrok I a body 8 až 15.*
+
+[Karta rozhodnutia](judikatura/NSS-SR-7Ssk-137-2022.md)
 
 ### § 192
 
@@ -167,6 +186,26 @@ Príklad: Policajt je právoplatne odsúdený za úmyselný trestný čin s podm
   > „Posudok komisie je potrebné chápať ako kľúčový podklad pre rozhodnutie o prepustení príslušníka zo služobného pomeru, čo napokon explicitne vyplýva aj zo samotného zákonného znenia § 192 ods. 1 písm. c/ zákona č. 73/1998 Z.z.“
 - *NSS SR* [8Asan/10/2021](https://obcan.justice.sk/content/public/item/4b356a0e-ca4c-4c74-8a11-de85f94b3b95) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-10-2021.md)
   > „Kasačný súd dáva do pozornosti, že aplikáciou neurčitých právnych pojmov, v ustanovení § 192 ods. 1 písm. e) zákona č. 73/1998 Z. z. predstavovaných slovami ,,zvlášť hrubým spôsobom“ a ,,na ujmu dôležitých záujmov štátnej služby“, sa Najvyšší správny súd zaoberal v rozhodnutí sp. zn. 6Ssk/35/2025 z 25. septembra 2025, kde uviedol, že ,,Neurčité právne pojmy nejdú obsahovo presne vymedziť a ich aplikácia závisí na odbornom posúdení v každom jednotlivom prípade. Zákonodarca tak vytvára priestor správnym orgánom, aby zhodnotili, či konkrétna situácia patrí do rozsahu určitého neurčitého právneho pojmu alebo nie, a to vždy so zreteľom na kontext individuálne určenej posudzovanej veci“
+
+**Priestor na úvahu a povinnosť prepustiť.** Pri odseku 1 písm. e) súd rozlíšil posúdenie intenzity porušenia od voľby následku. Závažnosť porušenia služobnej prísahy alebo povinnosti hodnotí správny orgán a súd jeho úvahu nenahrádza vlastnou. Ak je preukázané zvlášť hrubé porušenie a ponechanie policajta v službe by bolo na ujmu dôležitých záujmov štátnej služby, orgán nemá priestor zvoliť miernejší následok. Súd tu nevyžadoval, aby ujma už vznikla.
+
+*NS SR, rozsudok zo dňa 3. 2. 2015, [3Sžo/11/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166596), ECLI:SK:NSSR:2015:1012200333.1.*
+
+**Prepustenie a disciplinárne konanie.** Pri dôvode podľa odseku 1 písm. e) Najvyšší súd skúmal, či služobný orgán pri hodnotení závažnosti skutku nevybočil zo zákonných medzí. V posudzovanom prípade také vybočenie nezistil. Odmietol aj požiadavku, aby návrh na prepustenie musel vychádzať z predchádzajúceho disciplinárneho konania. V úvodnej rekapitulácii sa objavuje odkaz na § 72. Vlastné právne posúdenie súdu vychádza z § 192.
+
+*NS SR, rozsudok zo dňa 5. 2. 2013, [3Sžo/39/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171627), ECLI:SK:NSSR:2013:1011201665.1.*
+
+**Ako správny orgán vysvetlil ujmu pri ďalšom zotrvaní v službe.** Krajský súd overil, či orgán popri zvlášť hrubom porušení prísahy a povinnosti vysvetlil aj druhú podmienku ods. 1 písm. e). Poukázal na zhodnotenie doterajšej služby vrátane odmien a trestov. Význam pripísal aj tomu, že policajt vykonával službu pod vplyvom alkoholu pred podriadenými, ktorým mal byť vzorom.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 10. 2015, [6S/148/2013](https://obcan.justice.sk/content/public/item/49fe224e-d1fd-4256-a67c-c944bc74bf02), ECLI:SK:KSBA:2015:1013201061.1.*
+
+**Odlíšenie prípadov s nedostatočným odôvodnením.** Najvyšší súd odlíšil veci 5Sžo/24/2014 a 5Sžo/47/2014 podľa toho, či rozhodnutie vysvetľovalo ujmu na dôležitých záujmoch štátnej služby pri ponechaní policajta v službe. Pri porovnaní s vecou 6Sžo/26/2011 skúmal aj individuálne posúdenie závažnosti konania. V preskúmavanej veci považoval odôvodnenie za dostatočné a zamietavý rozsudok potvrdil.
+
+*NS SR, rozsudok zo dňa 28. 9. 2017, [8Sžo/265/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143737), ECLI:SK:NSSR:2017:1013201061.1.*
+
+**Ústavný prieskum dôvodov prepustenia pri nulovej tolerancii alkoholu.** V bodoch 9 až 11 ústavný súd posudzoval námietku, že ujmu pri ponechaní policajta v službe orgány iba konštatovali. Vychádzal z obsahu interných pravidiel, s ktorými bol policajt preukázateľne oboznámený, a z nevyvráteného zistenia o výkone služby pod vplyvom alkoholu. Odôvodnenia oboch rozsudkov čítal spoločne a sťažnosť odmietol ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 3. 2018, [II. ÚS 161/2018](https://www.ustavnysud.sk/docDownload/5b812aeb-ffa2-4285-a1a6-41183d043d57).*
 
 ### § 193
 
